@@ -1,0 +1,15 @@
+{
+  "local": {
+    "version": "1.0.2",
+    "translator:buildVersion": "388d8fe696cb",
+    "translator:babelVersion": "2026jul22",
+    "translator:biolinkVersion": "4.4.4"
+  },
+  "live_ci": {
+    "version": "1.0.2",
+    "translator:buildVersion": "388d8fe696cb",
+    "translator:babelVersion": "2026jul22",
+    "translator:biolinkVersion": "4.4.4"
+  },
+  "local_metadata_sha256": "99bfd4e4b152ea7e8b0016f8bf0b53ac67452125e4fb7feb4da411e293c8cf54"
+}

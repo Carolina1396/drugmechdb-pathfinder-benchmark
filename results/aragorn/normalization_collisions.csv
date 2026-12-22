@@ -1,0 +1,3 @@
+case_id,case_name,asset_id,kind,all_expected_ids_normalized,all_endpoint_ids_normalized,required_nodes,normalized_node_groups,normalization_collapse_below_requirement,expected_node_matching_endpoint,expected_endpoint_matches,status
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,length-014-001,all_intermediates,True,True,3,3,False,True,['CHEBI:50885'],PASSED
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,length-014-003,singleton,True,True,1,1,False,True,['CHEBI:50885'],PASSED

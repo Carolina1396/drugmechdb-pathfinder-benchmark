@@ -1,0 +1,518 @@
+case_id,asset_id,name,status,minimum_expected_nodes,expected_nodes,expected_nodes_found,first_matching_rank,ndcg_at_500,http_status,error,asset_kind,included_in_intermediate_recovery
+length-001,length-001-001,"length-001: all_intermediates: GO:0003092, GO:0006814, UniProtKB:Q13621",FAILED,3,GO:0003092; GO:0006814; NCBIGene:6557,GO:0006814; NCBIGene:6557,,0.0,200,,all_intermediates,True
+length-001,length-001-002,length-001: singleton: GO:0003092,FAILED,1,GO:0003092,,,0.0,200,,singleton,True
+length-001,length-001-003,length-001: singleton: GO:0006814,PASSED,1,GO:0006814,GO:0006814,153,0.1376124087861776,200,,singleton,True
+length-001,length-001-004,length-001: singleton: UniProtKB:Q13621,PASSED,1,NCBIGene:6557,NCBIGene:6557,2,0.6309297535714575,200,,singleton,True
+length-002,length-002-001,"length-002: all_intermediates: GO:0014046, HP:0000709, UniProtKB:P14416",FAILED,3,GO:0014046; MONDO:0005485; NCBIGene:1813,MONDO:0005485; NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-002,length-002-002,"length-002: all_intermediates: GO:0014046, HP:0000709, UniProtKB:P28223",FAILED,3,GO:0014046; MONDO:0005485; NCBIGene:3356,MONDO:0005485; NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-002,length-002-003,"length-002: all_intermediates: GO:0014046, HP:0000741, UniProtKB:P14416",FAILED,3,GO:0014046; HP:0000741; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-002,length-002-004,"length-002: all_intermediates: GO:0014046, HP:0000741, UniProtKB:P28223",FAILED,3,GO:0014046; HP:0000741; NCBIGene:3356,NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-002,length-002-005,"length-002: all_intermediates: GO:0014046, HP:0002465, UniProtKB:P14416",FAILED,3,GO:0014046; HP:0002465; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-002,length-002-006,"length-002: all_intermediates: GO:0014046, HP:0002465, UniProtKB:P28223",FAILED,3,GO:0014046; HP:0002465; NCBIGene:3356,NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-002,length-002-007,"length-002: all_intermediates: GO:0014046, HP:0012154, UniProtKB:P14416",FAILED,3,GO:0014046; HP:0012154; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-002,length-002-008,"length-002: all_intermediates: GO:0014046, HP:0012154, UniProtKB:P28223",FAILED,3,GO:0014046; HP:0012154; NCBIGene:3356,NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-002,length-002-009,"length-002: all_intermediates: GO:0014046, HP:0030213, UniProtKB:P14416",FAILED,3,GO:0014046; HP:0030213; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-002,length-002-010,"length-002: all_intermediates: GO:0014046, HP:0030213, UniProtKB:P28223",FAILED,3,GO:0014046; HP:0030213; NCBIGene:3356,NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-002,length-002-011,"length-002: all_intermediates: GO:0014046, HP:0100543, UniProtKB:P14416",FAILED,3,GO:0014046; HP:0100543; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-002,length-002-012,"length-002: all_intermediates: GO:0014046, HP:0100543, UniProtKB:P28223",FAILED,3,GO:0014046; HP:0100543; NCBIGene:3356,NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-002,length-002-013,length-002: singleton: GO:0014046,FAILED,1,GO:0014046,,,0.0,200,,singleton,True
+length-002,length-002-014,length-002: singleton: HP:0000709,PASSED,1,MONDO:0005485,MONDO:0005485,66,0.16485085672216038,200,,singleton,True
+length-002,length-002-015,length-002: singleton: HP:0000741,FAILED,1,HP:0000741,,,0.0,200,,singleton,True
+length-002,length-002-016,length-002: singleton: HP:0002465,FAILED,1,HP:0002465,,,0.0,200,,singleton,True
+length-002,length-002-017,length-002: singleton: HP:0012154,FAILED,1,HP:0012154,,,0.0,200,,singleton,True
+length-002,length-002-018,length-002: singleton: HP:0030213,FAILED,1,HP:0030213,,,0.0,200,,singleton,True
+length-002,length-002-019,length-002: singleton: HP:0100543,FAILED,1,HP:0100543,,,0.0,200,,singleton,True
+length-002,length-002-020,length-002: singleton: UniProtKB:P14416,PASSED,1,NCBIGene:1813,NCBIGene:1813,2,0.6309297535714575,200,,singleton,True
+length-002,length-002-021,length-002: singleton: UniProtKB:P28223,PASSED,1,NCBIGene:3356,NCBIGene:3356,7,0.3333333333333333,200,,singleton,True
+length-003,length-003-001,"length-003: all_intermediates: GO:0008219, GO:0034599, UniProtKB:P00390",FAILED,3,GO:0008219; GO:0034599; NCBIGene:2936,NCBIGene:2936,,0.0,200,,all_intermediates,True
+length-003,length-003-002,length-003: singleton: GO:0008219,FAILED,1,GO:0008219,,,0.0,200,,singleton,True
+length-003,length-003-003,length-003: singleton: GO:0034599,FAILED,1,GO:0034599,,,0.0,200,,singleton,True
+length-003,length-003-004,length-003: singleton: UniProtKB:P00390,PASSED,1,NCBIGene:2936,NCBIGene:2936,154,0.13743580294959373,200,,singleton,True
+length-004,length-004-001,"length-004: all_intermediates: GO:0000278, GO:0006915, PR:000028799",FAILED,3,GO:0000278; GO:0006915; PR:000028799,,,0.0,200,,all_intermediates,True
+length-004,length-004-002,"length-004: all_intermediates: GO:0006915, GO:0051225, PR:000028799",FAILED,3,GO:0006915; GO:0051225; PR:000028799,,,0.0,200,,all_intermediates,True
+length-004,length-004-003,length-004: singleton: GO:0000278,FAILED,1,GO:0000278,,,0.0,200,,singleton,True
+length-004,length-004-004,length-004: singleton: GO:0006915,FAILED,1,GO:0006915,,,0.0,200,,singleton,True
+length-004,length-004-005,length-004: singleton: GO:0051225,FAILED,1,GO:0051225,,,0.0,200,,singleton,True
+length-004,length-004-006,length-004: singleton: PR:000028799,FAILED,1,PR:000028799,,,0.0,200,,singleton,True
+length-005,length-005-001,"length-005: all_intermediates: GO:0006260, NCBITaxon:1314, UniProtKB:P0DG02",FAILED,3,GO:0006260; NCBITaxon:1314; NCBIGene:69900861,,,0.0,200,,all_intermediates,True
+length-005,length-005-002,"length-005: all_intermediates: GO:0006260, NCBITaxon:1314, UniProtKB:P0DG06",FAILED,3,GO:0006260; NCBITaxon:1314; UniProtKB:P0DG06,,,0.0,200,,all_intermediates,True
+length-005,length-005-003,length-005: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-005,length-005-004,length-005: singleton: NCBITaxon:1314,FAILED,1,NCBITaxon:1314,,,0.0,200,,singleton,True
+length-005,length-005-005,length-005: singleton: UniProtKB:P0DG02,FAILED,1,NCBIGene:69900861,,,0.0,200,,singleton,True
+length-005,length-005-006,length-005: singleton: UniProtKB:P0DG06,FAILED,1,UniProtKB:P0DG06,,,0.0,200,,singleton,True
+length-006,length-006-001,"length-006: all_intermediates: GO:0003006, GO:0030521, UniProtKB:P10275",FAILED,3,GO:0003006; GO:0030521; NCBIGene:367,,,0.0,200,,all_intermediates,True
+length-006,length-006-002,length-006: singleton: GO:0003006,FAILED,1,GO:0003006,,,0.0,200,,singleton,True
+length-006,length-006-003,length-006: singleton: GO:0030521,FAILED,1,GO:0030521,,,0.0,200,,singleton,True
+length-006,length-006-004,length-006: singleton: UniProtKB:P10275,FAILED,1,NCBIGene:367,,,0.0,200,,singleton,True
+length-007,length-007-001,"length-007: all_intermediates: CHEBI:16136, HP:0025249, MESH:D007641",FAILED,3,CHEBI:16136; HP:0025249; CHEBI:50176,,,0.0,200,,all_intermediates,True
+length-007,length-007-002,"length-007: all_intermediates: CHEBI:16136, MESH:D000900, NCBITaxon:1747",FAILED,3,CHEBI:16136; CHEBI:36047; NCBITaxon:1747,,,0.0,200,,all_intermediates,True
+length-007,length-007-003,"length-007: all_intermediates: GO:0031424, HP:0025249, MESH:D018168",FAILED,3,GO:0031424; HP:0025249; UMLS:C0140278,,,0.0,200,,all_intermediates,True
+length-007,length-007-004,length-007: singleton: CHEBI:16136,FAILED,1,CHEBI:16136,,,0.0,200,,singleton,True
+length-007,length-007-005,length-007: singleton: GO:0031424,FAILED,1,GO:0031424,,,0.0,200,,singleton,True
+length-007,length-007-006,length-007: singleton: HP:0025249,FAILED,1,HP:0025249,,,0.0,200,,singleton,True
+length-007,length-007-007,length-007: singleton: MESH:D000900,FAILED,1,CHEBI:36047,,,0.0,200,,singleton,True
+length-007,length-007-008,length-007: singleton: MESH:D007641,FAILED,1,CHEBI:50176,,,0.0,200,,singleton,True
+length-007,length-007-009,length-007: singleton: MESH:D018168,FAILED,1,UMLS:C0140278,,,0.0,200,,singleton,True
+length-007,length-007-010,length-007: singleton: NCBITaxon:1747,FAILED,1,NCBITaxon:1747,,,0.0,200,,singleton,True
+length-008,length-008-001,"length-008: all_intermediates: GO:0046656, NCBITaxon:55193, PFAM:PF00809",FAILED,3,GO:0046656; NCBITaxon:55193; PFAM:PF00809,,,0.0,200,,all_intermediates,True
+length-008,length-008-002,length-008: singleton: GO:0046656,FAILED,1,GO:0046656,,,0.0,200,,singleton,True
+length-008,length-008-003,length-008: singleton: NCBITaxon:55193,FAILED,1,NCBITaxon:55193,,,0.0,200,,singleton,True
+length-008,length-008-004,length-008: singleton: PFAM:PF00809,FAILED,1,PFAM:PF00809,,,0.0,200,,singleton,True
+length-009,length-009-001,"length-009: all_intermediates: GO:0046656, NCBITaxon:2, PFAM:PF00809",FAILED,3,GO:0046656; NCBITaxon:2; PFAM:PF00809,,,0.0,200,,all_intermediates,True
+length-009,length-009-002,length-009: singleton: GO:0046656,FAILED,1,GO:0046656,,,0.0,200,,singleton,True
+length-009,length-009-003,length-009: singleton: NCBITaxon:2,FAILED,1,NCBITaxon:2,,,0.0,200,,singleton,True
+length-009,length-009-004,length-009: singleton: PFAM:PF00809,FAILED,1,PFAM:PF00809,,,0.0,200,,singleton,True
+length-010,length-010-001,"length-010: all_intermediates: GO:0006939, GO:0008217, InterPro:IPR005446",FAILED,3,GO:0006939; GO:0008217; InterPro:IPR005446,,,0.0,200,,all_intermediates,True
+length-010,length-010-002,length-010: singleton: GO:0006939,FAILED,1,GO:0006939,,,0.0,200,,singleton,True
+length-010,length-010-003,length-010: singleton: GO:0008217,FAILED,1,GO:0008217,,,0.0,200,,singleton,True
+length-010,length-010-004,length-010: singleton: InterPro:IPR005446,FAILED,1,InterPro:IPR005446,,,0.0,200,,singleton,True
+length-011,length-011-001,"length-011: all_intermediates: GO:0006939, HP:0011037, UniProtKB:P25100",FAILED,3,GO:0006939; HP:0011037; NCBIGene:146,NCBIGene:146,,0.0,200,,all_intermediates,True
+length-011,length-011-002,length-011: singleton: GO:0006939,FAILED,1,GO:0006939,,,0.0,200,,singleton,True
+length-011,length-011-003,length-011: singleton: HP:0011037,FAILED,1,HP:0011037,,,0.0,200,,singleton,True
+length-011,length-011-004,length-011: singleton: UniProtKB:P25100,PASSED,1,NCBIGene:146,NCBIGene:146,19,0.23137821315975915,200,,singleton,True
+length-012,length-012-001,"length-012: all_intermediates: GO:0006260, NCBITaxon:1280, UniProtKB:Q2FYS4",FAILED,3,GO:0006260; NCBITaxon:1280; NCBIGene:3920058,,,0.0,200,,all_intermediates,True
+length-012,length-012-002,"length-012: all_intermediates: GO:0006260, NCBITaxon:1280, UniProtKB:Q2G2Q0",FAILED,3,GO:0006260; NCBITaxon:1280; NCBIGene:3919179,,,0.0,200,,all_intermediates,True
+length-012,length-012-003,length-012: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-012,length-012-004,length-012: singleton: NCBITaxon:1280,FAILED,1,NCBITaxon:1280,,,0.0,200,,singleton,True
+length-012,length-012-005,length-012: singleton: UniProtKB:Q2FYS4,FAILED,1,NCBIGene:3920058,,,0.0,200,,singleton,True
+length-012,length-012-006,length-012: singleton: UniProtKB:Q2G2Q0,FAILED,1,NCBIGene:3919179,,,0.0,200,,singleton,True
+length-013,length-013-001,"length-013: all_intermediates: GO:0009252, InterPro:IPR001460, NCBITaxon:1280",FAILED,3,GO:0009252; InterPro:IPR001460; NCBITaxon:1280,NCBITaxon:1280,,0.0,200,,all_intermediates,True
+length-013,length-013-002,length-013: singleton: GO:0009252,FAILED,1,GO:0009252,,,0.0,200,,singleton,True
+length-013,length-013-003,length-013: singleton: InterPro:IPR001460,FAILED,1,InterPro:IPR001460,,,0.0,200,,singleton,True
+length-013,length-013-004,length-013: singleton: NCBITaxon:1280,PASSED,1,NCBITaxon:1280,NCBITaxon:1280,23,0.21810429198553155,200,,singleton,True
+length-014,length-014-001,"length-014: all_intermediates: MESH:D000450, MESH:D005438, UniProtKB:P08235",PASSED,3,CHEBI:27584; CHEBI:50885; NCBIGene:4306,"CHEBI:27584,CHEBI:50885,NCBIGene:4306",5,0.38685280723454163,200,,all_intermediates,True
+length-014,length-014-002,length-014: singleton: MESH:D000450,PASSED,1,CHEBI:27584,CHEBI:27584,5,0.38685280723454163,200,,singleton,True
+length-014,length-014-003,length-014: singleton: MESH:D005438,PASSED,1,CHEBI:50885,CHEBI:50885,1,1.0,200,,singleton,True
+length-014,length-014-004,length-014: singleton: UniProtKB:P08235,PASSED,1,NCBIGene:4306,NCBIGene:4306,5,0.38685280723454163,200,,singleton,True
+length-015,length-015-001,"length-015: all_intermediates: CHEBI:8005, GO:0009274, NCBITaxon:1280",FAILED,3,CHEBI:8005; GO:0009274; NCBITaxon:1280,,,0.0,200,,all_intermediates,True
+length-015,length-015-002,length-015: singleton: CHEBI:8005,FAILED,1,CHEBI:8005,,,0.0,200,,singleton,True
+length-015,length-015-003,length-015: singleton: GO:0009274,FAILED,1,GO:0009274,,,0.0,200,,singleton,True
+length-015,length-015-004,length-015: singleton: NCBITaxon:1280,FAILED,1,NCBITaxon:1280,,,0.0,200,,singleton,True
+length-016,length-016-001,"length-016: all_intermediates: GO:0006954, GO:0038060, HP:0033050",FAILED,3,GO:0006954; GO:0038060; HP:0033050,HP:0033050,,0.0,200,,all_intermediates,True
+length-016,length-016-002,"length-016: all_intermediates: GO:0006954, HP:0033050, PFAM:PF06512",FAILED,3,GO:0006954; HP:0033050; PFAM:PF06512,HP:0033050,,0.0,200,,all_intermediates,True
+length-016,length-016-003,"length-016: all_intermediates: HP:0012531, HP:0033050, PFAM:PF06512",FAILED,3,HP:0012531; HP:0033050; PFAM:PF06512,HP:0033050,,0.0,200,,all_intermediates,True
+length-016,length-016-004,length-016: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-016,length-016-005,length-016: singleton: GO:0038060,FAILED,1,GO:0038060,,,0.0,200,,singleton,True
+length-016,length-016-006,length-016: singleton: HP:0012531,FAILED,1,HP:0012531,,,0.0,200,,singleton,True
+length-016,length-016-007,length-016: singleton: HP:0033050,PASSED,1,HP:0033050,HP:0033050,188,0.1322359088617821,200,,singleton,True
+length-016,length-016-008,length-016: singleton: PFAM:PF06512,FAILED,1,PFAM:PF06512,,,0.0,200,,singleton,True
+length-017,length-017-001,"length-017: all_intermediates: GO:0006265, InterPro:IPR013759, NCBITaxon:1313",FAILED,3,GO:0006265; InterPro:IPR013759; NCBITaxon:1313,NCBITaxon:1313,,0.0,200,,all_intermediates,True
+length-017,length-017-002,length-017: singleton: GO:0006265,FAILED,1,GO:0006265,,,0.0,200,,singleton,True
+length-017,length-017-003,length-017: singleton: InterPro:IPR013759,FAILED,1,InterPro:IPR013759,,,0.0,200,,singleton,True
+length-017,length-017-004,length-017: singleton: NCBITaxon:1313,PASSED,1,NCBITaxon:1313,NCBITaxon:1313,3,0.5,200,,singleton,True
+length-018,length-018-001,"length-018: all_intermediates: GO:0044787, NCBITaxon:2104, UniProtKB:P22446",FAILED,3,GO:0044787; NCBITaxon:2104; UniProtKB:P22446,NCBITaxon:2104,,0.0,200,,all_intermediates,True
+length-018,length-018-002,"length-018: all_intermediates: GO:0044787, NCBITaxon:2104, UniProtKB:P75352",FAILED,3,GO:0044787; NCBITaxon:2104; UniProtKB:P75352,NCBITaxon:2104,,0.0,200,,all_intermediates,True
+length-018,length-018-003,length-018: singleton: GO:0044787,FAILED,1,GO:0044787,,,0.0,200,,singleton,True
+length-018,length-018-004,length-018: singleton: NCBITaxon:2104,PASSED,1,NCBITaxon:2104,NCBITaxon:2104,122,0.1440400303421672,200,,singleton,True
+length-018,length-018-005,length-018: singleton: UniProtKB:P22446,FAILED,1,UniProtKB:P22446,,,0.0,200,,singleton,True
+length-018,length-018-006,length-018: singleton: UniProtKB:P75352,FAILED,1,UniProtKB:P75352,,,0.0,200,,singleton,True
+length-019,length-019-001,"length-019: all_intermediates: GO:0008283, REACT:R-HSA-109704, UniProtKB:P00533",FAILED,3,GO:0008283; REACT:R-HSA-109704; NCBIGene:1956,NCBIGene:1956,,0.0,200,,all_intermediates,True
+length-019,length-019-002,"length-019: all_intermediates: GO:0008283, REACT:R-HSA-5673001, UniProtKB:P00533",FAILED,3,GO:0008283; REACT:R-HSA-5673001; NCBIGene:1956,NCBIGene:1956,,0.0,200,,all_intermediates,True
+length-019,length-019-003,length-019: singleton: GO:0008283,FAILED,1,GO:0008283,,,0.0,200,,singleton,True
+length-019,length-019-004,length-019: singleton: REACT:R-HSA-109704,FAILED,1,REACT:R-HSA-109704,,,0.0,200,,singleton,True
+length-019,length-019-005,length-019: singleton: REACT:R-HSA-5673001,FAILED,1,REACT:R-HSA-5673001,,,0.0,200,,singleton,True
+length-019,length-019-006,length-019: singleton: UniProtKB:P00533,PASSED,1,NCBIGene:1956,NCBIGene:1956,8,0.31546487678572877,200,,singleton,True
+length-020,length-020-001,"length-020: all_intermediates: GO:0006412, NCBITaxon:138, UniProtKB:B5RLS3",FAILED,3,GO:0006412; NCBITaxon:138; UniProtKB:B5RLS3,NCBITaxon:138,,0.0,200,,all_intermediates,True
+length-020,length-020-002,"length-020: all_intermediates: GO:0006412, NCBITaxon:138, UniProtKB:B5RMG4",FAILED,3,GO:0006412; NCBITaxon:138; UniProtKB:B5RMG4,NCBITaxon:138,,0.0,200,,all_intermediates,True
+length-020,length-020-003,length-020: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-020,length-020-004,length-020: singleton: NCBITaxon:138,PASSED,1,NCBITaxon:138,NCBITaxon:138,313,0.12056006299427562,200,,singleton,True
+length-020,length-020-005,length-020: singleton: UniProtKB:B5RLS3,FAILED,1,UniProtKB:B5RLS3,,,0.0,200,,singleton,True
+length-020,length-020-006,length-020: singleton: UniProtKB:B5RMG4,FAILED,1,UniProtKB:B5RMG4,,,0.0,200,,singleton,True
+length-021,length-021-001,"length-021: all_intermediates: GO:0002441, GO:0004969, UniProtKB:P35367",FAILED,3,GO:0002441; GO:0004969; NCBIGene:3269,,,0.0,200,,all_intermediates,True
+length-021,length-021-002,length-021: singleton: GO:0002441,FAILED,1,GO:0002441,,,0.0,200,,singleton,True
+length-021,length-021-003,length-021: singleton: GO:0004969,FAILED,1,GO:0004969,,,0.0,200,,singleton,True
+length-021,length-021-004,length-021: singleton: UniProtKB:P35367,FAILED,1,NCBIGene:3269,,,0.0,200,,singleton,True
+length-022,length-022-001,"length-022: all_intermediates: GO:0051932, HP:0032792, InterPro:IPR006028",FAILED,3,GO:0051932; HP:0032792; InterPro:IPR006028,,,0.0,200,,all_intermediates,True
+length-022,length-022-002,length-022: singleton: GO:0051932,FAILED,1,GO:0051932,,,0.0,200,,singleton,True
+length-022,length-022-003,length-022: singleton: HP:0032792,FAILED,1,HP:0032792,,,0.0,200,,singleton,True
+length-022,length-022-004,length-022: singleton: InterPro:IPR006028,FAILED,1,InterPro:IPR006028,,,0.0,200,,singleton,True
+length-023,length-023-001,"length-023: all_intermediates: GO:0006695, MESH:D002784, UniProtKB:P04035",FAILED,3,GO:0006695; CHEBI:16113; NCBIGene:3156,"CHEBI:16113; CHEBI:16113,NCBIGene:3156; NCBIGene:3156",,0.0,200,,all_intermediates,True
+length-023,length-023-002,length-023: singleton: GO:0006695,FAILED,1,GO:0006695,,,0.0,200,,singleton,True
+length-023,length-023-003,length-023: singleton: MESH:D002784,PASSED,1,CHEBI:16113,CHEBI:16113,2,0.6309297535714575,200,,singleton,True
+length-023,length-023-004,length-023: singleton: UniProtKB:P04035,PASSED,1,NCBIGene:3156,NCBIGene:3156,2,0.6309297535714575,200,,singleton,True
+length-024,length-024-001,"length-024: all_intermediates: GO:0007283, GO:0030521, UniProtKB:P10275",FAILED,3,GO:0007283; GO:0030521; NCBIGene:367,NCBIGene:367,,0.0,200,,all_intermediates,True
+length-024,length-024-002,length-024: singleton: GO:0007283,FAILED,1,GO:0007283,,,0.0,200,,singleton,True
+length-024,length-024-003,length-024: singleton: GO:0030521,FAILED,1,GO:0030521,,,0.0,200,,singleton,True
+length-024,length-024-004,length-024: singleton: UniProtKB:P10275,PASSED,1,NCBIGene:367,NCBIGene:367,14,0.2559580248098155,200,,singleton,True
+length-025,length-025-001,"length-025: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P23219",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5742,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-025,length-025-002,"length-025: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P35354",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5743,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-025,length-025-003,length-025: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-025,length-025-004,length-025: singleton: MESH:D011453,PASSED,1,CHEBI:26333,CHEBI:26333,2,0.6309297535714575,200,,singleton,True
+length-025,length-025-005,length-025: singleton: UniProtKB:P23219,FAILED,1,NCBIGene:5742,,,0.0,200,,singleton,True
+length-025,length-025-006,length-025: singleton: UniProtKB:P35354,FAILED,1,NCBIGene:5743,,,0.0,200,,singleton,True
+length-026,length-026-001,"length-026: all_intermediates: CHEBI:23044, GO:0016209, UBERON:0000054",FAILED,3,CHEBI:23044; GO:0016209; UBERON:0000054,CHEBI:23044,,0.0,200,,all_intermediates,True
+length-026,length-026-002,length-026: singleton: CHEBI:23044,PASSED,1,CHEBI:23044,CHEBI:23044,39,0.18790182470910757,200,,singleton,True
+length-026,length-026-003,length-026: singleton: GO:0016209,FAILED,1,GO:0016209,,,0.0,200,,singleton,True
+length-026,length-026-004,length-026: singleton: UBERON:0000054,FAILED,1,UBERON:0000054,,,0.0,200,,singleton,True
+length-027,length-027-001,"length-027: all_intermediates: MESH:D004967, MESH:D059268, UniProtKB:P03372",FAILED,3,CHEBI:50114; MONDO:0001410; NCBIGene:2099,NCBIGene:2099,,0.0,200,,all_intermediates,True
+length-027,length-027-002,length-027: singleton: MESH:D004967,FAILED,1,CHEBI:50114,,,0.0,200,,singleton,True
+length-027,length-027-003,length-027: singleton: MESH:D059268,FAILED,1,MONDO:0001410,,,0.0,200,,singleton,True
+length-027,length-027-004,length-027: singleton: UniProtKB:P03372,PASSED,1,NCBIGene:2099,NCBIGene:2099,32,0.19823986317056053,200,,singleton,True
+length-028,length-028-001,"length-028: all_intermediates: GO:0000028, GO:0043043, NCBITaxon:2104",FAILED,3,GO:0000028; GO:0043043; NCBITaxon:2104,NCBITaxon:2104,,0.0,200,,all_intermediates,True
+length-028,length-028-002,"length-028: all_intermediates: GO:0043043, MESH:D012338, NCBITaxon:2104",FAILED,3,GO:0043043; MESH:D012338; NCBITaxon:2104,NCBITaxon:2104,,0.0,200,,all_intermediates,True
+length-028,length-028-003,length-028: singleton: GO:0000028,FAILED,1,GO:0000028,,,0.0,200,,singleton,True
+length-028,length-028-004,length-028: singleton: GO:0043043,FAILED,1,GO:0043043,,,0.0,200,,singleton,True
+length-028,length-028-005,length-028: singleton: MESH:D012338,FAILED,1,MESH:D012338,,,0.0,200,,singleton,True
+length-028,length-028-006,length-028: singleton: NCBITaxon:2104,PASSED,1,NCBITaxon:2104,NCBITaxon:2104,13,0.26264953503719357,200,,singleton,True
+length-029,length-029-001,"length-029: all_intermediates: GO:0016917, GO:0061534, MESH:D007319",FAILED,3,GO:0016917; GO:0061534; MONDO:0013600,MONDO:0013600,,0.0,200,,all_intermediates,True
+length-029,length-029-002,length-029: singleton: GO:0016917,FAILED,1,GO:0016917,,,0.0,200,,singleton,True
+length-029,length-029-003,length-029: singleton: GO:0061534,FAILED,1,GO:0061534,,,0.0,200,,singleton,True
+length-029,length-029-004,length-029: singleton: MESH:D007319,PASSED,1,MONDO:0013600,MONDO:0013600,118,0.14503646569481302,200,,singleton,True
+length-030,length-030-001,"length-030: all_intermediates: GO:0005886, GO:0019369, NCBITaxon:100942",FAILED,3,GO:0005886; GO:0019369; NCBITaxon:100942,GO:0019369,,0.0,200,,all_intermediates,True
+length-030,length-030-002,length-030: singleton: GO:0005886,FAILED,1,GO:0005886,,,0.0,200,,singleton,True
+length-030,length-030-003,length-030: singleton: GO:0019369,PASSED,1,GO:0019369,GO:0019369,25,0.21274605355336318,200,,singleton,True
+length-030,length-030-004,length-030: singleton: NCBITaxon:100942,FAILED,1,NCBITaxon:100942,,,0.0,200,,singleton,True
+length-031,length-031-001,"length-031: all_intermediates: GO:0006260, NCBITaxon:562, UniProtKB:P0AES4",FAILED,3,GO:0006260; NCBITaxon:562; UniProtKB:P0AES4,NCBITaxon:562,,0.0,200,,all_intermediates,True
+length-031,length-031-002,"length-031: all_intermediates: GO:0006260, NCBITaxon:562, UniProtKB:P0AFI2",FAILED,3,GO:0006260; NCBITaxon:562; UniProtKB:P0AFI2,NCBITaxon:562,,0.0,200,,all_intermediates,True
+length-031,length-031-003,length-031: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-031,length-031-004,length-031: singleton: NCBITaxon:562,PASSED,1,NCBITaxon:562,NCBITaxon:562,63,0.16666666666666666,200,,singleton,True
+length-031,length-031-005,length-031: singleton: UniProtKB:P0AES4,FAILED,1,UniProtKB:P0AES4,,,0.0,200,,singleton,True
+length-031,length-031-006,length-031: singleton: UniProtKB:P0AFI2,FAILED,1,UniProtKB:P0AFI2,,,0.0,200,,singleton,True
+length-032,length-032-001,"length-032: all_intermediates: GO:0030164, MESH:D005557, NCBITaxon:2",FAILED,3,GO:0030164; CHEBI:16842; NCBITaxon:2,CHEBI:16842,,0.0,200,,all_intermediates,True
+length-032,length-032-002,length-032: singleton: GO:0030164,FAILED,1,GO:0030164,,,0.0,200,,singleton,True
+length-032,length-032-003,length-032: singleton: MESH:D005557,PASSED,1,CHEBI:16842,CHEBI:16842,2,0.6309297535714575,200,,singleton,True
+length-032,length-032-004,length-032: singleton: NCBITaxon:2,FAILED,1,NCBITaxon:2,,,0.0,200,,singleton,True
+length-033,length-033-001,"length-033: all_intermediates: GO:0008219, GO:0034599, UniProtKB:P00390",FAILED,3,GO:0008219; GO:0034599; NCBIGene:2936,NCBIGene:2936,,0.0,200,,all_intermediates,True
+length-033,length-033-002,length-033: singleton: GO:0008219,FAILED,1,GO:0008219,,,0.0,200,,singleton,True
+length-033,length-033-003,length-033: singleton: GO:0034599,FAILED,1,GO:0034599,,,0.0,200,,singleton,True
+length-033,length-033-004,length-033: singleton: UniProtKB:P00390,PASSED,1,NCBIGene:2936,NCBIGene:2936,6,0.3562071871080222,200,,singleton,True
+length-034,length-034-001,"length-034: all_intermediates: GO:0061530, HP:0020219, InterPro:IPR001696",FAILED,3,GO:0061530; HP:0020219; InterPro:IPR001696,,,0.0,200,,all_intermediates,True
+length-034,length-034-002,"length-034: all_intermediates: GO:0061535, HP:0020219, InterPro:IPR001696",FAILED,3,GO:0061535; HP:0020219; InterPro:IPR001696,,,0.0,200,,all_intermediates,True
+length-034,length-034-003,"length-034: all_intermediates: GO:0061535, InterPro:IPR001696, MESH:D000066829",FAILED,3,GO:0061535; InterPro:IPR001696; MESH:D000066829,,,0.0,200,,all_intermediates,True
+length-034,length-034-004,length-034: singleton: GO:0061530,FAILED,1,GO:0061530,,,0.0,200,,singleton,True
+length-034,length-034-005,length-034: singleton: GO:0061535,FAILED,1,GO:0061535,,,0.0,200,,singleton,True
+length-034,length-034-006,length-034: singleton: HP:0020219,FAILED,1,HP:0020219,,,0.0,200,,singleton,True
+length-034,length-034-007,length-034: singleton: InterPro:IPR001696,FAILED,1,InterPro:IPR001696,,,0.0,200,,singleton,True
+length-034,length-034-008,length-034: singleton: MESH:D000066829,FAILED,1,MESH:D000066829,,,0.0,200,,singleton,True
+length-035,length-035-001,"length-035: all_intermediates: GO:0006260, GO:0009340, NCBITaxon:2",FAILED,3,GO:0006260; GO:0009340; NCBITaxon:2,,,0.0,200,,all_intermediates,True
+length-035,length-035-002,"length-035: all_intermediates: GO:0006260, GO:0120217, NCBITaxon:2",FAILED,3,GO:0006260; GO:0120217; NCBITaxon:2,,,0.0,200,,all_intermediates,True
+length-035,length-035-003,length-035: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-035,length-035-004,length-035: singleton: GO:0009340,FAILED,1,GO:0009340,,,0.0,200,,singleton,True
+length-035,length-035-005,length-035: singleton: GO:0120217,FAILED,1,GO:0120217,,,0.0,200,,singleton,True
+length-035,length-035-006,length-035: singleton: NCBITaxon:2,FAILED,1,NCBITaxon:2,,,0.0,200,,singleton,True
+length-036,length-036-001,"length-036: all_intermediates: GO:0006260, NCBITaxon:1313, UniProtKB:P72524",FAILED,3,GO:0006260; NCBITaxon:1313; UniProtKB:P72524,NCBITaxon:1313,,0.0,200,,all_intermediates,True
+length-036,length-036-002,"length-036: all_intermediates: GO:0006260, NCBITaxon:1313, UniProtKB:P72525",FAILED,3,GO:0006260; NCBITaxon:1313; UniProtKB:P72525,NCBITaxon:1313,,0.0,200,,all_intermediates,True
+length-036,length-036-003,length-036: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-036,length-036-004,length-036: singleton: NCBITaxon:1313,PASSED,1,NCBITaxon:1313,NCBITaxon:1313,77,0.15909880786929415,200,,singleton,True
+length-036,length-036-005,length-036: singleton: UniProtKB:P72524,FAILED,1,UniProtKB:P72524,,,0.0,200,,singleton,True
+length-036,length-036-006,length-036: singleton: UniProtKB:P72525,FAILED,1,UniProtKB:P72525,,,0.0,200,,singleton,True
+length-037,length-037-001,"length-037: all_intermediates: GO:0006696, NCBITaxon:237561, UniProtKB:P10613",FAILED,3,GO:0006696; NCBITaxon:237561; NCBIGene:3641571,,,0.0,200,,all_intermediates,True
+length-037,length-037-002,length-037: singleton: GO:0006696,FAILED,1,GO:0006696,,,0.0,200,,singleton,True
+length-037,length-037-003,length-037: singleton: NCBITaxon:237561,FAILED,1,NCBITaxon:237561,,,0.0,200,,singleton,True
+length-037,length-037-004,length-037: singleton: UniProtKB:P10613,FAILED,1,NCBIGene:3641571,,,0.0,200,,singleton,True
+length-038,length-038-001,"length-038: all_intermediates: GO:0006954, NCBITaxon:1747, REACT:R-HSA-181438",FAILED,3,GO:0006954; NCBITaxon:1747; REACT:R-HSA-181438,NCBITaxon:1747,,0.0,200,,all_intermediates,True
+length-038,length-038-002,length-038: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-038,length-038-003,length-038: singleton: NCBITaxon:1747,PASSED,1,NCBITaxon:1747,NCBITaxon:1747,399,0.11568910657987957,200,,singleton,True
+length-038,length-038-004,length-038: singleton: REACT:R-HSA-181438,FAILED,1,REACT:R-HSA-181438,,,0.0,200,,singleton,True
+length-039,length-039-001,"length-039: all_intermediates: GO:0090592, HP:0031377, UniProtKB:P23921",FAILED,3,GO:0090592; HP:0031377; NCBIGene:6240,NCBIGene:6240,,0.0,200,,all_intermediates,True
+length-039,length-039-002,length-039: singleton: GO:0090592,FAILED,1,GO:0090592,,,0.0,200,,singleton,True
+length-039,length-039-003,length-039: singleton: HP:0031377,FAILED,1,HP:0031377,,,0.0,200,,singleton,True
+length-039,length-039-004,length-039: singleton: UniProtKB:P23921,PASSED,1,NCBIGene:6240,NCBIGene:6240,384,0.1164318576678623,200,,singleton,True
+length-040,length-040-001,"length-040: all_intermediates: HP:0007906, UBERON:0001796, UniProtKB:P07550",FAILED,3,HP:0007906; UBERON:0001796; NCBIGene:154,HP:0007906; NCBIGene:154,,0.0,200,,all_intermediates,True
+length-040,length-040-002,"length-040: all_intermediates: HP:0007906, UBERON:0001796, UniProtKB:P08588",FAILED,3,HP:0007906; UBERON:0001796; NCBIGene:153,HP:0007906; NCBIGene:153,,0.0,200,,all_intermediates,True
+length-040,length-040-003,length-040: singleton: HP:0007906,PASSED,1,HP:0007906,HP:0007906,49,0.17718382013555792,200,,singleton,True
+length-040,length-040-004,length-040: singleton: UBERON:0001796,FAILED,1,UBERON:0001796,,,0.0,200,,singleton,True
+length-040,length-040-005,length-040: singleton: UniProtKB:P07550,PASSED,1,NCBIGene:154,NCBIGene:154,34,0.1949590218937863,200,,singleton,True
+length-040,length-040-006,length-040: singleton: UniProtKB:P08588,PASSED,1,NCBIGene:153,NCBIGene:153,3,0.5,200,,singleton,True
+length-041,length-041-001,"length-041: all_intermediates: GO:0006260, HP:0031377, MESH:D004247",FAILED,3,GO:0006260; HP:0031377; CHEBI:16991,,,0.0,200,,all_intermediates,True
+length-041,length-041-002,length-041: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-041,length-041-003,length-041: singleton: HP:0031377,FAILED,1,HP:0031377,,,0.0,200,,singleton,True
+length-041,length-041-004,length-041: singleton: MESH:D004247,FAILED,1,CHEBI:16991,,,0.0,200,,singleton,True
+length-042,length-042-001,"length-042: all_intermediates: GO:0001963, MESH:D004295, UniProtKB:P35462",FAILED,3,GO:0001963; UMLS:C0013023; NCBIGene:1814,NCBIGene:1814,,0.0,200,,all_intermediates,True
+length-042,length-042-002,length-042: singleton: GO:0001963,FAILED,1,GO:0001963,,,0.0,200,,singleton,True
+length-042,length-042-003,length-042: singleton: MESH:D004295,FAILED,1,UMLS:C0013023,,,0.0,200,,singleton,True
+length-042,length-042-004,length-042: singleton: UniProtKB:P35462,PASSED,1,NCBIGene:1814,NCBIGene:1814,343,0.11867654638337483,200,,singleton,True
+length-043,length-043-001,"length-043: all_intermediates: GO:0006696, InterPro:IPR001128, NCBITaxon:5551",FAILED,3,GO:0006696; InterPro:IPR001128; NCBITaxon:5551,,,0.0,200,,all_intermediates,True
+length-043,length-043-002,length-043: singleton: GO:0006696,FAILED,1,GO:0006696,,,0.0,200,,singleton,True
+length-043,length-043-003,length-043: singleton: InterPro:IPR001128,FAILED,1,InterPro:IPR001128,,,0.0,200,,singleton,True
+length-043,length-043-004,length-043: singleton: NCBITaxon:5551,FAILED,1,NCBITaxon:5551,,,0.0,200,,singleton,True
+length-044,length-044-001,"length-044: all_intermediates: GO:0005183, GO:0034699, MESH:D007986",FAILED,3,GO:0005183; GO:0034699; UMLS:C0023607,,,0.0,200,,all_intermediates,True
+length-044,length-044-002,length-044: singleton: GO:0005183,FAILED,1,GO:0005183,,,0.0,200,,singleton,True
+length-044,length-044-003,length-044: singleton: GO:0034699,FAILED,1,GO:0034699,,,0.0,200,,singleton,True
+length-044,length-044-004,length-044: singleton: MESH:D007986,FAILED,1,UMLS:C0023607,,,0.0,200,,singleton,True
+length-045,length-045-001,"length-045: all_intermediates: GO:0002441, GO:0004969, UniProtKB:P35367",FAILED,3,GO:0002441; GO:0004969; NCBIGene:3269,GO:0004969; NCBIGene:3269,,0.0,200,,all_intermediates,True
+length-045,length-045-002,length-045: singleton: GO:0002441,FAILED,1,GO:0002441,,,0.0,200,,singleton,True
+length-045,length-045-003,length-045: singleton: GO:0004969,PASSED,1,GO:0004969,GO:0004969,468,0.11269581318369601,200,,singleton,True
+length-045,length-045-004,length-045: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,2,0.6309297535714575,200,,singleton,True
+length-046,length-046-001,"length-046: all_intermediates: GO:0042438, MESH:D008543, UniProtKB:P14679",FAILED,3,GO:0042438; CHEBI:25179; NCBIGene:7299,"CHEBI:25179; CHEBI:25179,NCBIGene:7299; GO:0042438,CHEBI:25179; NCBIGene:7299",,0.0,200,,all_intermediates,True
+length-046,length-046-002,length-046: singleton: GO:0042438,PASSED,1,GO:0042438,GO:0042438,8,0.31546487678572877,200,,singleton,True
+length-046,length-046-003,length-046: singleton: MESH:D008543,PASSED,1,CHEBI:25179,CHEBI:25179,6,0.3562071871080222,200,,singleton,True
+length-046,length-046-004,length-046: singleton: UniProtKB:P14679,PASSED,1,NCBIGene:7299,NCBIGene:7299,57,0.17070727966372012,200,,singleton,True
+length-047,length-047-001,"length-047: all_intermediates: GO:0016032, NCBITaxon:10298, UniProtKB:P03200",FAILED,3,GO:0016032; NCBITaxon:10298; NCBIGene:3783713,NCBITaxon:10298,,0.0,200,,all_intermediates,True
+length-047,length-047-002,length-047: singleton: GO:0016032,FAILED,1,GO:0016032,,,0.0,200,,singleton,True
+length-047,length-047-003,length-047: singleton: NCBITaxon:10298,PASSED,1,NCBITaxon:10298,NCBITaxon:10298,95,0.15186115333086322,200,,singleton,True
+length-047,length-047-004,length-047: singleton: UniProtKB:P03200,FAILED,1,NCBIGene:3783713,,,0.0,200,,singleton,True
+length-048,length-048-001,"length-048: all_intermediates: GO:0006954, MESH:D012701, UniProtKB:P21397",NO_RESULTS,3,GO:0006954; CHEBI:28790; NCBIGene:4128,,,0.0,200,No results,all_intermediates,True
+length-048,length-048-002,length-048: singleton: GO:0006954,NO_RESULTS,1,GO:0006954,,,0.0,200,No results,singleton,True
+length-048,length-048-003,length-048: singleton: MESH:D012701,NO_RESULTS,1,CHEBI:28790,,,0.0,200,No results,singleton,True
+length-048,length-048-004,length-048: singleton: UniProtKB:P21397,NO_RESULTS,1,NCBIGene:4128,,,0.0,200,No results,singleton,True
+length-049,length-049-001,"length-049: all_intermediates: GO:0009252, NCBITaxon:562, UniProtKB:P0AD65",FAILED,3,GO:0009252; NCBITaxon:562; UniProtKB:P0AD65,,,0.0,200,,all_intermediates,True
+length-049,length-049-002,length-049: singleton: GO:0009252,FAILED,1,GO:0009252,,,0.0,200,,singleton,True
+length-049,length-049-003,length-049: singleton: NCBITaxon:562,FAILED,1,NCBITaxon:562,,,0.0,200,,singleton,True
+length-049,length-049-004,length-049: singleton: UniProtKB:P0AD65,FAILED,1,UniProtKB:P0AD65,,,0.0,200,,singleton,True
+length-050,length-050-001,"length-050: all_intermediates: GO:0006412, MESH:D012338, NCBITaxon:38301",FAILED,3,GO:0006412; MESH:D012338; NCBITaxon:38301,,,0.0,200,,all_intermediates,True
+length-050,length-050-002,length-050: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-050,length-050-003,length-050: singleton: MESH:D012338,FAILED,1,MESH:D012338,,,0.0,200,,singleton,True
+length-050,length-050-004,length-050: singleton: NCBITaxon:38301,FAILED,1,NCBITaxon:38301,,,0.0,200,,singleton,True
+length-051,length-051-001,"length-051: all_intermediates: CL:0000317, GO:0043627, UniProtKB:P03372",FAILED,3,CL:0000317; GO:0043627; NCBIGene:2099,NCBIGene:2099,,0.0,200,,all_intermediates,True
+length-051,length-051-002,"length-051: all_intermediates: CL:0000317, GO:0043627, UniProtKB:Q92731",FAILED,3,CL:0000317; GO:0043627; NCBIGene:2100,NCBIGene:2100,,0.0,200,,all_intermediates,True
+length-051,length-051-003,length-051: singleton: CL:0000317,FAILED,1,CL:0000317,,,0.0,200,,singleton,True
+length-051,length-051-004,length-051: singleton: GO:0043627,FAILED,1,GO:0043627,,,0.0,200,,singleton,True
+length-051,length-051-005,length-051: singleton: UniProtKB:P03372,PASSED,1,NCBIGene:2099,NCBIGene:2099,311,0.12069420090716126,200,,singleton,True
+length-051,length-051-006,length-051: singleton: UniProtKB:Q92731,PASSED,1,NCBIGene:2100,NCBIGene:2100,208,0.12974612741705907,200,,singleton,True
+length-052,length-052-001,"length-052: all_intermediates: GO:0006954, MESH:D006632, UniProtKB:P35367",FAILED,3,GO:0006954; CHEBI:18295; NCBIGene:3269,"CHEBI:18295; CHEBI:18295,NCBIGene:3269; NCBIGene:3269",,0.0,200,,all_intermediates,True
+length-052,length-052-002,length-052: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-052,length-052-003,length-052: singleton: MESH:D006632,PASSED,1,CHEBI:18295,CHEBI:18295,2,0.6309297535714575,200,,singleton,True
+length-052,length-052-004,length-052: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,2,0.6309297535714575,200,,singleton,True
+length-053,length-053-001,"length-053: all_intermediates: GO:0039694, NCBITaxon:11103, UniProtKB:P87764",FAILED,3,GO:0039694; NCBITaxon:11103; UniProtKB:P87764,,,0.0,200,,all_intermediates,True
+length-053,length-053-002,length-053: singleton: GO:0039694,FAILED,1,GO:0039694,,,0.0,200,,singleton,True
+length-053,length-053-003,length-053: singleton: NCBITaxon:11103,FAILED,1,NCBITaxon:11103,,,0.0,200,,singleton,True
+length-053,length-053-004,length-053: singleton: UniProtKB:P87764,FAILED,1,UniProtKB:P87764,,,0.0,200,,singleton,True
+length-054,length-054-001,"length-054: all_intermediates: GO:0061527, HP:0100033, UniProtKB:P14416",FAILED,3,GO:0061527; MONDO:0002420; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-054,length-054-002,length-054: singleton: GO:0061527,FAILED,1,GO:0061527,,,0.0,200,,singleton,True
+length-054,length-054-003,length-054: singleton: HP:0100033,FAILED,1,MONDO:0002420,,,0.0,200,,singleton,True
+length-054,length-054-004,length-054: singleton: UniProtKB:P14416,PASSED,1,NCBIGene:1813,NCBIGene:1813,286,0.12247537038455213,200,,singleton,True
+length-055,length-055-001,"length-055: all_intermediates: GO:0008219, GO:0034599, UniProtKB:P00390",FAILED,3,GO:0008219; GO:0034599; NCBIGene:2936,NCBIGene:2936,,0.0,200,,all_intermediates,True
+length-055,length-055-002,length-055: singleton: GO:0008219,FAILED,1,GO:0008219,,,0.0,200,,singleton,True
+length-055,length-055-003,length-055: singleton: GO:0034599,FAILED,1,GO:0034599,,,0.0,200,,singleton,True
+length-055,length-055-004,length-055: singleton: UniProtKB:P00390,PASSED,1,NCBIGene:2936,NCBIGene:2936,39,0.18790182470910757,200,,singleton,True
+length-056,length-056-001,"length-056: all_intermediates: GO:0070295, REACT:R-HSA-432040, UniProtKB:P30518",FAILED,3,GO:0070295; GO:0003091; NCBIGene:554,"GO:0070295,NCBIGene:554; NCBIGene:554",,0.0,200,,all_intermediates,True
+length-056,length-056-002,length-056: singleton: GO:0070295,PASSED,1,GO:0070295,GO:0070295,16,0.24465054211822604,200,,singleton,True
+length-056,length-056-003,length-056: singleton: REACT:R-HSA-432040,FAILED,1,GO:0003091,,,0.0,200,,singleton,True
+length-056,length-056-004,length-056: singleton: UniProtKB:P30518,PASSED,1,NCBIGene:554,NCBIGene:554,14,0.2559580248098155,200,,singleton,True
+length-057,length-057-001,"length-057: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P23219",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5742,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-057,length-057-002,"length-057: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P35354",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5743,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-057,length-057-003,length-057: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-057,length-057-004,length-057: singleton: MESH:D011453,PASSED,1,CHEBI:26333,CHEBI:26333,104,0.14893706185882832,200,,singleton,True
+length-057,length-057-005,length-057: singleton: UniProtKB:P23219,FAILED,1,NCBIGene:5742,,,0.0,200,,singleton,True
+length-057,length-057-006,length-057: singleton: UniProtKB:P35354,FAILED,1,NCBIGene:5743,,,0.0,200,,singleton,True
+length-058,length-058-001,"length-058: all_intermediates: GO:0039693, NCBITaxon:10298, PFAM:PF11590",FAILED,3,GO:0039693; NCBITaxon:10298; PFAM:PF11590,NCBITaxon:10298,,0.0,200,,all_intermediates,True
+length-058,length-058-002,"length-058: all_intermediates: GO:0039693, NCBITaxon:10310, PFAM:PF11590",FAILED,3,GO:0039693; NCBITaxon:10310; PFAM:PF11590,NCBITaxon:10310,,0.0,200,,all_intermediates,True
+length-058,length-058-003,length-058: singleton: GO:0039693,FAILED,1,GO:0039693,,,0.0,200,,singleton,True
+length-058,length-058-004,length-058: singleton: NCBITaxon:10298,PASSED,1,NCBITaxon:10298,NCBITaxon:10298,8,0.31546487678572877,200,,singleton,True
+length-058,length-058-005,length-058: singleton: NCBITaxon:10310,PASSED,1,NCBITaxon:10310,NCBITaxon:10310,279,0.12301207842260681,200,,singleton,True
+length-058,length-058-006,length-058: singleton: PFAM:PF11590,FAILED,1,PFAM:PF11590,,,0.0,200,,singleton,True
+length-059,length-059-001,"length-059: all_intermediates: GO:0030421, GO:0120054, MESH:D054368",FAILED,3,GO:0030421; GO:0120054; MESH:D054368,,,0.0,200,,all_intermediates,True
+length-059,length-059-002,length-059: singleton: GO:0030421,FAILED,1,GO:0030421,,,0.0,200,,singleton,True
+length-059,length-059-003,length-059: singleton: GO:0120054,FAILED,1,GO:0120054,,,0.0,200,,singleton,True
+length-059,length-059-004,length-059: singleton: MESH:D054368,FAILED,1,MESH:D054368,,,0.0,200,,singleton,True
+length-060,length-060-001,"length-060: all_intermediates: GO:0035635, NCBITaxon:1392, UniProtKB:P13423",FAILED,3,GO:0035635; NCBITaxon:1392; NCBIGene:45025512,NCBITaxon:1392,,0.0,200,,all_intermediates,True
+length-060,length-060-002,length-060: singleton: GO:0035635,FAILED,1,GO:0035635,,,0.0,200,,singleton,True
+length-060,length-060-003,length-060: singleton: NCBITaxon:1392,PASSED,1,NCBITaxon:1392,NCBITaxon:1392,144,0.13927752948720412,200,,singleton,True
+length-060,length-060-004,length-060: singleton: UniProtKB:P13423,FAILED,1,NCBIGene:45025512,,,0.0,200,,singleton,True
+length-061,length-061-001,"length-061: all_intermediates: GO:0006695, MESH:D002784, UniProtKB:P04035",FAILED,3,GO:0006695; CHEBI:16113; NCBIGene:3156,"CHEBI:16113; CHEBI:16113,NCBIGene:3156; GO:0006695,NCBIGene:3156; NCBIGene:3156",,0.0,200,,all_intermediates,True
+length-061,length-061-002,length-061: singleton: GO:0006695,PASSED,1,GO:0006695,GO:0006695,202,0.1304574268895465,200,,singleton,True
+length-061,length-061-003,length-061: singleton: MESH:D002784,PASSED,1,CHEBI:16113,CHEBI:16113,3,0.5,200,,singleton,True
+length-061,length-061-004,length-061: singleton: UniProtKB:P04035,PASSED,1,NCBIGene:3156,NCBIGene:3156,20,0.227670248696953,200,,singleton,True
+length-062,length-062-001,"length-062: all_intermediates: GO:0006412, NCBITaxon:1280, UniProtKB:P68790",FAILED,3,GO:0006412; NCBITaxon:1280; UniProtKB:P68790,,,0.0,200,,all_intermediates,True
+length-062,length-062-002,length-062: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-062,length-062-003,length-062: singleton: NCBITaxon:1280,FAILED,1,NCBITaxon:1280,,,0.0,200,,singleton,True
+length-062,length-062-004,length-062: singleton: UniProtKB:P68790,FAILED,1,UniProtKB:P68790,,,0.0,200,,singleton,True
+length-063,length-063-001,"length-063: all_intermediates: GO:0006412, GO:0044391, NCBITaxon:777",FAILED,3,GO:0006412; GO:0044391; NCBITaxon:777,,,0.0,200,,all_intermediates,True
+length-063,length-063-002,length-063: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-063,length-063-003,length-063: singleton: GO:0044391,FAILED,1,GO:0044391,,,0.0,200,,singleton,True
+length-063,length-063-004,length-063: singleton: NCBITaxon:777,FAILED,1,NCBITaxon:777,,,0.0,200,,singleton,True
+length-064,length-064-001,"length-064: all_intermediates: GO:0002441, GO:0004969, UniProtKB:P35367",FAILED,3,GO:0002441; GO:0004969; NCBIGene:3269,NCBIGene:3269,,0.0,200,,all_intermediates,True
+length-064,length-064-002,length-064: singleton: GO:0002441,FAILED,1,GO:0002441,,,0.0,200,,singleton,True
+length-064,length-064-003,length-064: singleton: GO:0004969,FAILED,1,GO:0004969,,,0.0,200,,singleton,True
+length-064,length-064-004,length-064: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,6,0.3562071871080222,200,,singleton,True
+length-065,length-065-001,"length-065: all_intermediates: GO:0042310, HP:0032263, UniProtKB:P08588",FAILED,3,GO:0042310; HP:0032263; NCBIGene:153,NCBIGene:153,,0.0,200,,all_intermediates,True
+length-065,length-065-002,length-065: singleton: GO:0042310,FAILED,1,GO:0042310,,,0.0,200,,singleton,True
+length-065,length-065-003,length-065: singleton: HP:0032263,FAILED,1,HP:0032263,,,0.0,200,,singleton,True
+length-065,length-065-004,length-065: singleton: UniProtKB:P08588,PASSED,1,NCBIGene:153,NCBIGene:153,47,0.17905223175104137,200,,singleton,True
+length-066,length-066-001,"length-066: all_intermediates: GO:0004969, GO:0042311, UniProtKB:P35367",FAILED,3,GO:0004969; GO:0042311; NCBIGene:3269,NCBIGene:3269,,0.0,200,,all_intermediates,True
+length-066,length-066-002,length-066: singleton: GO:0004969,FAILED,1,GO:0004969,,,0.0,200,,singleton,True
+length-066,length-066-003,length-066: singleton: GO:0042311,FAILED,1,GO:0042311,,,0.0,200,,singleton,True
+length-066,length-066-004,length-066: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,5,0.38685280723454163,200,,singleton,True
+length-067,length-067-001,"length-067: all_intermediates: GO:0006265, InterPro:IPR013759, NCBITaxon:2",FAILED,3,GO:0006265; InterPro:IPR013759; NCBITaxon:2,,,0.0,200,,all_intermediates,True
+length-067,length-067-002,length-067: singleton: GO:0006265,FAILED,1,GO:0006265,,,0.0,200,,singleton,True
+length-067,length-067-003,length-067: singleton: InterPro:IPR013759,FAILED,1,InterPro:IPR013759,,,0.0,200,,singleton,True
+length-067,length-067-004,length-067: singleton: NCBITaxon:2,FAILED,1,NCBITaxon:2,,,0.0,200,,singleton,True
+length-068,length-068-001,"length-068: all_intermediates: GO:0006260, NCBITaxon:623, UniProtKB:P0AES5",FAILED,3,GO:0006260; NCBITaxon:623; UniProtKB:P0AES5,,,0.0,200,,all_intermediates,True
+length-068,length-068-002,"length-068: all_intermediates: GO:0006260, NCBITaxon:623, UniProtKB:P0AFI4",FAILED,3,GO:0006260; NCBITaxon:623; UniProtKB:P0AFI4,,,0.0,200,,all_intermediates,True
+length-068,length-068-003,length-068: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-068,length-068-004,length-068: singleton: NCBITaxon:623,FAILED,1,NCBITaxon:623,,,0.0,200,,singleton,True
+length-068,length-068-005,length-068: singleton: UniProtKB:P0AES5,FAILED,1,UniProtKB:P0AES5,,,0.0,200,,singleton,True
+length-068,length-068-006,length-068: singleton: UniProtKB:P0AFI4,FAILED,1,UniProtKB:P0AFI4,,,0.0,200,,singleton,True
+length-069,length-069-001,"length-069: all_intermediates: GO:0000305, MESH:D004247, NCBITaxon:5693",FAILED,3,GO:0000305; CHEBI:16991; NCBITaxon:5693,,,0.0,200,,all_intermediates,True
+length-069,length-069-002,length-069: singleton: GO:0000305,FAILED,1,GO:0000305,,,0.0,200,,singleton,True
+length-069,length-069-003,length-069: singleton: MESH:D004247,FAILED,1,CHEBI:16991,,,0.0,200,,singleton,True
+length-069,length-069-004,length-069: singleton: NCBITaxon:5693,FAILED,1,NCBITaxon:5693,,,0.0,200,,singleton,True
+length-070,length-070-001,"length-070: all_intermediates: GO:0006260, InterPro:IPR013760, NCBITaxon:1280",FAILED,3,GO:0006260; InterPro:IPR013760; NCBITaxon:1280,,,0.0,200,,all_intermediates,True
+length-070,length-070-002,"length-070: all_intermediates: GO:0006260, InterPro:IPR035516, NCBITaxon:1280",FAILED,3,GO:0006260; InterPro:IPR035516; NCBITaxon:1280,,,0.0,200,,all_intermediates,True
+length-070,length-070-003,length-070: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-070,length-070-004,length-070: singleton: InterPro:IPR013760,FAILED,1,InterPro:IPR013760,,,0.0,200,,singleton,True
+length-070,length-070-005,length-070: singleton: InterPro:IPR035516,FAILED,1,InterPro:IPR035516,,,0.0,200,,singleton,True
+length-070,length-070-006,length-070: singleton: NCBITaxon:1280,FAILED,1,NCBITaxon:1280,,,0.0,200,,singleton,True
+length-071,length-071-001,"length-071: all_intermediates: GO:0061527, MESH:D004298, UniProtKB:P14416",FAILED,3,GO:0061527; CHEBI:18243; NCBIGene:1813,CHEBI:18243; NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-071,length-071-002,length-071: singleton: GO:0061527,FAILED,1,GO:0061527,,,0.0,200,,singleton,True
+length-071,length-071-003,length-071: singleton: MESH:D004298,PASSED,1,CHEBI:18243,CHEBI:18243,71,0.16207652439312228,200,,singleton,True
+length-071,length-071-004,length-071: singleton: UniProtKB:P14416,PASSED,1,NCBIGene:1813,NCBIGene:1813,5,0.38685280723454163,200,,singleton,True
+length-072,length-072-001,"length-072: all_intermediates: GO:0002441, GO:0004969, UniProtKB:P35367",FAILED,3,GO:0002441; GO:0004969; NCBIGene:3269,NCBIGene:3269,,0.0,200,,all_intermediates,True
+length-072,length-072-002,length-072: singleton: GO:0002441,FAILED,1,GO:0002441,,,0.0,200,,singleton,True
+length-072,length-072-003,length-072: singleton: GO:0004969,FAILED,1,GO:0004969,,,0.0,200,,singleton,True
+length-072,length-072-004,length-072: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,3,0.5,200,,singleton,True
+length-073,length-073-001,"length-073: all_intermediates: GO:0055074, HP:0004363, UniProtKB:Q03431",FAILED,3,GO:0055074; HP:0004363; NCBIGene:5745,NCBIGene:5745,,0.0,200,,all_intermediates,True
+length-073,length-073-002,length-073: singleton: GO:0055074,FAILED,1,GO:0055074,,,0.0,200,,singleton,True
+length-073,length-073-003,length-073: singleton: HP:0004363,FAILED,1,HP:0004363,,,0.0,200,,singleton,True
+length-073,length-073-004,length-073: singleton: UniProtKB:Q03431,PASSED,1,NCBIGene:5745,NCBIGene:5745,7,0.3333333333333333,200,,singleton,True
+length-074,length-074-001,"length-074: all_intermediates: GO:0009061, InterPro:IPR005884, NCBITaxon:51028",FAILED,3,GO:0009061; InterPro:IPR005884; NCBITaxon:51028,,,0.0,200,,all_intermediates,True
+length-074,length-074-002,length-074: singleton: GO:0009061,FAILED,1,GO:0009061,,,0.0,200,,singleton,True
+length-074,length-074-003,length-074: singleton: InterPro:IPR005884,FAILED,1,InterPro:IPR005884,,,0.0,200,,singleton,True
+length-074,length-074-004,length-074: singleton: NCBITaxon:51028,FAILED,1,NCBITaxon:51028,,,0.0,200,,singleton,True
+length-075,length-075-001,"length-075: all_intermediates: CL:0001064, GO:0008283, InterPro:IPR016248",FAILED,3,CL:0001064; GO:0008283; InterPro:IPR016248,,,0.0,200,,all_intermediates,True
+length-075,length-075-002,"length-075: all_intermediates: CL:0001064, GO:0008283, UniProtKB:P07949",FAILED,3,CL:0001064; GO:0008283; NCBIGene:5979,NCBIGene:5979,,0.0,200,,all_intermediates,True
+length-075,length-075-003,"length-075: all_intermediates: CL:0001064, GO:0008283, UniProtKB:P10721",FAILED,3,CL:0001064; GO:0008283; NCBIGene:3815,NCBIGene:3815,,0.0,200,,all_intermediates,True
+length-075,length-075-004,"length-075: all_intermediates: CL:0001064, GO:0008283, UniProtKB:P16234",FAILED,3,CL:0001064; GO:0008283; NCBIGene:5156,NCBIGene:5156,,0.0,200,,all_intermediates,True
+length-075,length-075-005,length-075: singleton: CL:0001064,FAILED,1,CL:0001064,,,0.0,200,,singleton,True
+length-075,length-075-006,length-075: singleton: GO:0008283,FAILED,1,GO:0008283,,,0.0,200,,singleton,True
+length-075,length-075-007,length-075: singleton: InterPro:IPR016248,FAILED,1,InterPro:IPR016248,,,0.0,200,,singleton,True
+length-075,length-075-008,length-075: singleton: UniProtKB:P07949,PASSED,1,NCBIGene:5979,NCBIGene:5979,56,0.17144160057391347,200,,singleton,True
+length-075,length-075-009,length-075: singleton: UniProtKB:P10721,PASSED,1,NCBIGene:3815,NCBIGene:3815,61,0.16794877895704194,200,,singleton,True
+length-075,length-075-010,length-075: singleton: UniProtKB:P16234,PASSED,1,NCBIGene:5156,NCBIGene:5156,3,0.5,200,,singleton,True
+length-076,length-076-001,"length-076: all_intermediates: GO:0009273, GO:0051301, NCBITaxon:1280",FAILED,3,GO:0009273; GO:0051301; NCBITaxon:1280,,,0.0,200,,all_intermediates,True
+length-076,length-076-002,length-076: singleton: GO:0009273,FAILED,1,GO:0009273,,,0.0,200,,singleton,True
+length-076,length-076-003,length-076: singleton: GO:0051301,FAILED,1,GO:0051301,,,0.0,200,,singleton,True
+length-076,length-076-004,length-076: singleton: NCBITaxon:1280,FAILED,1,NCBITaxon:1280,,,0.0,200,,singleton,True
+length-077,length-077-001,"length-077: all_intermediates: GO:0006954, GO:0043117, UniProtKB:P35367",FAILED,3,GO:0006954; GO:0043117; NCBIGene:3269,NCBIGene:3269,,0.0,200,,all_intermediates,True
+length-077,length-077-002,"length-077: all_intermediates: GO:0006954, GO:0043312, UniProtKB:P25105",FAILED,3,GO:0006954; GO:0043312; NCBIGene:5724,NCBIGene:5724,,0.0,200,,all_intermediates,True
+length-077,length-077-003,length-077: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-077,length-077-004,length-077: singleton: GO:0043117,FAILED,1,GO:0043117,,,0.0,200,,singleton,True
+length-077,length-077-005,length-077: singleton: GO:0043312,FAILED,1,GO:0043312,,,0.0,200,,singleton,True
+length-077,length-077-006,length-077: singleton: UniProtKB:P25105,PASSED,1,NCBIGene:5724,NCBIGene:5724,37,0.1905514124267734,200,,singleton,True
+length-077,length-077-007,length-077: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,13,0.26264953503719357,200,,singleton,True
+length-078,length-078-001,"length-078: all_intermediates: GO:0006954, UniProtKB:P13612, UniProtKB:Q13477",FAILED,3,GO:0006954; NCBIGene:3676; NCBIGene:8174,NCBIGene:3676; NCBIGene:8174,,0.0,200,,all_intermediates,True
+length-078,length-078-002,"length-078: all_intermediates: GO:0006954, UniProtKB:P26010, UniProtKB:Q13477",FAILED,3,GO:0006954; NCBIGene:3695; NCBIGene:8174,NCBIGene:3695; NCBIGene:8174,,0.0,200,,all_intermediates,True
+length-078,length-078-003,"length-078: all_intermediates: GO:0072676, UniProtKB:P13612, UniProtKB:Q13477",FAILED,3,GO:0072676; NCBIGene:3676; NCBIGene:8174,NCBIGene:3676; NCBIGene:8174,,0.0,200,,all_intermediates,True
+length-078,length-078-004,"length-078: all_intermediates: GO:0072676, UniProtKB:P26010, UniProtKB:Q13477",FAILED,3,GO:0072676; NCBIGene:3695; NCBIGene:8174,NCBIGene:3695; NCBIGene:8174,,0.0,200,,all_intermediates,True
+length-078,length-078-005,length-078: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-078,length-078-006,length-078: singleton: GO:0072676,FAILED,1,GO:0072676,,,0.0,200,,singleton,True
+length-078,length-078-007,length-078: singleton: UniProtKB:P13612,PASSED,1,NCBIGene:3676,NCBIGene:3676,21,0.22424382421757544,200,,singleton,True
+length-078,length-078-008,length-078: singleton: UniProtKB:P26010,PASSED,1,NCBIGene:3695,NCBIGene:3695,246,0.12581200275023383,200,,singleton,True
+length-078,length-078-009,length-078: singleton: UniProtKB:Q13477,PASSED,1,NCBIGene:8174,NCBIGene:8174,290,0.1221765705773933,200,,singleton,True
+length-079,length-079-001,"length-079: all_intermediates: GO:0006260, HP:0031377, MESH:D004247",FAILED,3,GO:0006260; HP:0031377; CHEBI:16991,,,0.0,200,,all_intermediates,True
+length-079,length-079-002,"length-079: all_intermediates: GO:0006351, GO:0006412, HP:0031377",FAILED,3,GO:0006351; GO:0006412; HP:0031377,,,0.0,200,,all_intermediates,True
+length-079,length-079-003,length-079: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-079,length-079-004,length-079: singleton: GO:0006351,FAILED,1,GO:0006351,,,0.0,200,,singleton,True
+length-079,length-079-005,length-079: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-079,length-079-006,length-079: singleton: HP:0031377,FAILED,1,HP:0031377,,,0.0,200,,singleton,True
+length-079,length-079-007,length-079: singleton: MESH:D004247,FAILED,1,CHEBI:16991,,,0.0,200,,singleton,True
+length-080,length-080-001,"length-080: all_intermediates: GO:0006412, NCBITaxon:632, UniProtKB:Q8ZB62",FAILED,3,GO:0006412; NCBITaxon:632; UniProtKB:Q8ZB62,NCBITaxon:632,,0.0,200,,all_intermediates,True
+length-080,length-080-002,"length-080: all_intermediates: GO:0006412, NCBITaxon:632, UniProtKB:Q8ZJ88",FAILED,3,GO:0006412; NCBITaxon:632; NCBIGene:97454255,NCBITaxon:632,,0.0,200,,all_intermediates,True
+length-080,length-080-003,length-080: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-080,length-080-004,length-080: singleton: NCBITaxon:632,PASSED,1,NCBITaxon:632,NCBITaxon:632,5,0.38685280723454163,200,,singleton,True
+length-080,length-080-005,length-080: singleton: UniProtKB:Q8ZB62,FAILED,1,UniProtKB:Q8ZB62,,,0.0,200,,singleton,True
+length-080,length-080-006,length-080: singleton: UniProtKB:Q8ZJ88,FAILED,1,NCBIGene:97454255,,,0.0,200,,singleton,True
+length-081,length-081-001,"length-081: all_intermediates: GO:0009252, NCBITaxon:813, UniProtKB:Q8DR59",FAILED,3,GO:0009252; NCBITaxon:813; UniProtKB:Q8DR59,,,0.0,200,,all_intermediates,True
+length-081,length-081-002,length-081: singleton: GO:0009252,FAILED,1,GO:0009252,,,0.0,200,,singleton,True
+length-081,length-081-003,length-081: singleton: NCBITaxon:813,FAILED,1,NCBITaxon:813,,,0.0,200,,singleton,True
+length-081,length-081-004,length-081: singleton: UniProtKB:Q8DR59,FAILED,1,UniProtKB:Q8DR59,,,0.0,200,,singleton,True
+length-082,length-082-001,"length-082: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P23219",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5742,CHEBI:26333; NCBIGene:5742,,0.0,200,,all_intermediates,True
+length-082,length-082-002,"length-082: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P35354",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5743,CHEBI:26333; NCBIGene:5743,,0.0,200,,all_intermediates,True
+length-082,length-082-003,length-082: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-082,length-082-004,length-082: singleton: MESH:D011453,PASSED,1,CHEBI:26333,CHEBI:26333,432,0.11417840987639205,200,,singleton,True
+length-082,length-082-005,length-082: singleton: UniProtKB:P23219,PASSED,1,NCBIGene:5742,NCBIGene:5742,18,0.23540891336663824,200,,singleton,True
+length-082,length-082-006,length-082: singleton: UniProtKB:P35354,PASSED,1,NCBIGene:5743,NCBIGene:5743,2,0.6309297535714575,200,,singleton,True
+length-083,length-083-001,"length-083: all_intermediates: GO:0006954, MESH:D006632, UniProtKB:P35367",FAILED,3,GO:0006954; CHEBI:18295; NCBIGene:3269,"CHEBI:18295; CHEBI:18295,NCBIGene:3269; GO:0006954,NCBIGene:3269; NCBIGene:3269",,0.0,200,,all_intermediates,True
+length-083,length-083-002,length-083: singleton: GO:0006954,PASSED,1,GO:0006954,GO:0006954,431,0.11422191316026442,200,,singleton,True
+length-083,length-083-003,length-083: singleton: MESH:D006632,PASSED,1,CHEBI:18295,CHEBI:18295,7,0.3333333333333333,200,,singleton,True
+length-083,length-083-004,length-083: singleton: UniProtKB:P35367,PASSED,1,NCBIGene:3269,NCBIGene:3269,2,0.6309297535714575,200,,singleton,True
+length-084,length-084-001,"length-084: all_intermediates: GO:0006412, NCBITaxon:784, UniProtKB:B3CTE7",FAILED,3,GO:0006412; NCBITaxon:784; UniProtKB:B3CTE7,,,0.0,200,,all_intermediates,True
+length-084,length-084-002,length-084: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-084,length-084-003,length-084: singleton: NCBITaxon:784,FAILED,1,NCBITaxon:784,,,0.0,200,,singleton,True
+length-084,length-084-004,length-084: singleton: UniProtKB:B3CTE7,FAILED,1,UniProtKB:B3CTE7,,,0.0,200,,singleton,True
+length-085,length-085-001,"length-085: all_intermediates: GO:0042773, GO:0046323, NCBITaxon:6204",FAILED,3,GO:0042773; GO:0046323; NCBITaxon:6204,,,0.0,200,,all_intermediates,True
+length-085,length-085-002,"length-085: all_intermediates: GO:0048870, InterPro:IPR000217, NCBITaxon:6204",FAILED,3,GO:0048870; InterPro:IPR000217; NCBITaxon:6204,,,0.0,200,,all_intermediates,True
+length-085,length-085-003,length-085: singleton: GO:0042773,FAILED,1,GO:0042773,,,0.0,200,,singleton,True
+length-085,length-085-004,length-085: singleton: GO:0046323,FAILED,1,GO:0046323,,,0.0,200,,singleton,True
+length-085,length-085-005,length-085: singleton: GO:0048870,FAILED,1,GO:0048870,,,0.0,200,,singleton,True
+length-085,length-085-006,length-085: singleton: InterPro:IPR000217,FAILED,1,InterPro:IPR000217,,,0.0,200,,singleton,True
+length-085,length-085-007,length-085: singleton: NCBITaxon:6204,FAILED,1,NCBITaxon:6204,,,0.0,200,,singleton,True
+length-086,length-086-001,"length-086: all_intermediates: GO:0006695, MESH:D002784, UniProtKB:P04035",FAILED,3,GO:0006695; CHEBI:16113; NCBIGene:3156,"CHEBI:16113,NCBIGene:3156; NCBIGene:3156",,0.0,200,,all_intermediates,True
+length-086,length-086-002,length-086: singleton: GO:0006695,FAILED,1,GO:0006695,,,0.0,200,,singleton,True
+length-086,length-086-003,length-086: singleton: MESH:D002784,PASSED,1,CHEBI:16113,CHEBI:16113,485,0.11204717181408377,200,,singleton,True
+length-086,length-086-004,length-086: singleton: UniProtKB:P04035,PASSED,1,NCBIGene:3156,NCBIGene:3156,7,0.3333333333333333,200,,singleton,True
+length-087,length-087-001,"length-087: all_intermediates: GO:0015711, MESH:D014527, UniProtKB:Q4U2R8",FAILED,3,GO:0015711; CHEBI:17775; NCBIGene:9356,CHEBI:17775; NCBIGene:9356,,0.0,200,,all_intermediates,True
+length-087,length-087-002,"length-087: all_intermediates: GO:0015711, MESH:D014527, UniProtKB:Q8TCC7",FAILED,3,GO:0015711; CHEBI:17775; NCBIGene:9376,CHEBI:17775,,0.0,200,,all_intermediates,True
+length-087,length-087-003,"length-087: all_intermediates: GO:0015711, MESH:D014527, UniProtKB:Q9NSA0",FAILED,3,GO:0015711; CHEBI:17775; NCBIGene:55867,"CHEBI:17775; CHEBI:17775,NCBIGene:55867; NCBIGene:55867",,0.0,200,,all_intermediates,True
+length-087,length-087-004,length-087: singleton: GO:0015711,FAILED,1,GO:0015711,,,0.0,200,,singleton,True
+length-087,length-087-005,length-087: singleton: MESH:D014527,PASSED,1,CHEBI:17775,CHEBI:17775,69,0.1631512196835108,200,,singleton,True
+length-087,length-087-006,length-087: singleton: UniProtKB:Q4U2R8,PASSED,1,NCBIGene:9356,NCBIGene:9356,139,0.14026655943145866,200,,singleton,True
+length-087,length-087-007,length-087: singleton: UniProtKB:Q8TCC7,FAILED,1,NCBIGene:9376,,,0.0,200,,singleton,True
+length-087,length-087-008,length-087: singleton: UniProtKB:Q9NSA0,PASSED,1,NCBIGene:55867,NCBIGene:55867,177,0.13376613936737558,200,,singleton,True
+length-088,length-088-001,"length-088: all_intermediates: GO:0001516, GO:0006954, UniProtKB:P23219",FAILED,3,GO:0001516; GO:0006954; NCBIGene:5742,,,0.0,200,,all_intermediates,True
+length-088,length-088-002,"length-088: all_intermediates: GO:0001516, GO:0006954, UniProtKB:P35354",FAILED,3,GO:0001516; GO:0006954; NCBIGene:5743,,,0.0,200,,all_intermediates,True
+length-088,length-088-003,length-088: singleton: GO:0001516,FAILED,1,GO:0001516,,,0.0,200,,singleton,True
+length-088,length-088-004,length-088: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-088,length-088-005,length-088: singleton: UniProtKB:P23219,FAILED,1,NCBIGene:5742,,,0.0,200,,singleton,True
+length-088,length-088-006,length-088: singleton: UniProtKB:P35354,FAILED,1,NCBIGene:5743,,,0.0,200,,singleton,True
+length-089,length-089-001,"length-089: all_intermediates: GO:0006954, GO:0050900, UniProtKB:P04083",FAILED,3,GO:0006954; GO:0050900; NCBIGene:301,,,0.0,200,,all_intermediates,True
+length-089,length-089-002,"length-089: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P23219",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5742,,,0.0,200,,all_intermediates,True
+length-089,length-089-003,"length-089: all_intermediates: GO:0006954, REACT:R-HSA-2162123, UniProtKB:P04083",FAILED,3,GO:0006954; REACT:R-HSA-2162123; NCBIGene:301,,,0.0,200,,all_intermediates,True
+length-089,length-089-004,length-089: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-089,length-089-005,length-089: singleton: GO:0050900,FAILED,1,GO:0050900,,,0.0,200,,singleton,True
+length-089,length-089-006,length-089: singleton: MESH:D011453,FAILED,1,CHEBI:26333,,,0.0,200,,singleton,True
+length-089,length-089-007,length-089: singleton: REACT:R-HSA-2162123,FAILED,1,REACT:R-HSA-2162123,,,0.0,200,,singleton,True
+length-089,length-089-008,length-089: singleton: UniProtKB:P04083,FAILED,1,NCBIGene:301,,,0.0,200,,singleton,True
+length-089,length-089-009,length-089: singleton: UniProtKB:P23219,FAILED,1,NCBIGene:5742,,,0.0,200,,singleton,True
+length-090,length-090-001,"length-090: all_intermediates: GO:0006954, HP:0005059, UniProtKB:P01584",FAILED,3,GO:0006954; HP:0005059; NCBIGene:3553,NCBIGene:3553,,0.0,200,,all_intermediates,True
+length-090,length-090-002,length-090: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-090,length-090-003,length-090: singleton: HP:0005059,FAILED,1,HP:0005059,,,0.0,200,,singleton,True
+length-090,length-090-004,length-090: singleton: UniProtKB:P01584,PASSED,1,NCBIGene:3553,NCBIGene:3553,2,0.6309297535714575,200,,singleton,True
+length-091,length-091-001,"length-091: all_intermediates: GO:0003006, GO:0030521, UniProtKB:P10275",FAILED,3,GO:0003006; GO:0030521; NCBIGene:367,,,0.0,200,,all_intermediates,True
+length-091,length-091-002,length-091: singleton: GO:0003006,FAILED,1,GO:0003006,,,0.0,200,,singleton,True
+length-091,length-091-003,length-091: singleton: GO:0030521,FAILED,1,GO:0030521,,,0.0,200,,singleton,True
+length-091,length-091-004,length-091: singleton: UniProtKB:P10275,FAILED,1,NCBIGene:367,,,0.0,200,,singleton,True
+length-092,length-092-001,"length-092: all_intermediates: GO:0001516, MESH:D011453, UniProtKB:P23219",FAILED,3,GO:0001516; CHEBI:26333; NCBIGene:5742,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-092,length-092-002,"length-092: all_intermediates: GO:0001516, MESH:D011453, UniProtKB:P35354",FAILED,3,GO:0001516; CHEBI:26333; NCBIGene:5743,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-092,length-092-003,"length-092: all_intermediates: GO:0001516, MESH:D011453, UniProtKB:Q15185",FAILED,3,GO:0001516; CHEBI:26333; NCBIGene:10728,CHEBI:26333,,0.0,200,,all_intermediates,True
+length-092,length-092-004,length-092: singleton: GO:0001516,FAILED,1,GO:0001516,,,0.0,200,,singleton,True
+length-092,length-092-005,length-092: singleton: MESH:D011453,PASSED,1,CHEBI:26333,CHEBI:26333,370,0.1171608361622551,200,,singleton,True
+length-092,length-092-006,length-092: singleton: UniProtKB:P23219,FAILED,1,NCBIGene:5742,,,0.0,200,,singleton,True
+length-092,length-092-007,length-092: singleton: UniProtKB:P35354,FAILED,1,NCBIGene:5743,,,0.0,200,,singleton,True
+length-092,length-092-008,length-092: singleton: UniProtKB:Q15185,FAILED,1,NCBIGene:10728,,,0.0,200,,singleton,True
+length-093,length-093-001,"length-093: all_intermediates: GO:0006260, NCBITaxon:1313, UniProtKB:P72524",FAILED,3,GO:0006260; NCBITaxon:1313; UniProtKB:P72524,,,0.0,200,,all_intermediates,True
+length-093,length-093-002,"length-093: all_intermediates: GO:0006260, NCBITaxon:1313, UniProtKB:P72525",FAILED,3,GO:0006260; NCBITaxon:1313; UniProtKB:P72525,,,0.0,200,,all_intermediates,True
+length-093,length-093-003,length-093: singleton: GO:0006260,FAILED,1,GO:0006260,,,0.0,200,,singleton,True
+length-093,length-093-004,length-093: singleton: NCBITaxon:1313,FAILED,1,NCBITaxon:1313,,,0.0,200,,singleton,True
+length-093,length-093-005,length-093: singleton: UniProtKB:P72524,FAILED,1,UniProtKB:P72524,,,0.0,200,,singleton,True
+length-093,length-093-006,length-093: singleton: UniProtKB:P72525,FAILED,1,UniProtKB:P72525,,,0.0,200,,singleton,True
+length-094,length-094-001,"length-094: all_intermediates: GO:0006954, GO:0016575, UniProtKB:Q92769",FAILED,3,GO:0006954; GO:0016575; NCBIGene:3066,,,0.0,200,,all_intermediates,True
+length-094,length-094-002,length-094: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-094,length-094-003,length-094: singleton: GO:0016575,FAILED,1,GO:0016575,,,0.0,200,,singleton,True
+length-094,length-094-004,length-094: singleton: UniProtKB:Q92769,FAILED,1,NCBIGene:3066,,,0.0,200,,singleton,True
+length-095,length-095-001,"length-095: all_intermediates: HP:0000988, HP:0011123, UniProtKB:P04150",FAILED,3,MONDO:0006547; MONDO:0002406; NCBIGene:2908,MONDO:0006547; NCBIGene:2908,,0.0,200,,all_intermediates,True
+length-095,length-095-002,"length-095: all_intermediates: HP:0000989, HP:0011123, UniProtKB:P04150",FAILED,3,HP:0000989; MONDO:0002406; NCBIGene:2908,NCBIGene:2908,,0.0,200,,all_intermediates,True
+length-095,length-095-003,length-095: singleton: HP:0000988,PASSED,1,MONDO:0006547,MONDO:0006547,459,0.11305196142222064,200,,singleton,True
+length-095,length-095-004,length-095: singleton: HP:0000989,FAILED,1,HP:0000989,,,0.0,200,,singleton,True
+length-095,length-095-005,length-095: singleton: HP:0011123,FAILED,1,MONDO:0002406,,,0.0,200,,singleton,True
+length-095,length-095-006,length-095: singleton: UniProtKB:P04150,PASSED,1,NCBIGene:2908,NCBIGene:2908,2,0.6309297535714575,200,,singleton,True
+length-096,length-096-001,"length-096: all_intermediates: GO:0006954, REACT:R-HSA-75893, UniProtKB:P01375",FAILED,3,GO:0006954; REACT:R-HSA-75893; NCBIGene:7124,NCBIGene:7124,,0.0,200,,all_intermediates,True
+length-096,length-096-002,length-096: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-096,length-096-003,length-096: singleton: REACT:R-HSA-75893,FAILED,1,REACT:R-HSA-75893,,,0.0,200,,singleton,True
+length-096,length-096-004,length-096: singleton: UniProtKB:P01375,PASSED,1,NCBIGene:7124,NCBIGene:7124,4,0.43067655807339306,200,,singleton,True
+length-097,length-097-001,"length-097: all_intermediates: GO:0006412, NCBITaxon:2104, UniProtKB:P46775",FAILED,3,GO:0006412; NCBITaxon:2104; NCBIGene:66608889,,,0.0,200,,all_intermediates,True
+length-097,length-097-002,"length-097: all_intermediates: GO:0006412, NCBITaxon:2104, UniProtKB:P75179",FAILED,3,GO:0006412; NCBITaxon:2104; UniProtKB:P75179,,,0.0,200,,all_intermediates,True
+length-097,length-097-003,length-097: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-097,length-097-004,length-097: singleton: NCBITaxon:2104,FAILED,1,NCBITaxon:2104,,,0.0,200,,singleton,True
+length-097,length-097-005,length-097: singleton: UniProtKB:P46775,FAILED,1,NCBIGene:66608889,,,0.0,200,,singleton,True
+length-097,length-097-006,length-097: singleton: UniProtKB:P75179,FAILED,1,UniProtKB:P75179,,,0.0,200,,singleton,True
+length-098,length-098-001,"length-098: all_intermediates: GO:0006954, MESH:D011453, UniProtKB:P23219",FAILED,3,GO:0006954; CHEBI:26333; NCBIGene:5742,CHEBI:26333; NCBIGene:5742,,0.0,200,,all_intermediates,True
+length-098,length-098-002,"length-098: all_intermediates: GO:0006954, MESH:D015289, UniProtKB:P09917",FAILED,3,GO:0006954; CHEBI:25029; NCBIGene:240,CHEBI:25029; NCBIGene:240,,0.0,200,,all_intermediates,True
+length-098,length-098-003,length-098: singleton: GO:0006954,FAILED,1,GO:0006954,,,0.0,200,,singleton,True
+length-098,length-098-004,length-098: singleton: MESH:D011453,PASSED,1,CHEBI:26333,CHEBI:26333,425,0.11448577496891589,200,,singleton,True
+length-098,length-098-005,length-098: singleton: MESH:D015289,PASSED,1,CHEBI:25029,CHEBI:25029,2,0.6309297535714575,200,,singleton,True
+length-098,length-098-006,length-098: singleton: UniProtKB:P09917,PASSED,1,NCBIGene:240,NCBIGene:240,3,0.5,200,,singleton,True
+length-098,length-098-007,length-098: singleton: UniProtKB:P23219,PASSED,1,NCBIGene:5742,NCBIGene:5742,25,0.21274605355336318,200,,singleton,True
+length-099,length-099-001,"length-099: all_intermediates: GO:0060096, MESH:D012701, UniProtKB:P28223",FAILED,3,GO:0060096; CHEBI:28790; NCBIGene:3356,CHEBI:28790; NCBIGene:3356,,0.0,200,,all_intermediates,True
+length-099,length-099-002,"length-099: all_intermediates: GO:0061527, HP:0000738, UniProtKB:P14416",FAILED,3,GO:0061527; HP:0000738; NCBIGene:1813,NCBIGene:1813,,0.0,200,,all_intermediates,True
+length-099,length-099-003,length-099: singleton: GO:0060096,FAILED,1,GO:0060096,,,0.0,200,,singleton,True
+length-099,length-099-004,length-099: singleton: GO:0061527,FAILED,1,GO:0061527,,,0.0,200,,singleton,True
+length-099,length-099-005,length-099: singleton: HP:0000738,FAILED,1,HP:0000738,,,0.0,200,,singleton,True
+length-099,length-099-006,length-099: singleton: MESH:D012701,PASSED,1,CHEBI:28790,CHEBI:28790,278,0.12309023482255768,200,,singleton,True
+length-099,length-099-007,length-099: singleton: UniProtKB:P14416,PASSED,1,NCBIGene:1813,NCBIGene:1813,6,0.3562071871080222,200,,singleton,True
+length-099,length-099-008,length-099: singleton: UniProtKB:P28223,PASSED,1,NCBIGene:3356,NCBIGene:3356,3,0.5,200,,singleton,True
+length-100,length-100-001,"length-100: all_intermediates: GO:0006412, NCBITaxon:83554, UniProtKB:S7JCG1",FAILED,3,GO:0006412; NCBITaxon:83554; UniProtKB:S7JCG1,,,0.0,200,,all_intermediates,True
+length-100,length-100-002,length-100: singleton: GO:0006412,FAILED,1,GO:0006412,,,0.0,200,,singleton,True
+length-100,length-100-003,length-100: singleton: NCBITaxon:83554,FAILED,1,NCBITaxon:83554,,,0.0,200,,singleton,True
+length-100,length-100-004,length-100: singleton: UniProtKB:S7JCG1,FAILED,1,UniProtKB:S7JCG1,,,0.0,200,,singleton,True

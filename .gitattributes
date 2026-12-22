@@ -1,0 +1,5 @@
+# Preserve the bytes checked by CHECKSUMS.sha256 on every platform.
+* -text
+*.csv whitespace=cr-at-eol
+*.xz binary
+*.gz binary

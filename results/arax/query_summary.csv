@@ -1,0 +1,101 @@
+case_id,name,source,source_id,target,target_id,assets,passed,failed,other_statuses,http_status,response_seconds,returned_paths,schema_version,data_releases
+length-001,torsemide — Edema,torsemide,DRUGBANK:DB00214,Edema,MESH:D004487,4,1,3,0,200,47.790685791987926,500,2.0.0,{}
+length-002,lurasidone — Schizophrenia,lurasidone,DRUGBANK:DB08815,Schizophrenia,MESH:D012559,21,1,20,0,200,32.56749966699863,500,2.0.0,{}
+length-003,carmustine — Malignant neoplasm of brain,carmustine,DRUGBANK:DB00262,Malignant neoplasm of brain,MESH:D001932,4,1,3,0,200,36.59543312503956,500,2.0.0,{}
+length-004,eribulin — Liposarcoma,eribulin,DRUGBANK:DB08871,Liposarcoma,MESH:D008080,6,0,6,0,200,59.55467908398714,500,2.0.0,{}
+length-005,norfloxacin — Streptococcal Infections,norfloxacin,DRUGBANK:DB01059,Streptococcal Infections,MESH:D013290,6,0,6,0,200,28.43548083305359,500,2.0.0,{}
+length-006,Testosterone propionate — Delayed puberty,Testosterone propionate,DRUGBANK:DB01420,Delayed puberty,MESH:D011628,4,1,3,0,200,29.133618834021036,500,2.0.0,{}
+length-007,Adapalene — Acne vulgaris,Adapalene,DRUGBANK:DB00257,Acne vulgaris,MESH:D000152,10,0,10,0,200,27.922124334028922,500,2.0.0,{}
+length-008,sulfacetamide — Seborrheic dermatitis,sulfacetamide,DRUGBANK:DB00634,Seborrheic dermatitis,MESH:D012628,4,1,3,0,200,21.111383916984778,500,2.0.0,{}
+length-009,sulfacetamide — Iridocyclitis,sulfacetamide,DRUGBANK:DB00634,Iridocyclitis,MESH:D015863,4,0,4,0,200,17.794892625010107,500,2.0.0,{}
+length-010,nimodipine — Subarachnoid intracranial hemorrhage,nimodipine,DRUGBANK:DB00393,Subarachnoid intracranial hemorrhage,MESH:D013345,4,0,4,0,200,31.31445495900698,500,2.0.0,{}
+length-011,naftopidil — Benign prostatic hyperplasia,naftopidil,DRUGBANK:DB12092,Benign prostatic hyperplasia,MESH:D011470,4,1,3,0,200,24.729589249996934,500,2.0.0,{}
+length-012,moxifloxacin — Abdominal Abscess,moxifloxacin,DRUGBANK:DB00218,Abdominal Abscess,MESH:D018784,6,0,6,0,200,28.65741912496742,500,2.0.0,{}
+length-013,cefalexin — Infection due to Staphylococcus aureus,cefalexin,DRUGBANK:DB00567,Infection due to Staphylococcus aureus,MESH:D013203,4,0,4,0,200,22.856189041980542,500,2.0.0,{}
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,Fludrocortisone acetate,DRUGBANK:DB00687,Congenital adrenal hyperplasia,MESH:D000312,4,4,0,0,200,39.48824670899194,500,2.0.0,{}
+length-015,dalbavancin — Bacterial infection of skin,dalbavancin,DRUGBANK:DB06219,Bacterial infection of skin,MESH:D017192,4,0,4,0,200,16.043895083013922,500,2.0.0,{}
+length-016,ambroxol — Pharyngitis,ambroxol,DRUGBANK:DB06742,Pharyngitis,MESH:D010612,8,1,7,0,200,44.752761292038485,500,2.0.0,{}
+length-017,"ofloxacin — Pneumonia, Bacterial",ofloxacin,DRUGBANK:DB01165,"Pneumonia, Bacterial",MESH:D018410,4,0,4,0,200,18.57363808300579,500,2.0.0,{}
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,Sparfloxacin,DRUGBANK:DB01208,Pneumonia due to Mycoplasma pneumoniae,MESH:D011019,6,1,5,0,200,26.419299832952674,500,2.0.0,{}
+length-019,olmutinib — Non-small cell lung cancer,olmutinib,DRUGBANK:DB13164,Non-small cell lung cancer,MESH:D002289,6,0,6,0,200,34.58822266594507,500,2.0.0,{}
+length-020,oxytetracycline — Relapsing Fever,oxytetracycline,DRUGBANK:DB00595,Relapsing Fever,MESH:D012061,6,0,6,0,200,24.126712874975055,500,2.0.0,{}
+length-021,methapyrilene — Allergic conjunctivitis,methapyrilene,DRUGBANK:DB04819,Allergic conjunctivitis,MESH:D003233,4,1,3,0,200,21.241155833005905,500,2.0.0,{}
+length-022,clobazam — Lennox-Gastaut syndrome,clobazam,DRUGBANK:DB00349,Lennox-Gastaut syndrome,MESH:D065768,4,0,4,0,200,23.554833250003867,500,2.0.0,{}
+length-023,Cerivastatin — Hypercholesterolemia,Cerivastatin,DRUGBANK:DB00439,Hypercholesterolemia,MESH:D006937,4,2,2,0,200,50.727128083002754,500,2.0.0,{}
+length-024,Fluoxymesterone — Cryptorchidism,Fluoxymesterone,DRUGBANK:DB01185,Cryptorchidism,MESH:D003456,4,1,3,0,200,21.935928917024285,500,2.0.0,{}
+length-025,ibuprofen — Pain,ibuprofen,DRUGBANK:DB01050,Pain,MESH:D010146,6,2,4,0,200,36.42451916600112,500,2.0.0,{}
+length-026,lutein — Meibomian gland dysfunction,lutein,DRUGBANK:DB00137,Meibomian gland dysfunction,MESH:D000080343,4,0,4,0,200,44.55253854201874,500,2.0.0,{}
+length-027,ospemifene — Dyspareunia,ospemifene,DRUGBANK:DB04938,Dyspareunia,MESH:D004414,4,2,2,0,200,21.193098750023637,500,2.0.0,{}
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,telithromycin,DRUGBANK:DB00976,Pneumonia due to Mycoplasma pneumoniae,MESH:D011019,6,1,5,0,200,30.418450083001517,500,2.0.0,{}
+length-029,Chlormezanone — Anxiety,Chlormezanone,DRUGBANK:DB01178,Anxiety,MESH:D001007,4,1,3,0,200,21.81423158297548,500,2.0.0,{}
+length-030,diethylcarbamazine — Infection by Loa loa,diethylcarbamazine,DRUGBANK:DB00711,Infection by Loa loa,MESH:D008118,4,1,3,0,200,25.610929457994644,500,2.0.0,{}
+length-031,ciprofloxacin — Intraabdominal Infections,ciprofloxacin,DRUGBANK:DB00537,Intraabdominal Infections,MESH:D059413,6,0,6,0,200,17.969225333014037,500,2.0.0,{}
+length-032,methenamine — Urinary tract infectious disease,methenamine,DRUGBANK:DB06799,Urinary tract infectious disease,MESH:D014552,4,0,4,0,200,17.91026591701666,500,2.0.0,{}
+length-033,carmustine — Multiple myeloma,carmustine,DRUGBANK:DB00262,Multiple myeloma,MESH:D009101,4,1,3,0,200,25.86809754202841,500,2.0.0,{}
+length-034,mephenytoin — Localization-related epilepsy,mephenytoin,DRUGBANK:DB00532,Localization-related epilepsy,MESH:D004828,8,0,8,0,200,22.828279292036314,500,2.0.0,{}
+length-035,Gatifloxacin — Bacterial conjunctivitis,Gatifloxacin,DRUGBANK:DB01044,Bacterial conjunctivitis,MESH:D003234,6,0,6,0,200,25.75483475002693,500,2.0.0,{}
+length-036,"ciprofloxacin — Pneumonia, Bacterial",ciprofloxacin,DRUGBANK:DB00537,"Pneumonia, Bacterial",MESH:D018410,6,0,6,0,200,19.291016333037987,500,2.0.0,{}
+length-037,sulconazole — Tinea pedis,sulconazole,DRUGBANK:DB06820,Tinea pedis,MESH:D014008,4,0,4,0,200,22.859785166976508,500,2.0.0,{}
+length-038,nicotinamide — Acne vulgaris,nicotinamide,DRUGBANK:DB02701,Acne vulgaris,MESH:D000152,4,0,4,0,200,47.438337334024254,500,2.0.0,{}
+length-039,hydroxycarbamide — Malignant tumor of head and/or neck,hydroxycarbamide,DRUGBANK:DB01005,Malignant tumor of head and/or neck,MESH:D006258,4,1,3,0,200,35.30210758303292,500,2.0.0,{}
+length-040,metipranolol — Open-angle glaucoma,metipranolol,DRUGBANK:DB01214,Open-angle glaucoma,MESH:D005902,6,3,3,0,200,27.452970707963686,500,2.0.0,{}
+length-041,trifluridine — Malignant tumor of colon,trifluridine,DRUGBANK:DB00432,Malignant tumor of colon,MESH:D003110,4,0,4,0,200,38.23205687501468,500,2.0.0,{}
+length-042,levodopa — Postencephalitic parkinsonism,levodopa,DRUGBANK:DB01235,Postencephalitic parkinsonism,MESH:D010301,4,1,3,0,200,29.004832417005673,500,2.0.0,{}
+length-043,luliconazole — Tinea pedis,luliconazole,DRUGBANK:DB08933,Tinea pedis,MESH:D014008,4,1,3,0,200,14.810320957971271,500,2.0.0,{}
+length-044,Testosterone — Hypogonadotropic hypogonadism,Testosterone,DRUGBANK:DB00624,Hypogonadotropic hypogonadism,MESH:D007006,4,1,3,0,200,28.842252207978163,500,2.0.0,{}
+length-045,Phenindamine — Allergic conjunctivitis,Phenindamine,DRUGBANK:DB01619,Allergic conjunctivitis,MESH:D003233,4,1,3,0,200,17.358663207967766,500,2.0.0,{}
+length-046,hydroquinone — Melanosis,hydroquinone,DRUGBANK:DB09526,Melanosis,MESH:D008548,4,4,0,0,200,23.151417707966175,500,2.0.0,{}
+length-047,docosanol — Herpes labialis,docosanol,DRUGBANK:DB00632,Herpes labialis,MESH:D006560,4,1,3,0,200,15.099414541968144,500,2.0.0,{}
+length-048,aminobenzoic acid — Dermatomyositis,aminobenzoic acid,DRUGBANK:B02362,Dermatomyositis,MESH:D003882,4,0,0,4,200,22.88622183294501,0,2.0.0,{}
+length-049,imipenem — Peritonitis,imipenem,DRUGBANK:DB01598,Peritonitis,MESH:D010538,4,0,4,0,200,29.862759959010873,500,2.0.0,{}
+length-050,erythromycin — Erythrasma,erythromycin,DRUGBANK:DB00199,Erythrasma,MESH:D004894,4,0,4,0,200,18.192431167000905,500,2.0.0,{}
+length-051,Estradiol — Acne vulgaris,Estradiol,DRUGBANK:DB00783,Acne vulgaris,MESH:D000152,6,1,5,0,200,37.65102637500968,500,2.0.0,{}
+length-052,"alcaftadine — Conjunctivitis, Allergic",alcaftadine,DRUGBANK:DB06766,"Conjunctivitis, Allergic",MESH:D003233,4,2,2,0,200,17.796856499975547,500,2.0.0,{}
+length-053,dasabuvir — Chronic hepatitis C,dasabuvir,DRUGBANK:DB09183,Chronic hepatitis C,MESH:D019698,4,0,4,0,200,22.077912833017763,500,2.0.0,{}
+length-054,haloperidol — Gilles de la Tourette's syndrome,haloperidol,DRUGBANK:DB00502,Gilles de la Tourette's syndrome,MESH:D005879,4,1,3,0,200,38.8180089580128,500,2.0.0,{}
+length-055,"carmustine — Glioma, malignant",carmustine,DRUGBANK:DB00262,"Glioma, malignant",MESH:D005910,4,1,3,0,200,37.93578570900718,500,2.0.0,{}
+length-056,tolvaptan — Inappropriate ADH Syndrome,tolvaptan,DRUGBANK:DB06212,Inappropriate ADH Syndrome,MESH:D007177,4,2,2,0,200,32.196054042025935,500,2.0.0,{}
+length-057,sulindac — Ankylosing spondylitis,sulindac,DRUGBANK:DB00605,Ankylosing spondylitis,MESH:D013167,6,2,4,0,200,36.23697854200145,500,2.0.0,{}
+length-058,aciclovir — Herpes labialis,aciclovir,DRUGBANK:DB00787,Herpes labialis,MESH:D006560,6,2,4,0,200,14.540215709013864,500,2.0.0,{}
+length-059,Polyethylene glycol — Constipation,Polyethylene glycol,DRUGBANK:DB09287,Constipation,MESH:D003248,4,0,4,0,200,33.436803707969375,500,2.0.0,{}
+length-060,obiltoxaximab — Inhalation anthrax,obiltoxaximab,DRUGBANK:DB05336,Inhalation anthrax,MESH:C571912,4,0,4,0,200,10.41768354200758,500,2.0.0,{}
+length-061,Cerivastatin — Mixed hyperlipidemia,Cerivastatin,DRUGBANK:DB00439,Mixed hyperlipidemia,MESH:D006950,4,2,2,0,200,40.03475370799424,500,2.0.0,{}
+length-062,"fusidic acid — Pneumonia, Staphylococcal",fusidic acid,DRUGBANK:DB02703,"Pneumonia, Staphylococcal",MESH:D011023,4,0,4,0,200,23.061447540996596,500,2.0.0,{}
+length-063,tetracycline — Q fever,tetracycline,DRUGBANK:DB00759,Q fever,MESH:D011778,4,1,3,0,200,29.66504337498918,500,2.0.0,{}
+length-064,triprolidine — Allergic conjunctivitis,triprolidine,DRUGBANK:DB00427,Allergic conjunctivitis,MESH:D003233,4,1,3,0,200,22.790061916981358,500,2.0.0,{}
+length-065,atenolol — Myocardial infarction,atenolol,DRUGBANK:DB00335,Myocardial infarction,MESH:D009203,4,2,2,0,200,34.7760654159938,500,2.0.0,{}
+length-066,clemastine — Vasomotor rhinitis,clemastine,DRUGBANK:DB00283,Vasomotor rhinitis,MESH:D012223,4,1,3,0,200,31.90913233300671,500,2.0.0,{}
+length-067,ofloxacin — Otitis externa,ofloxacin,DRUGBANK:DB01165,Otitis externa,MESH:D010032,4,0,4,0,200,19.983209250029176,500,2.0.0,{}
+length-068,norfloxacin — Dysentery,norfloxacin,DRUGBANK:DB01059,Dysentery,MESH:D004403,6,0,6,0,200,27.290519542002585,500,2.0.0,{}
+length-069,benznidazole — Infection by Trypanosoma cruzi,benznidazole,DRUGBANK:DB11989,Infection by Trypanosoma cruzi,MESH:D014355,4,1,3,0,200,62.18728816701332,500,2.0.0,{}
+length-070,Trovafloxacin — Staphylococcal pneumonia,Trovafloxacin,DRUGBANK:DB00685,Staphylococcal pneumonia,MESH:D011023,6,0,6,0,200,29.255301166966092,500,2.0.0,{}
+length-071,Mesoridazine — Schizophrenia,Mesoridazine,DRUGBANK:DB00933,Schizophrenia,MESH:D012559,4,1,3,0,200,25.214693666028325,500,2.0.0,{}
+length-072,azatadine — Itching of skin,azatadine,DRUGBANK:DB00719,Itching of skin,MESH:D011537,4,1,3,0,200,22.222076791978907,500,2.0.0,{}
+length-073,parathyroid hormone — Hypoparathyroidism,parathyroid hormone,DRUGBANK:DB05829,Hypoparathyroidism,MESH:D007011,4,1,3,0,200,39.897993791964836,500,2.0.0,{}
+length-074,Thiabendazole — Enterobiasis,Thiabendazole,DRUGBANK:DB00730,Enterobiasis,MESH:D017229,4,0,4,0,200,15.658580624964088,500,2.0.0,{}
+length-075,"lenvatinib — Carcinoma, Renal Cell",lenvatinib,DRUGBANK:DB09078,"Carcinoma, Renal Cell",MESH:D002292,10,3,7,0,200,36.50363875000039,500,2.0.0,{}
+length-076,oritavancin — Staphylococcal Skin Infections,oritavancin,DRUGBANK:DB04911,Staphylococcal Skin Infections,MESH:D013207,4,0,4,0,200,11.502786958008073,500,2.0.0,{}
+length-077,rupatadine — Urticaria,rupatadine,DRUGBANK:DB11614,Urticaria,MESH:D014581,7,2,5,0,200,45.32729212497361,500,2.0.0,{}
+length-078,Vedolizumab — Ulcerative colitis,Vedolizumab,DRUGBANK:DB09033,Ulcerative colitis,MESH:D003093,9,0,9,0,200,31.091030540992506,500,2.0.0,{}
+length-079,dactinomycin — Ewing's sarcoma,dactinomycin,DRUGBANK:DB00970,Ewing's sarcoma,MESH:D012512,7,0,7,0,200,42.031152667012066,500,2.0.0,{}
+length-080,minocycline — Plague,minocycline,DRUGBANK:DB01017,Plague,MESH:D010930,6,0,6,0,200,43.92068295896752,500,2.0.0,{}
+length-081,cefotetan — Endometritis,cefotetan,DRUGBANK:DB01330,Endometritis,MESH:D004716,4,0,4,0,200,22.040126874984708,500,2.0.0,{}
+length-082,tiaprofenic acid — Rheumatoid arthritis,tiaprofenic acid,DRUGBANK:DB01600,Rheumatoid arthritis,MESH:D001172,6,2,4,0,200,33.854232499958016,500,2.0.0,{}
+length-083,"diphenylpyraline — Rhinitis, Vasomotor",diphenylpyraline,DRUGBANK:DB01146,"Rhinitis, Vasomotor",MESH:D012223,4,2,2,0,200,13.59213245898718,500,2.0.0,{}
+length-084,fusidic acid — Scrub Typhus,fusidic acid,DRUGBANK:DB02703,Scrub Typhus,MESH:D012612,4,0,4,0,200,31.502382749982644,500,2.0.0,{}
+length-085,albendazole — Cerebral cysticercosis,albendazole,DRUGBANK:DB00518,Cerebral cysticercosis,MESH:D020019,7,1,6,0,200,20.411796500033233,500,2.0.0,{}
+length-086,Pitavastatin — Mixed hyperlipidemia,Pitavastatin,DRUGBANK:DB08860,Mixed hyperlipidemia,MESH:D006950,4,2,2,0,200,30.244392374996096,500,2.0.0,{}
+length-087,probenecid — Hyperuricemia,probenecid,DRUGBANK:DB01032,Hyperuricemia,MESH:D033461,8,4,4,0,200,25.087260624975897,500,2.0.0,{}
+length-088,salicylic acid — Pain,salicylic acid,DRUGBANK:DB00936,Pain,MESH:D010146,6,3,3,0,200,25.565641416993458,500,2.0.0,{}
+length-089,cortisone acetate — Keratitis,cortisone acetate,DRUGBANK:DB01380,Keratitis,MESH:D007634,9,1,8,0,200,31.793806249974295,500,2.0.0,{}
+length-090,canakinumab — Cryopyrin associated periodic syndrome,canakinumab,DRUGBANK:DB06168,Cryopyrin associated periodic syndrome,MESH:D056587,4,1,3,0,200,34.182305665977765,500,2.0.0,{}
+length-091,Testosterone propionate — Undescended testicle,Testosterone propionate,DRUGBANK:DB01420,Undescended testicle,MESH:D003456,4,1,3,0,200,28.357674541999586,500,2.0.0,{}
+length-092,Acetaminophen — Tension-Type Headache,Acetaminophen,DRUGBANK:DB00316,Tension-Type Headache,MESH:D018781,8,3,5,0,200,32.812580916972365,500,2.0.0,{}
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",moxifloxacin,DRUGBANK:DB00218,"Conjunctivitis, Bacterial",MESH:D003234,6,0,6,0,200,32.6056261669728,500,2.0.0,{}
+length-094,theophylline — Bronchospasm,theophylline,DRUGBANK:DB00277,Bronchospasm,MESH:D001986,4,1,3,0,200,32.218214124965016,500,2.0.0,{}
+length-095,halcinonide — Granuloma annulare,halcinonide,DRUGBANK:DB06786,Granuloma annulare,MESH:D016460,6,1,5,0,200,23.233383250015322,500,2.0.0,{}
+length-096,golimumab — Psoriasis with arthropathy,golimumab,DRUGBANK:DB06674,Psoriasis with arthropathy,MESH:D015535,4,0,4,0,200,49.731759916990995,500,2.0.0,{}
+length-097,minocycline — Bronchitis,minocycline,DRUGBANK:DB01017,Bronchitis,MESH:D001991,6,1,5,0,200,26.007948584039696,500,2.0.0,{}
+length-098,diethylcarbamazine — Eosinophilic asthma,diethylcarbamazine,DRUGBANK:DB00711,Eosinophilic asthma,MESH:D011657,7,2,5,0,200,34.56279841600917,500,2.0.0,{}
+length-099,ziprasidone — Schizophrenia,ziprasidone,DRUGBANK:DB00246,Schizophrenia,MESH:D012559,8,3,5,0,200,28.286674958013464,500,2.0.0,{}
+length-100,fusidic acid — Psittacosis,fusidic acid,DRUGBANK:DB02703,Psittacosis,MESH:D009956,4,0,4,0,200,23.737736042006873,500,2.0.0,{}

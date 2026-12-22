@@ -1,0 +1,241 @@
+source_id,node_type,names,effective_id,mapped,in_graph,expected_cases,found_cases,found,official_found,endpoint_collision_cases,asset_ids
+CHEBI:16136,ChemicalSubstance,hydrogen sulfide,CHEBI:16136,True,True,1,0,False,False,0,length-007-004
+CHEBI:23044,ChemicalSubstance,carotenoid,CHEBI:23044,True,True,1,1,True,True,0,length-026-002
+CHEBI:8005,ChemicalSubstance,peptidoglycan,CHEBI:8005,True,True,1,0,False,False,0,length-015-002
+CL:0000317,Cell,Sebum secreting cell,CL:0000317,True,True,1,0,False,False,0,length-051-003
+CL:0001064,Cell,malignant cell,CL:0001064,True,True,1,0,False,False,0,length-075-005
+GO:0000028,BiologicalProcess,ribosomal small subunit assembly,GO:0000028,True,True,1,0,False,False,0,length-028-003
+GO:0000278,BiologicalProcess,mitotic cell cycle,GO:0000278,True,True,1,0,False,False,0,length-004-003
+GO:0000305,BiologicalProcess,Response to oxygen radical,GO:0000305,True,True,1,0,False,False,0,length-069-002
+GO:0001516,BiologicalProcess,prostaglandin biosynthetic process,GO:0001516,True,True,2,0,False,False,0,length-088-003; length-092-004
+GO:0001963,BiologicalProcess,"synaptic transmission, dopaminergic",GO:0001963,True,True,1,0,False,False,0,length-042-002
+GO:0002441,BiologicalProcess,histamine secretion involved in inflammatory response,GO:0002441,True,True,4,0,False,False,0,length-021-002; length-045-002; length-064-002; length-072-002
+GO:0003006,BiologicalProcess,Developmental process involved in reproduction,GO:0003006,True,True,2,0,False,False,0,length-006-002; length-091-002
+GO:0003092,BiologicalProcess,renal water retention,GO:0003092,True,True,1,0,False,False,0,length-001-002
+GO:0004969,MolecularActivity,histamine receptor activity,GO:0004969,True,True,5,1,True,True,0,length-021-003; length-045-003; length-064-003; length-066-002; length-072-003
+GO:0005183,BiologicalProcess,Gonadotropin hormone-releasing hormone activity,GO:0005183,True,True,1,0,False,False,0,length-044-002
+GO:0005886,CellularComponent,Plasma membrane,GO:0005886,True,True,1,0,False,False,0,length-030-002
+GO:0006260,BiologicalProcess,Bacterial DNA replication; DNA replication,GO:0006260,True,True,10,0,False,False,0,length-005-003; length-012-003; length-031-003; length-035-003; length-036-003; length-041-002; length-068-003; length-070-003; length-079-003; length-093-003
+GO:0006265,BiologicalProcess,DNA topological change,GO:0006265,True,True,2,0,False,False,0,length-017-002; length-067-002
+GO:0006351,BiologicalProcess,"Transcription, DNA-templated",GO:0006351,True,True,1,0,False,False,0,length-079-004
+GO:0006412,BiologicalProcess,Translation; translation,GO:0006412,True,True,9,0,False,False,0,length-020-003; length-050-002; length-062-002; length-063-002; length-079-005; length-080-003; length-084-002; length-097-003; length-100-002
+GO:0006695,BiologicalProcess,Cholesterol biosynthetic process,GO:0006695,True,True,3,1,True,True,0,length-023-002; length-061-002; length-086-002
+GO:0006696,BiologicalProcess,ergosterol biosynthetic process,GO:0006696,True,True,2,0,False,False,0,length-037-002; length-043-002
+GO:0006814,BiologicalProcess,sodium ion transport,GO:0006814,True,True,1,1,True,True,0,length-001-003
+GO:0006915,BiologicalProcess,apoptotic process,GO:0006915,True,True,1,0,False,False,0,length-004-004
+GO:0006939,BiologicalProcess,Smooth muscle contraction; smooth muscle contraction,GO:0006939,True,True,2,0,False,False,0,length-010-002; length-011-002
+GO:0006954,BiologicalProcess,Inflammation; Inflammatory response; inflammatory response,GO:0006954,True,True,16,1,True,True,0,length-016-004; length-025-003; length-038-002; length-048-002; length-052-002; length-057-003; length-077-003; length-078-005; length-082-003; length-083-002; length-088-004; length-089-004; length-090-002; length-094-002; length-096-002; length-098-003
+GO:0007283,BiologicalProcess,Spermatogenesis,GO:0007283,True,True,1,0,False,False,0,length-024-002
+GO:0008217,BiologicalProcess,Blood Pressure,GO:0008217,True,True,1,0,False,False,0,length-010-003
+GO:0008219,BiologicalProcess,Cell death,GO:0008219,True,True,3,0,False,False,0,length-003-002; length-033-002; length-055-002
+GO:0008283,BiologicalProcess,Cell proliferation; cell population proliferation,GO:0008283,True,True,2,0,False,False,0,length-019-003; length-075-006
+GO:0009061,BiologicalProcess,Anaerobic respiration,GO:0009061,True,True,1,0,False,False,0,length-074-002
+GO:0009252,BiologicalProcess,Bacterial Cell Wall Synthesis; peptidoglycan biosynthetic process,GO:0009252,True,True,3,0,False,False,0,length-013-002; length-049-002; length-081-002
+GO:0009273,BiologicalProcess,peptidoglycan-based cell wall biogenesis,GO:0009273,True,True,1,0,False,False,0,length-076-002
+GO:0009274,CellularComponent,peptidoglycan-based cell wall,GO:0009274,True,True,1,0,False,False,0,length-015-003
+GO:0009340,CellularComponent,DNA topoisomerase IV complex,GO:0009340,True,True,1,0,False,False,0,length-035-004
+GO:0014046,BiologicalProcess,dopamine secretion,GO:0014046,True,True,1,0,False,False,0,length-002-013
+GO:0015711,BiologicalProcess,Organic anion transport,GO:0015711,False,False,1,0,False,False,0,length-087-004
+GO:0016032,BiologicalProcess,Viral process,GO:0016032,True,True,1,0,False,False,0,length-047-002
+GO:0016209,MolecularActivity,antioxidant activity,GO:0016209,True,True,1,0,False,False,0,length-026-003
+GO:0016575,BiologicalProcess,histone deacetylation,GO:0016575,False,False,1,0,False,False,0,length-094-003
+GO:0016917,MolecularActivity,GABA receptor activity,GO:0016917,True,True,1,0,False,False,0,length-029-002
+GO:0019369,BiologicalProcess,Arachidonic acid metabolic process,GO:0019369,True,True,1,1,True,True,0,length-030-003
+GO:0030164,BiologicalProcess,protein denaturation,GO:0030164,True,True,1,0,False,False,0,length-032-002
+GO:0030421,BiologicalProcess,Defecation,GO:0030421,True,True,1,0,False,False,0,length-059-002
+GO:0030521,BiologicalProcess,Androgen receptor signaling pathway,GO:0030521,True,True,3,0,False,False,0,length-006-003; length-024-003; length-091-003
+GO:0031424,BiologicalProcess,keratinization,GO:0031424,True,True,1,0,False,False,0,length-007-005
+GO:0034599,BiologicalProcess,Cellular response to oxidative stress,GO:0034599,True,True,3,0,False,False,0,length-003-003; length-033-003; length-055-003
+GO:0034699,BiologicalProcess,Response to luteinizing hormone,GO:0034699,True,True,1,0,False,False,0,length-044-003
+GO:0035635,BiologicalProcess,entry of bacterium into host cell,GO:0035635,True,True,1,0,False,False,0,length-060-002
+GO:0038060,BiologicalProcess,nitric oxide-cGMP-mediated signaling pathway,GO:0038060,True,True,1,0,False,False,0,length-016-005
+GO:0039693,BiologicalProcess,viral DNA genome replication,GO:0039693,True,True,1,0,False,False,0,length-058-003
+GO:0039694,BiologicalProcess,Viral RNA genome replication,GO:0039694,True,True,1,0,False,False,0,length-053-002
+GO:0042310,BiologicalProcess,Vasoconstriction,GO:0042310,True,True,1,0,False,False,0,length-065-002
+GO:0042311,BiologicalProcess,vasodilation,GO:0042311,True,True,1,0,False,False,0,length-066-003
+GO:0042438,BiologicalProcess,melanin biosynthetic process,GO:0042438,True,True,1,1,True,True,0,length-046-002
+GO:0042773,BiologicalProcess,ATP synthesis coupled electron transport,GO:0042773,True,True,1,0,False,False,0,length-085-003
+GO:0043043,BiologicalProcess,peptide biosynthetic process,GO:0043043,True,True,1,0,False,False,0,length-028-004
+GO:0043117,BiologicalProcess,positive regulation of vascular permeability,GO:0043117,True,True,1,0,False,False,0,length-077-004
+GO:0043312,BiologicalProcess,neutrophil degranulation,GO:0043312,True,True,1,0,False,False,0,length-077-005
+GO:0043627,BiologicalProcess,Response to estrogen,GO:0043627,True,True,1,0,False,False,0,length-051-004
+GO:0044391,CellularComponent,ribosomal subunit,GO:0044391,True,True,1,0,False,False,0,length-063-003
+GO:0044787,BiologicalProcess,bacterial-type DNA replication,GO:0044787,True,True,1,0,False,False,0,length-018-003
+GO:0046323,BiologicalProcess,Glucose import,GO:0046323,False,False,1,0,False,False,0,length-085-004
+GO:0046656,BiologicalProcess,folic acid biosynthetic process,GO:0046656,True,True,2,0,False,False,0,length-008-002; length-009-002
+GO:0048870,BiologicalProcess,Cell motility,GO:0048870,True,True,1,0,False,False,0,length-085-005
+GO:0050900,BiologicalProcess,Immune Cell Funciton,GO:0050900,True,True,1,0,False,False,0,length-089-005
+GO:0051225,BiologicalProcess,spindle assembly,GO:0051225,True,True,1,0,False,False,0,length-004-005
+GO:0051301,BiologicalProcess,cell division,GO:0051301,True,True,1,0,False,False,0,length-076-003
+GO:0051932,BiologicalProcess,"synaptic transmission, GABAergic",GO:0051932,True,True,1,0,False,False,0,length-022-002
+GO:0055074,BiologicalProcess,calcium ion homeostasis,GO:0055074,True,True,1,0,False,False,0,length-073-002
+GO:0060096,BiologicalProcess,"serotonin secretion, neurotransmission",GO:0060096,True,True,1,0,False,False,0,length-099-003
+GO:0061527,BiologicalProcess,"Dopamine secretion, neurotransmission; dopamine secretion, neurotransmission",GO:0061527,True,True,3,0,False,False,0,length-054-002; length-071-002; length-099-004
+GO:0061530,BiologicalProcess,"aspartate secretion, neurotransmission",GO:0061530,True,True,1,0,False,False,0,length-034-004
+GO:0061534,BiologicalProcess,"Gamma-aminobutyric acid secretion, neurotransmission",GO:0061534,True,True,1,0,False,False,0,length-029-003
+GO:0061535,BiologicalProcess,"glutamate secretion, neurotransmission",GO:0061535,True,True,1,0,False,False,0,length-034-005
+GO:0070295,BiologicalProcess,renal water absorption,GO:0070295,True,True,1,1,True,True,0,length-056-002
+GO:0072676,BiologicalProcess,Lymphocyte migration,GO:0072676,True,True,1,0,False,False,0,length-078-006
+GO:0090592,BiologicalProcess,DNA synthesis involved in DNA replication,GO:0090592,True,True,1,0,False,False,0,length-039-002
+GO:0120054,BiologicalProcess,Intestinal motility,GO:0120054,True,True,1,0,False,False,0,length-059-003
+GO:0120217,CellularComponent,DNA gyrase complex,GO:0120217,True,True,1,0,False,False,0,length-035-005
+HP:0000709,PhenotypicFeature,Psychosis,MONDO:0005485,True,True,1,1,True,True,0,length-002-014
+HP:0000738,PhenotypicFeature,Hallucinations,HP:0000738,True,True,1,0,False,False,0,length-099-005
+HP:0000741,PhenotypicFeature,Apathy,HP:0000741,True,True,1,0,False,False,0,length-002-015
+HP:0000988,PhenotypicFeature,Skin rash,MONDO:0006547,True,True,1,1,True,True,0,length-095-003
+HP:0000989,PhenotypicFeature,Pruritus,HP:0000989,True,True,1,0,False,False,0,length-095-004
+HP:0002465,PhenotypicFeature,Poor speech,HP:0002465,True,True,1,0,False,False,0,length-002-016
+HP:0004363,PhenotypicFeature,Abnormal circulating calcium concentration,HP:0004363,True,True,1,0,False,False,0,length-073-003
+HP:0005059,PhenotypicFeature,Arthralgia/arthritis,HP:0005059,True,True,1,0,False,False,0,length-090-003
+HP:0007906,PhenotypicFeature,Ocular Hypertension,HP:0007906,True,True,1,1,True,True,0,length-040-003
+HP:0011037,PhenotypicFeature,Decreased urine output,HP:0011037,True,True,1,0,False,False,0,length-011-003
+HP:0011123,PhenotypicFeature,Inflammatory abnormality of the skin,MONDO:0002406,True,True,1,0,False,False,0,length-095-005
+HP:0012154,PhenotypicFeature,Anhedonia,HP:0012154,True,True,1,0,False,False,0,length-002-017
+HP:0012531,PhenotypicFeature,Pain,HP:0012531,True,True,1,0,False,False,0,length-016-006
+HP:0020219,PhenotypicFeature,Motor seizure,HP:0020219,True,True,1,0,False,False,0,length-034-006
+HP:0025249,PhenotypicFeature,Comedo,HP:0025249,True,True,1,0,False,False,0,length-007-006
+HP:0030213,PhenotypicFeature,Emotional blunting,HP:0030213,True,True,1,0,False,False,0,length-002-018
+HP:0031377,PhenotypicFeature,Abnormal cell proliferation,HP:0031377,True,True,3,0,False,False,0,length-039-003; length-041-003; length-079-006
+HP:0032263,PhenotypicFeature,Increased blood pressure,HP:0032263,True,True,1,0,False,False,0,length-065-003
+HP:0032792,PhenotypicFeature,Tonic seizure,HP:0032792,True,True,1,0,False,False,0,length-022-003
+HP:0033050,PhenotypicFeature,Pharyngalgia,HP:0033050,True,True,1,1,True,True,0,length-016-007
+HP:0100033,PhenotypicFeature,Tics,MONDO:0002420,True,True,1,0,False,False,0,length-054-003
+HP:0100543,PhenotypicFeature,Cognitive impairment,HP:0100543,True,True,1,0,False,False,0,length-002-019
+InterPro:IPR000217,GeneFamily,Tubulin,InterPro:IPR000217,False,False,1,0,False,False,0,length-085-006
+InterPro:IPR001128,GeneFamily,Cytochrome P450,InterPro:IPR001128,False,False,1,0,False,False,0,length-043-003
+InterPro:IPR001460,GeneFamily,"Penicillin-binding protein, transpeptidase",InterPro:IPR001460,False,False,1,0,False,False,0,length-013-003
+InterPro:IPR001696,GeneFamily,"Voltage gated sodium channel, alpha subunit",InterPro:IPR001696,False,False,1,0,False,False,0,length-034-007
+InterPro:IPR005446,GeneFamily,voltage dependent l-type calcium channels,InterPro:IPR005446,False,False,1,0,False,False,0,length-010-004
+InterPro:IPR005884,GeneFamily,"Fumarate reductase, flavoprotein subunit",InterPro:IPR005884,False,False,1,0,False,False,0,length-074-003
+InterPro:IPR006028,GeneFamily,Gamma-aminobutyric acid A receptor/Glycine receptor alpha,InterPro:IPR006028,False,False,1,0,False,False,0,length-022-004
+InterPro:IPR013759,GeneFamily,"DNA topoisomerase, type IIA, subunit B, C-terminal",InterPro:IPR013759,False,False,2,0,False,False,0,length-017-003; length-067-003
+InterPro:IPR013760,GeneFamily,"DNA topoisomerase, type IIA-like domain superfamily",InterPro:IPR013760,False,False,1,0,False,False,0,length-070-004
+InterPro:IPR016248,GeneFamily,Fibroblast growth factor receptor family,InterPro:IPR016248,False,False,1,0,False,False,0,length-075-007
+InterPro:IPR035516,GeneFamily,"DNA gyrase/topoisomerase IV, subunit A, C-terminal",InterPro:IPR035516,False,False,1,0,False,False,0,length-070-005
+MESH:D000066829,PhenotypicFeature,Neuroprotection,MESH:D000066829,False,False,1,0,False,False,0,length-034-008
+MESH:D000450,ChemicalSubstance,Aldosterone,CHEBI:27584,True,True,1,1,True,True,0,length-014-002
+MESH:D000900,Drug,Anti-Bacterial Agents,CHEBI:36047,True,True,1,0,False,False,0,length-007-007
+MESH:D002784,ChemicalSubstance,Cholesterol,CHEBI:16113,True,True,3,3,True,True,0,length-023-003; length-061-003; length-086-003
+MESH:D004247,ChemicalSubstance,DNA,CHEBI:16991,True,True,3,0,False,False,0,length-041-004; length-069-003; length-079-007
+MESH:D004295,ChemicalSubstance,Dihydroxyphenylalanine,UMLS:C0013023,True,True,1,0,False,False,0,length-042-003
+MESH:D004298,ChemicalSubstance,Dopamine,CHEBI:18243,True,True,1,1,True,True,0,length-071-003
+MESH:D004967,ChemicalSubstance,estrogen,CHEBI:50114,True,True,1,0,False,False,0,length-027-002
+MESH:D005438,ChemicalSubstance,Fludrocortisone,CHEBI:50885,True,True,1,0,False,True,1,length-014-003
+MESH:D005557,ChemicalSubstance,Formaldehyde,CHEBI:16842,True,True,1,1,True,True,0,length-032-003
+MESH:D006632,ChemicalSubstance,Histamine,CHEBI:18295,True,True,2,2,True,True,0,length-052-003; length-083-003
+MESH:D007319,Disease,Sleeplessness,MONDO:0013600,True,True,1,1,True,True,0,length-029-004
+MESH:D007641,Drug,Keratolytic Agents,CHEBI:50176,True,True,1,0,False,False,0,length-007-008
+MESH:D007986,ChemicalSubstance,Luteinizing Hormone,UMLS:C0023607,True,True,1,0,False,False,0,length-044-004
+MESH:D008543,ChemicalSubstance,Melanins,CHEBI:25179,True,True,1,1,True,True,0,length-046-003
+MESH:D011453,ChemicalSubstance,Prostaglandins,CHEBI:26333,True,True,6,5,True,True,0,length-025-004; length-057-004; length-082-004; length-089-006; length-092-005; length-098-004
+MESH:D012338,CellularComponent / ChemicalSubstance,"RNA, Ribosomal, 23S",MESH:D012338,True,True,2,0,False,False,0,length-028-005; length-050-003
+MESH:D012701,ChemicalSubstance,Serotonin,CHEBI:28790,True,True,2,1,True,True,0,length-048-003; length-099-006
+MESH:D014527,ChemicalSubstance,Uric Acid,CHEBI:17775,True,True,1,1,True,True,0,length-087-005
+MESH:D015289,ChemicalSubstance,Leukotrienes,CHEBI:25029,True,True,1,1,True,True,0,length-098-005
+MESH:D018168,GeneFamily,"Receptors, Retinoic Acid",UMLS:C0140278,True,True,1,0,False,False,0,length-007-009
+MESH:D054368,ChemicalSubstance,Laxatives,MESH:D054368,False,False,1,0,False,False,0,length-059-004
+MESH:D059268,Disease,postmenopausal atrophic vaginitis,MONDO:0001410,True,True,1,0,False,False,0,length-027-003
+NCBITaxon:100942,OrganismTaxon,Chrysops sp.,NCBITaxon:100942,True,False,1,0,False,False,0,length-030-004
+NCBITaxon:10298,OrganismTaxon,Human alphaherpesvirus 1,NCBITaxon:10298,True,True,2,2,True,True,0,length-047-003; length-058-004
+NCBITaxon:10310,OrganismTaxon,Human alphaherpesvirus 2,NCBITaxon:10310,True,True,1,1,True,True,0,length-058-005
+NCBITaxon:11103,OrganismTaxon,Hepacivirus C,NCBITaxon:11103,False,False,1,0,False,False,0,length-053-003
+NCBITaxon:1280,OrganismTaxon,Staphylococcus aureus,NCBITaxon:1280,True,True,6,1,True,True,0,length-012-004; length-013-004; length-015-004; length-062-003; length-070-006; length-076-004
+NCBITaxon:1313,OrganismTaxon,Streptococcus pneumoniae,NCBITaxon:1313,True,True,3,2,True,True,0,length-017-004; length-036-004; length-093-004
+NCBITaxon:1314,OrganismTaxon,Streptococcus pyogenes,NCBITaxon:1314,True,True,1,0,False,False,0,length-005-004
+NCBITaxon:138,OrganismTaxon,Borrelia,NCBITaxon:138,True,True,1,1,True,True,0,length-020-004
+NCBITaxon:1392,OrganismTaxon,Bacillus anthracis,NCBITaxon:1392,True,True,1,1,True,True,0,length-060-003
+NCBITaxon:1747,OrganismTaxon,Cutibacterium acnes,NCBITaxon:1747,True,True,2,1,True,True,0,length-007-010; length-038-003
+NCBITaxon:2,OrganismTaxon,Bacteria,NCBITaxon:2,True,True,4,0,False,False,0,length-009-003; length-032-004; length-035-006; length-067-004
+NCBITaxon:2104,OrganismTaxon,Mycoplasma pneumoniae,NCBITaxon:2104,True,True,3,2,True,True,0,length-018-004; length-028-006; length-097-004
+NCBITaxon:237561,OrganismTaxon,Candida albicans SC5314,NCBITaxon:237561,True,False,1,0,False,False,0,length-037-003
+NCBITaxon:38301,OrganismTaxon,Corynebacterium minutissimum,NCBITaxon:38301,True,True,1,0,False,False,0,length-050-004
+NCBITaxon:51028,OrganismTaxon,Enterobius vermicularis,NCBITaxon:51028,True,False,1,0,False,False,0,length-074-004
+NCBITaxon:55193,OrganismTaxon,Malassezia sp.,NCBITaxon:55193,True,True,1,0,False,False,0,length-008-003
+NCBITaxon:5551,OrganismTaxon,Trichophyton rubrum,NCBITaxon:5551,True,True,1,0,False,False,0,length-043-004
+NCBITaxon:562,OrganismTaxon,Escherichia coli,NCBITaxon:562,True,True,2,1,True,True,0,length-031-004; length-049-003
+NCBITaxon:5693,OrganismTaxon,Trypanosoma cruzi,NCBITaxon:5693,True,True,1,0,False,False,0,length-069-004
+NCBITaxon:6204,OrganismTaxon,Taenia solium,NCBITaxon:6204,True,True,1,0,False,False,0,length-085-007
+NCBITaxon:623,OrganismTaxon,Shigella flexneri,NCBITaxon:623,True,True,1,0,False,False,0,length-068-004
+NCBITaxon:632,OrganismTaxon,Yersinia pestis,NCBITaxon:632,True,True,1,1,True,True,0,length-080-004
+NCBITaxon:777,OrganismTaxon,Coxiella burnetii,NCBITaxon:777,True,True,1,0,False,False,0,length-063-004
+NCBITaxon:784,OrganismTaxon,Orientia tsutsugamushi,NCBITaxon:784,True,True,1,0,False,False,0,length-084-003
+NCBITaxon:813,OrganismTaxon,Chlamydia trachomatis,NCBITaxon:813,True,True,1,0,False,False,0,length-081-003
+NCBITaxon:83554,OrganismTaxon,Chlamydia psittaci,NCBITaxon:83554,True,True,1,0,False,False,0,length-100-003
+PFAM:PF00809,GeneFamily,Dihydropteroate synthase,PFAM:PF00809,False,False,2,0,False,False,0,length-008-004; length-009-004
+PFAM:PF06512,GeneFamily,Sodium ion transport-associated,PFAM:PF06512,False,False,1,0,False,False,0,length-016-008
+PFAM:PF11590,GeneFamily,DNA polymerase catalytic subunit Pol,PFAM:PF11590,False,False,1,0,False,False,0,length-058-006
+PR:000028799,MacromolecularComplex,Tubulin,PR:000028799,True,True,1,0,False,False,0,length-004-006
+REACT:R-HSA-109704,Pathway,PI3K Cascade,REACT:R-HSA-109704,True,True,1,0,False,False,0,length-019-004
+REACT:R-HSA-181438,Pathway,Toll Like Receptor 2 (TLR2) Cascade,REACT:R-HSA-181438,True,True,1,0,False,False,0,length-038-004
+REACT:R-HSA-2162123,Pathway,Prostaglandin Synthesis,REACT:R-HSA-2162123,True,True,1,0,False,False,0,length-089-007
+REACT:R-HSA-432040,Pathway,Vasopressin regulates renal water homeostasis via Aquaporins,GO:0003091,True,True,1,0,False,False,0,length-056-003
+REACT:R-HSA-5673001,Pathway,RAF/MAP kinase cascade,REACT:R-HSA-5673001,True,True,1,0,False,False,0,length-019-005
+REACT:R-HSA-75893,Pathway,TNF signaling,REACT:R-HSA-75893,True,True,1,0,False,False,0,length-096-003
+UBERON:0000054,GrossAnatomicalStructure,Macula,UBERON:0000054,True,True,1,0,False,False,0,length-026-004
+UBERON:0001796,GrossAnatomicalStructure,Aqueous humor of eyeball,UBERON:0001796,True,True,1,0,False,False,0,length-040-004
+UniProtKB:B3CTE7,Protein,Elongation factor G,UniProtKB:B3CTE7,True,False,1,0,False,False,0,length-084-004
+UniProtKB:B5RLS3,Protein,30S ribosomal protein S9,UniProtKB:B5RLS3,True,False,1,0,False,False,0,length-020-005
+UniProtKB:B5RMG4,Protein,30S ribosomal protein S4,UniProtKB:B5RMG4,True,False,1,0,False,False,0,length-020-006
+UniProtKB:P00390,Protein,"Glutathione reductase, mitochondrial",NCBIGene:2936,True,True,3,3,True,True,0,length-003-004; length-033-004; length-055-004
+UniProtKB:P00533,Protein,Epidermal growth factor receptor,NCBIGene:1956,True,True,1,1,True,True,0,length-019-006
+UniProtKB:P01375,Protein,Tumor necrosis factor,NCBIGene:7124,True,True,1,1,True,True,0,length-096-004
+UniProtKB:P01584,Protein,Interleukin-1 beta,NCBIGene:3553,True,True,1,1,True,True,0,length-090-004
+UniProtKB:P03200,Protein,Envelope glycoprotein GP350 (Epstein-Barr virus),NCBIGene:3783713,True,True,1,0,False,False,0,length-047-004
+UniProtKB:P03372,Protein,Estrogen receptor alpha; estrogen receptor,NCBIGene:2099,True,True,2,2,True,True,0,length-027-004; length-051-005
+UniProtKB:P04035,Protein,3-hydroxy-3-methylglutaryl-coenzyme A reductase,NCBIGene:3156,True,True,3,3,True,True,0,length-023-004; length-061-004; length-086-004
+UniProtKB:P04083,Protein,lipocortin-1,NCBIGene:301,True,True,1,0,False,False,0,length-089-008
+UniProtKB:P04150,Protein,Glucocorticoid receptor,NCBIGene:2908,True,True,1,1,True,True,0,length-095-006
+UniProtKB:P07550,Protein,Beta-2 adrenergic receptor,NCBIGene:154,True,True,1,1,True,True,0,length-040-005
+UniProtKB:P07949,Protein,Proto-oncogene tyrosine-protein kinase receptor Ret,NCBIGene:5979,True,True,1,1,True,True,0,length-075-008
+UniProtKB:P08235,Protein,Mineralocorticoid receptor,NCBIGene:4306,True,True,1,1,True,True,0,length-014-004
+UniProtKB:P08588,Protein,Beta-1 adrenergic receptor,NCBIGene:153,True,True,2,2,True,True,0,length-040-006; length-065-004
+UniProtKB:P09917,Protein,Polyunsaturated fatty acid 5-lipoxygenase,NCBIGene:240,True,True,1,1,True,True,0,length-098-006
+UniProtKB:P0AD65,Protein,Penicillin-binding proteins,UniProtKB:P0AD65,True,True,1,0,False,False,0,length-049-004
+UniProtKB:P0AES4,Protein,DNA gyrase subunit A,UniProtKB:P0AES4,True,True,1,0,False,False,0,length-031-005
+UniProtKB:P0AES5,Protein,DNA gyrase subunit A,UniProtKB:P0AES5,True,False,1,0,False,False,0,length-068-005
+UniProtKB:P0AFI2,Protein,DNA topoisomerase 4 subunit A,UniProtKB:P0AFI2,True,True,1,0,False,False,0,length-031-006
+UniProtKB:P0AFI4,Protein,DNA topoisomerase 4 subunit A,UniProtKB:P0AFI4,True,False,1,0,False,False,0,length-068-006
+UniProtKB:P0DG02,Protein,DNA gyrase subunit A,NCBIGene:69900861,True,False,1,0,False,False,0,length-005-005
+UniProtKB:P0DG06,Protein,DNA topoisomerase 4 subunit A,UniProtKB:P0DG06,True,False,1,0,False,False,0,length-005-006
+UniProtKB:P10275,Protein,Androgen receptor,NCBIGene:367,True,True,3,1,True,True,0,length-006-004; length-024-004; length-091-004
+UniProtKB:P10613,Protein,Lanosterol 14-alpha demethylase,NCBIGene:3641571,True,True,1,0,False,False,0,length-037-004
+UniProtKB:P10721,Protein,Mast/stem cell growth factor receptor Kit,NCBIGene:3815,True,True,1,1,True,True,0,length-075-009
+UniProtKB:P13423,Protein,Protective antigen,NCBIGene:45025512,True,True,1,0,False,False,0,length-060-004
+UniProtKB:P13612,Protein,Integrin alpha-4,NCBIGene:3676,True,True,1,1,True,True,0,length-078-007
+UniProtKB:P14416,Protein,D(2) dopamine receptor,NCBIGene:1813,True,True,4,4,True,True,0,length-002-020; length-054-004; length-071-004; length-099-007
+UniProtKB:P14679,Protein,Tyrosinase,NCBIGene:7299,True,True,1,1,True,True,0,length-046-004
+UniProtKB:P16234,Protein,Platelet-derived growth factor receptor alpha,NCBIGene:5156,True,True,1,1,True,True,0,length-075-010
+UniProtKB:P21397,Protein,Amine oxidase [flavin-containing] A,NCBIGene:4128,True,True,1,0,False,False,0,length-048-004
+UniProtKB:P22446,Protein,DNA gyrase subunit A (Mycoplasma pneumoniae),UniProtKB:P22446,True,False,1,0,False,False,0,length-018-005
+UniProtKB:P23219,Protein,COX Genes; Prostaglandin G/H synthase 1,NCBIGene:5742,True,True,7,2,True,True,0,length-025-005; length-057-005; length-082-005; length-088-005; length-089-009; length-092-006; length-098-007
+UniProtKB:P23921,Protein,Ribonucleoside-diphosphate reductase large subunit,NCBIGene:6240,True,True,1,1,True,True,0,length-039-004
+UniProtKB:P25100,Protein,Alpha-1D adrenergic receptor,NCBIGene:146,True,True,1,1,True,True,0,length-011-004
+UniProtKB:P25105,Protein,Platelet-activating factor receptor,NCBIGene:5724,True,True,1,1,True,True,0,length-077-006
+UniProtKB:P26010,Protein,Integrin beta-7,NCBIGene:3695,True,True,1,1,True,True,0,length-078-008
+UniProtKB:P28223,Protein,5-hydroxytryptamine receptor 2A,NCBIGene:3356,True,True,2,2,True,True,0,length-002-021; length-099-008
+UniProtKB:P30518,Protein,Vasopressin V2 receptor,NCBIGene:554,True,True,1,1,True,True,0,length-056-004
+UniProtKB:P35354,Protein,Prostaglandin G/H synthase 2,NCBIGene:5743,True,True,5,1,True,True,0,length-025-006; length-057-006; length-082-006; length-088-006; length-092-007
+UniProtKB:P35367,Protein,Histamine H1 receptor,NCBIGene:3269,True,True,8,7,True,True,0,length-021-004; length-045-004; length-052-004; length-064-004; length-066-004; length-072-004; length-077-007; length-083-004
+UniProtKB:P35462,Protein,D(3) dopamine receptor,NCBIGene:1814,True,True,1,1,True,True,0,length-042-004
+UniProtKB:P46775,Protein,30S ribosomal protein S4,NCBIGene:66608889,True,False,1,0,False,False,0,length-097-005
+UniProtKB:P68790,Protein,Elongation factor G,UniProtKB:P68790,True,True,1,0,False,False,0,length-062-004
+UniProtKB:P72524,Protein,DNA gyrase subunit A,UniProtKB:P72524,True,True,2,0,False,False,0,length-036-005; length-093-005
+UniProtKB:P72525,Protein,DNA topoisomerase 4 subunit A,UniProtKB:P72525,True,True,2,0,False,False,0,length-036-006; length-093-006
+UniProtKB:P75179,Protein,30S ribosomal protein S9,UniProtKB:P75179,True,False,1,0,False,False,0,length-097-006
+UniProtKB:P75352,Protein,DNA topoisomerase 4 subunit A (Mycoplasma pneumoniae),UniProtKB:P75352,True,False,1,0,False,False,0,length-018-006
+UniProtKB:P87764,Protein,Nonstructural protein 5b,UniProtKB:P87764,True,False,1,0,False,False,0,length-053-004
+UniProtKB:Q03431,Protein,Parathyroid hormone/parathyroid hormone-related peptide receptor,NCBIGene:5745,True,True,1,1,True,True,0,length-073-004
+UniProtKB:Q13477,Protein,Mucosal addressin cell adhesion molecule 1,NCBIGene:8174,True,True,1,1,True,True,0,length-078-009
+UniProtKB:Q13621,Protein,Solute carrier family 12 member 1,NCBIGene:6557,True,True,1,1,True,True,0,length-001-004
+UniProtKB:Q15185,Protein,Prostaglandin E synthase 3,NCBIGene:10728,True,True,1,0,False,False,0,length-092-008
+UniProtKB:Q2FYS4,Protein,DNA topoisomerase 4 subunit A,NCBIGene:3920058,True,True,1,0,False,False,0,length-012-005
+UniProtKB:Q2G2Q0,Protein,DNA gyrase subunit A,NCBIGene:3919179,True,True,1,0,False,False,0,length-012-006
+UniProtKB:Q4U2R8,Protein,Solute carrier family 22 member 6,NCBIGene:9356,True,True,1,1,True,True,0,length-087-006
+UniProtKB:Q8DR59,Protein,Penicillin-binding protein 1A,UniProtKB:Q8DR59,True,False,1,0,False,False,0,length-081-004
+UniProtKB:Q8TCC7,Protein,Solute carrier family 22 member 8,NCBIGene:9376,True,True,1,0,False,False,0,length-087-007
+UniProtKB:Q8ZB62,Protein,30S ribosomal protein S9,UniProtKB:Q8ZB62,True,False,1,0,False,False,0,length-080-005
+UniProtKB:Q8ZJ88,Protein,30S ribosomal protein S4,NCBIGene:97454255,True,True,1,0,False,False,0,length-080-006
+UniProtKB:Q92731,Protein,Estrogen receptor beta,NCBIGene:2100,True,True,1,1,True,True,0,length-051-006
+UniProtKB:Q92769,Protein,Histone deacetylase 2,NCBIGene:3066,True,True,1,0,False,False,0,length-094-004
+UniProtKB:Q9NSA0,Protein,Solute carrier family 22 member 11,NCBIGene:55867,True,True,1,1,True,True,0,length-087-008
+UniProtKB:S7JCG1,Protein,Elongation factor G,UniProtKB:S7JCG1,False,False,1,0,False,False,0,length-100-004

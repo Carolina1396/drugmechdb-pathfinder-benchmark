@@ -1,0 +1,131 @@
+{
+  "statistics_code_sha256": "5bdcdcdb593e20994801bc4bf9eb84a007e4f4d4344655aad9944efa368f44fd",
+  "cohort": {
+    "selected_pairs": 100,
+    "main_pairs": 100,
+    "source_records": 104,
+    "distinct_drug_ids": 87,
+    "distinct_disease_ids": 83,
+    "distinct_reference_node_sequences": 157,
+    "direct_references": 0,
+    "multihop_references": 157,
+    "reference_intermediate_count_distribution": {
+      "3": 157
+    }
+  },
+  "returned_paths": {
+    "included_pairs_all_paths": 49500,
+    "included_pairs_direct_paths": 0,
+    "included_pairs_multihop_paths": 49500
+  },
+  "main_returned_path_intermediate_count_distribution": {
+    "2": 3407,
+    "3": 46093
+  },
+  "query_path_count_distribution": {
+    "0": 1,
+    "500": 99
+  },
+  "normalization": {
+    "unique_submitted_ids": 410,
+    "resolved_ids": 388,
+    "unresolved_ids": 22,
+    "distinct_endpoint_ids": 170,
+    "unresolved_endpoint_ids": [
+      "DRUGBANK:B02362"
+    ],
+    "endpoint_positions_resolved": 199,
+    "distinct_expected_intermediate_ids": 240,
+    "unresolved_intermediate_ids": [
+      "GO:0015711",
+      "GO:0016575",
+      "GO:0046323",
+      "InterPro:IPR000217",
+      "InterPro:IPR001128",
+      "InterPro:IPR001460",
+      "InterPro:IPR001696",
+      "InterPro:IPR005446",
+      "InterPro:IPR005884",
+      "InterPro:IPR006028",
+      "InterPro:IPR013759",
+      "InterPro:IPR013760",
+      "InterPro:IPR016248",
+      "InterPro:IPR035516",
+      "MESH:D000066829",
+      "MESH:D054368",
+      "NCBITaxon:11103",
+      "PFAM:PF00809",
+      "PFAM:PF06512",
+      "PFAM:PF11590",
+      "UniProtKB:S7JCG1"
+    ],
+    "main_cases_all_expected_intermediates_normalized": 80,
+    "main_cases_with_unresolved_intermediates": 20,
+    "multihop_references_all_intermediates_normalized": 129,
+    "multihop_references_with_unresolved_intermediates": 28,
+    "checks_by_normalization": {
+      "singleton_fully_normalized": {
+        "checks": 337,
+        "statuses": {
+          "FAILED": 244,
+          "PASSED": 90,
+          "NO_RESULTS": 3
+        }
+      },
+      "singleton_has_unresolved_id": {
+        "checks": 23,
+        "statuses": {
+          "FAILED": 23
+        }
+      },
+      "all_intermediates_fully_normalized": {
+        "checks": 129,
+        "statuses": {
+          "FAILED": 126,
+          "PASSED": 2,
+          "NO_RESULTS": 1
+        }
+      },
+      "all_intermediates_has_unresolved_id": {
+        "checks": 28,
+        "statuses": {
+          "FAILED": 28
+        }
+      }
+    },
+    "checks_collapsed_below_required_node_count": [],
+    "checks_with_expected_node_matching_endpoint": [
+      "length-014-001",
+      "length-014-003"
+    ]
+  },
+  "recovery": {
+    "main_cases_with_any_singleton_pass": 59,
+    "distinct_intermediate_combined_checks": {
+      "checks": 156,
+      "statuses": {
+        "FAILED": 154,
+        "PASSED": 1,
+        "NO_RESULTS": 1
+      }
+    },
+    "fully_normalized_distinct_combined_checks": {
+      "checks": 127,
+      "statuses": {
+        "FAILED": 126,
+        "PASSED": 1
+      }
+    },
+    "multihop_reference_statuses": {
+      "FAILED": 154,
+      "PASSED": 2,
+      "NO_RESULTS": 1
+    },
+    "one_intermediate_reference_statuses": {},
+    "two_or_more_intermediate_reference_statuses": {
+      "FAILED": 154,
+      "PASSED": 2,
+      "NO_RESULTS": 1
+    }
+  }
+}

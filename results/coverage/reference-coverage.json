@@ -1,0 +1,3444 @@
+[
+  {
+    "case_id": "length-001",
+    "reference_id": "DB00214_MESH_D004487_1",
+    "branch": 1,
+    "asset_id": "length-001-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:9637",
+      "NCBIGene:6557",
+      "GO:0006814",
+      "GO:0003092",
+      "HP:0000969"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 1,
+    "asset_id": "length-002-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:1813",
+      "GO:0014046",
+      "MONDO:0005485",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 7,
+    "asset_id": "length-002-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:3356",
+      "GO:0014046",
+      "MONDO:0005485",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 2,
+    "asset_id": "length-002-003",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:1813",
+      "GO:0014046",
+      "HP:0000741",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 8,
+    "asset_id": "length-002-004",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:3356",
+      "GO:0014046",
+      "HP:0000741",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 3,
+    "asset_id": "length-002-005",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:1813",
+      "GO:0014046",
+      "HP:0002465",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 9,
+    "asset_id": "length-002-006",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:3356",
+      "GO:0014046",
+      "HP:0002465",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 4,
+    "asset_id": "length-002-007",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:1813",
+      "GO:0014046",
+      "HP:0012154",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 10,
+    "asset_id": "length-002-008",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:3356",
+      "GO:0014046",
+      "HP:0012154",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 5,
+    "asset_id": "length-002-009",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:1813",
+      "GO:0014046",
+      "HP:0030213",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 11,
+    "asset_id": "length-002-010",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:3356",
+      "GO:0014046",
+      "HP:0030213",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 6,
+    "asset_id": "length-002-011",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:1813",
+      "GO:0014046",
+      "HP:0100543",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-002",
+    "reference_id": "DB08815_MESH_D012559_1",
+    "branch": 12,
+    "asset_id": "length-002-012",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:70735",
+      "NCBIGene:3356",
+      "GO:0014046",
+      "HP:0100543",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-003",
+    "reference_id": "DB00262_MESH_D001932_1",
+    "branch": 3,
+    "asset_id": "length-003-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3423",
+      "NCBIGene:2936",
+      "GO:0034599",
+      "GO:0008219",
+      "MONDO:0001657"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-004",
+    "reference_id": "DB08871_MESH_D008080_1",
+    "branch": 1,
+    "asset_id": "length-004-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63587",
+      "PR:000028799",
+      "GO:0000278",
+      "GO:0006915",
+      "MONDO:0005060"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-004",
+    "reference_id": "DB08871_MESH_D008080_1",
+    "branch": 2,
+    "asset_id": "length-004-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63587",
+      "PR:000028799",
+      "GO:0051225",
+      "GO:0006915",
+      "MONDO:0005060"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-005",
+    "reference_id": "DB01059_MESH_D013290_1",
+    "branch": 1,
+    "asset_id": "length-005-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "NCBIGene:69900861"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100246",
+      "NCBIGene:69900861",
+      "GO:0006260",
+      "NCBITaxon:1314",
+      "MONDO:0021680"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-005",
+    "reference_id": "DB01059_MESH_D013290_1",
+    "branch": 2,
+    "asset_id": "length-005-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P0DG06"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100246",
+      "UniProtKB:P0DG06",
+      "GO:0006260",
+      "NCBITaxon:1314",
+      "MONDO:0021680"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-006",
+    "reference_id": "DB01420_MESH_D011628_1",
+    "branch": 1,
+    "asset_id": "length-006-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:17347",
+      "NCBIGene:367",
+      "GO:0030521",
+      "GO:0003006",
+      "HP:0000823"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-007",
+    "reference_id": "DB00257_MESH_D000152_3",
+    "branch": 2,
+    "asset_id": "length-007-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3764",
+      "CHEBI:16136",
+      "CHEBI:50176",
+      "HP:0025249",
+      "MONDO:0011438"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-007",
+    "reference_id": "DB00257_MESH_D000152_3",
+    "branch": 1,
+    "asset_id": "length-007-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3764",
+      "CHEBI:16136",
+      "CHEBI:36047",
+      "NCBITaxon:1747",
+      "MONDO:0011438"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-007",
+    "reference_id": "DB00257_MESH_D000152_1",
+    "branch": 1,
+    "asset_id": "length-007-003",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3764",
+      "UMLS:C0140278",
+      "GO:0031424",
+      "HP:0025249",
+      "MONDO:0011438"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-008",
+    "reference_id": "DB00634_MESH_D012628_1",
+    "branch": 1,
+    "asset_id": "length-008-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "PFAM:PF00809"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63845",
+      "PFAM:PF00809",
+      "GO:0046656",
+      "NCBITaxon:55193",
+      "MONDO:0006608"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-009",
+    "reference_id": "DB00634_MESH_D015863_1",
+    "branch": 1,
+    "asset_id": "length-009-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "PFAM:PF00809"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63845",
+      "PFAM:PF00809",
+      "GO:0046656",
+      "NCBITaxon:2",
+      "MONDO:0004773"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-010",
+    "reference_id": "DB00393_MESH_D013345_1",
+    "branch": 1,
+    "asset_id": "length-010-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR005446"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:7575",
+      "InterPro:IPR005446",
+      "GO:0006939",
+      "GO:0008217",
+      "MONDO:0005099"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-011",
+    "reference_id": "DB12092_MESH_D011470_1",
+    "branch": 1,
+    "asset_id": "length-011-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:31891",
+      "NCBIGene:146",
+      "GO:0006939",
+      "HP:0011037",
+      "MONDO:0010811"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-012",
+    "reference_id": "DB00218_MESH_D018784_1",
+    "branch": 1,
+    "asset_id": "length-012-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63611",
+      "NCBIGene:3920058",
+      "GO:0006260",
+      "NCBITaxon:1280",
+      "UMLS:C0243001"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-012",
+    "reference_id": "DB00218_MESH_D018784_1",
+    "branch": 2,
+    "asset_id": "length-012-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63611",
+      "NCBIGene:3919179",
+      "GO:0006260",
+      "NCBITaxon:1280",
+      "UMLS:C0243001"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-013",
+    "reference_id": "DB00567_MESH_D013203_1",
+    "branch": 1,
+    "asset_id": "length-013-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR001460"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3534",
+      "InterPro:IPR001460",
+      "GO:0009252",
+      "NCBITaxon:1280",
+      "MONDO:0024313"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-014",
+    "reference_id": "DB00687_MESH_D000312_2",
+    "branch": 1,
+    "asset_id": "length-014-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": true,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:50885",
+      "CHEBI:50885",
+      "NCBIGene:4306",
+      "CHEBI:27584",
+      "MONDO:0018479"
+    ],
+    "official_status": "PASSED"
+  },
+  {
+    "case_id": "length-015",
+    "reference_id": "DB06219_MESH_D017192_1",
+    "branch": 1,
+    "asset_id": "length-015-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C1172636",
+      "CHEBI:8005",
+      "GO:0009274",
+      "NCBITaxon:1280",
+      "MONDO:0024295"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-016",
+    "reference_id": "DB06742_MESH_D010612_1",
+    "branch": 1,
+    "asset_id": "length-016-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:135590",
+      "GO:0038060",
+      "GO:0006954",
+      "HP:0033050",
+      "MONDO:0002258"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-016",
+    "reference_id": "DB06742_MESH_D010612_1",
+    "branch": 3,
+    "asset_id": "length-016-002",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "PFAM:PF06512"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:135590",
+      "PFAM:PF06512",
+      "GO:0006954",
+      "HP:0033050",
+      "MONDO:0002258"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-016",
+    "reference_id": "DB06742_MESH_D010612_1",
+    "branch": 4,
+    "asset_id": "length-016-003",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "PFAM:PF06512"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:135590",
+      "PFAM:PF06512",
+      "HP:0012531",
+      "HP:0033050",
+      "MONDO:0002258"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-017",
+    "reference_id": "DB01165_MESH_D018410_1",
+    "branch": 1,
+    "asset_id": "length-017-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR013759"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:194135",
+      "InterPro:IPR013759",
+      "GO:0006265",
+      "NCBITaxon:1313",
+      "MONDO:0004652"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-018",
+    "reference_id": "DB01208_MESH_D011019_1",
+    "branch": 1,
+    "asset_id": "length-018-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P22446"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:23765",
+      "UniProtKB:P22446",
+      "GO:0044787",
+      "NCBITaxon:2104",
+      "MONDO:0005867"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-018",
+    "reference_id": "DB01208_MESH_D011019_1",
+    "branch": 2,
+    "asset_id": "length-018-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P75352"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:23765",
+      "UniProtKB:P75352",
+      "GO:0044787",
+      "NCBITaxon:2104",
+      "MONDO:0005867"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-019",
+    "reference_id": "DB13164_MESH_D002289_1",
+    "branch": 1,
+    "asset_id": "length-019-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C4301624",
+      "NCBIGene:1956",
+      "REACT:R-HSA-109704",
+      "GO:0008283",
+      "MONDO:0005233"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-019",
+    "reference_id": "DB13164_MESH_D002289_1",
+    "branch": 2,
+    "asset_id": "length-019-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C4301624",
+      "NCBIGene:1956",
+      "REACT:R-HSA-5673001",
+      "GO:0008283",
+      "MONDO:0005233"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-020",
+    "reference_id": "DB00595_MESH_D012061_1",
+    "branch": 1,
+    "asset_id": "length-020-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:B5RLS3"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:133011",
+      "UniProtKB:B5RLS3",
+      "GO:0006412",
+      "NCBITaxon:138",
+      "MONDO:0019633"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-020",
+    "reference_id": "DB00595_MESH_D012061_1",
+    "branch": 2,
+    "asset_id": "length-020-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:B5RMG4"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:133011",
+      "UniProtKB:B5RMG4",
+      "GO:0006412",
+      "NCBITaxon:138",
+      "MONDO:0019633"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-021",
+    "reference_id": "DB04819_MESH_D003233_1",
+    "branch": 1,
+    "asset_id": "length-021-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6820",
+      "NCBIGene:3269",
+      "GO:0004969",
+      "GO:0002441",
+      "MONDO:0005642"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-022",
+    "reference_id": "DB00349_MESH_D065768_1",
+    "branch": 1,
+    "asset_id": "length-022-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR006028"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:31413",
+      "InterPro:IPR006028",
+      "GO:0051932",
+      "HP:0032792",
+      "MONDO:0016532"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-023",
+    "reference_id": "DB00439_MESH_D006937_1",
+    "branch": 1,
+    "asset_id": "length-023-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": true,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:3558",
+      "NCBIGene:3156",
+      "GO:0006695",
+      "CHEBI:16113",
+      "HP:0003124"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:3558",
+      "NCBIGene:3156",
+      "GO:0006695",
+      "CHEBI:16113",
+      "HP:0003124"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-024",
+    "reference_id": "DB01185_MESH_D003456_3",
+    "branch": 1,
+    "asset_id": "length-024-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:5120",
+      "NCBIGene:367",
+      "GO:0030521",
+      "GO:0007283",
+      "MONDO:0009047"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-025",
+    "reference_id": "DB01050_MESH_D010146_1",
+    "branch": 1,
+    "asset_id": "length-025-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:5855",
+      "NCBIGene:5742",
+      "CHEBI:26333",
+      "GO:0006954",
+      "HP:0012531"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-025",
+    "reference_id": "DB01050_MESH_D010146_1",
+    "branch": 2,
+    "asset_id": "length-025-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:5855",
+      "GO:0006954",
+      "CHEBI:26333",
+      "NCBIGene:5743",
+      "HP:0012531"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:5855",
+      "NCBIGene:5743",
+      "CHEBI:26333",
+      "GO:0006954",
+      "HP:0012531"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-026",
+    "reference_id": "DB00137_MESH_D000080343_2",
+    "branch": 1,
+    "asset_id": "length-026-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:28838",
+      "CHEBI:23044",
+      "UBERON:0000054",
+      "GO:0016209",
+      "HP:0025610"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-027",
+    "reference_id": "DB04938_MESH_D004414_1",
+    "branch": 1,
+    "asset_id": "length-027-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:73275",
+      "NCBIGene:2099",
+      "CHEBI:50114",
+      "MONDO:0001410",
+      "MONDO:0001196"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-028",
+    "reference_id": "DB00976_MESH_D011019_1",
+    "branch": 1,
+    "asset_id": "length-028-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:29688",
+      "GO:0000028",
+      "GO:0043043",
+      "NCBITaxon:2104",
+      "MONDO:0005867"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-028",
+    "reference_id": "DB00976_MESH_D011019_1",
+    "branch": 2,
+    "asset_id": "length-028-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:29688",
+      "MESH:D012338",
+      "GO:0043043",
+      "NCBITaxon:2104",
+      "MONDO:0005867"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-029",
+    "reference_id": "DB01178_MESH_D001007_1",
+    "branch": 2,
+    "asset_id": "length-029-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3619",
+      "GO:0016917",
+      "GO:0061534",
+      "MONDO:0013600",
+      "MONDO:0011918"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-030",
+    "reference_id": "DB00711_MESH_D008118_1",
+    "branch": 1,
+    "asset_id": "length-030-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "NCBITaxon:100942"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:4527",
+      "GO:0019369",
+      "GO:0005886",
+      "NCBITaxon:100942",
+      "MONDO:0016566"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-031",
+    "reference_id": "DB00537_MESH_D059413_1",
+    "branch": 1,
+    "asset_id": "length-031-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100241",
+      "UniProtKB:P0AES4",
+      "GO:0006260",
+      "NCBITaxon:562",
+      "UMLS:C1112209"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-031",
+    "reference_id": "DB00537_MESH_D059413_1",
+    "branch": 2,
+    "asset_id": "length-031-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100241",
+      "UniProtKB:P0AFI2",
+      "GO:0006260",
+      "NCBITaxon:562",
+      "UMLS:C1112209"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-032",
+    "reference_id": "DB06799_MESH_D014552_1",
+    "branch": 1,
+    "asset_id": "length-032-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6824",
+      "CHEBI:16842",
+      "GO:0030164",
+      "NCBITaxon:2",
+      "MONDO:0100338"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-033",
+    "reference_id": "DB00262_MESH_D009101_1",
+    "branch": 3,
+    "asset_id": "length-033-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3423",
+      "NCBIGene:2936",
+      "GO:0034599",
+      "GO:0008219",
+      "MONDO:0009693"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-034",
+    "reference_id": "DB00532_MESH_D004828_1",
+    "branch": 1,
+    "asset_id": "length-034-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR001696"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6757",
+      "InterPro:IPR001696",
+      "GO:0061530",
+      "HP:0020219",
+      "MONDO:0005384"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-034",
+    "reference_id": "DB00532_MESH_D004828_1",
+    "branch": 2,
+    "asset_id": "length-034-002",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR001696"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6757",
+      "InterPro:IPR001696",
+      "GO:0061535",
+      "HP:0020219",
+      "MONDO:0005384"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-034",
+    "reference_id": "DB00532_MESH_D004828_1",
+    "branch": 3,
+    "asset_id": "length-034-003",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR001696",
+      "MESH:D000066829"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6757",
+      "InterPro:IPR001696",
+      "GO:0061535",
+      "MESH:D000066829",
+      "MONDO:0005384"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-035",
+    "reference_id": "DB01044_MESH_D003234_1",
+    "branch": 1,
+    "asset_id": "length-035-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:5280",
+      "GO:0009340",
+      "GO:0006260",
+      "NCBITaxon:2",
+      "MONDO:0006668"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-035",
+    "reference_id": "DB01044_MESH_D003234_1",
+    "branch": 2,
+    "asset_id": "length-035-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:5280",
+      "GO:0120217",
+      "GO:0006260",
+      "NCBITaxon:2",
+      "MONDO:0006668"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-036",
+    "reference_id": "DB00537_MESH_D018410_1",
+    "branch": 1,
+    "asset_id": "length-036-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100241",
+      "UniProtKB:P72524",
+      "GO:0006260",
+      "NCBITaxon:1313",
+      "MONDO:0004652"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-036",
+    "reference_id": "DB00537_MESH_D018410_1",
+    "branch": 2,
+    "asset_id": "length-036-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100241",
+      "UniProtKB:P72525",
+      "GO:0006260",
+      "NCBITaxon:1313",
+      "MONDO:0004652"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-037",
+    "reference_id": "DB06820_MESH_D014008_1",
+    "branch": 1,
+    "asset_id": "length-037-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "NCBITaxon:237561"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:77776",
+      "NCBIGene:3641571",
+      "GO:0006696",
+      "NCBITaxon:237561",
+      "MONDO:0005984"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-038",
+    "reference_id": "DB02701_MESH_D000152_1",
+    "branch": 2,
+    "asset_id": "length-038-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:17154",
+      "REACT:R-HSA-181438",
+      "GO:0006954",
+      "NCBITaxon:1747",
+      "MONDO:0011438"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-039",
+    "reference_id": "DB01005_MESH_D006258_1",
+    "branch": 1,
+    "asset_id": "length-039-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:44423",
+      "NCBIGene:6240",
+      "GO:0090592",
+      "HP:0031377",
+      "MONDO:0005586"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-040",
+    "reference_id": "DB01214_MESH_D005902_1",
+    "branch": 1,
+    "asset_id": "length-040-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6897",
+      "NCBIGene:154",
+      "UBERON:0001796",
+      "HP:0007906",
+      "MONDO:0005338"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-040",
+    "reference_id": "DB01214_MESH_D005902_1",
+    "branch": 2,
+    "asset_id": "length-040-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6897",
+      "NCBIGene:153",
+      "UBERON:0001796",
+      "HP:0007906",
+      "MONDO:0005338"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-041",
+    "reference_id": "DB00432_MESH_D003110_1",
+    "branch": 1,
+    "asset_id": "length-041-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:75179",
+      "CHEBI:16991",
+      "GO:0006260",
+      "HP:0031377",
+      "MONDO:0005401"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-042",
+    "reference_id": "DB01235_MESH_D010301_1",
+    "branch": 1,
+    "asset_id": "length-042-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C0023570",
+      "UMLS:C0013023",
+      "NCBIGene:1814",
+      "GO:0001963",
+      "MONDO:0001945"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-043",
+    "reference_id": "DB08933_MESH_D014008_1",
+    "branch": 1,
+    "asset_id": "length-043-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR001128"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:34825",
+      "InterPro:IPR001128",
+      "GO:0006696",
+      "NCBITaxon:5551",
+      "MONDO:0005984"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-044",
+    "reference_id": "DB00624_MESH_D007006_1",
+    "branch": 1,
+    "asset_id": "length-044-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:17347",
+      "GO:0034699",
+      "UMLS:C0023607",
+      "GO:0005183",
+      "MONDO:0002146"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-045",
+    "reference_id": "DB01619_MESH_D003233_4",
+    "branch": 1,
+    "asset_id": "length-045-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:8065",
+      "NCBIGene:3269",
+      "GO:0004969",
+      "GO:0002441",
+      "MONDO:0005642"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-046",
+    "reference_id": "DB09526_MESH_D008548_1",
+    "branch": 1,
+    "asset_id": "length-046-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": true,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:17594",
+      "NCBIGene:7299",
+      "GO:0042438",
+      "CHEBI:25179",
+      "MONDO:0000736"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:17594",
+      "NCBIGene:7299",
+      "GO:0042438",
+      "CHEBI:25179",
+      "MONDO:0000736"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-047",
+    "reference_id": "DB00632_MESH_D006560_1",
+    "branch": 1,
+    "asset_id": "length-047-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:31000",
+      "NCBIGene:3783713",
+      "GO:0016032",
+      "NCBITaxon:10298",
+      "MONDO:0043653"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-048",
+    "reference_id": "B02362_MESH_D003882_1",
+    "branch": 2,
+    "asset_id": "length-048-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "DRUGBANK:B02362"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "DRUGBANK:B02362",
+      "NCBIGene:4128",
+      "CHEBI:28790",
+      "GO:0006954",
+      "MONDO:0016367"
+    ],
+    "official_status": "NO_RESULTS"
+  },
+  {
+    "case_id": "length-049",
+    "reference_id": "DB01598_MESH_D010538_1",
+    "branch": 1,
+    "asset_id": "length-049-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:190509",
+      "UniProtKB:P0AD65",
+      "GO:0009252",
+      "NCBITaxon:562",
+      "MONDO:1010128"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-050",
+    "reference_id": "DB00199_MESH_D004894_1",
+    "branch": 1,
+    "asset_id": "length-050-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:42355",
+      "MESH:D012338",
+      "GO:0006412",
+      "NCBITaxon:38301",
+      "MONDO:0002885"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-051",
+    "reference_id": "DB00783_MESH_D000152_1",
+    "branch": 1,
+    "asset_id": "length-051-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16469",
+      "NCBIGene:2099",
+      "GO:0043627",
+      "CL:0000317",
+      "MONDO:0011438"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-051",
+    "reference_id": "DB00783_MESH_D000152_1",
+    "branch": 3,
+    "asset_id": "length-051-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16469",
+      "NCBIGene:2100",
+      "GO:0043627",
+      "CL:0000317",
+      "MONDO:0011438"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-052",
+    "reference_id": "DB06766_MESH_D003233_1",
+    "branch": 1,
+    "asset_id": "length-052-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:71023",
+      "NCBIGene:3269",
+      "GO:0006954",
+      "CHEBI:18295",
+      "MONDO:0005642"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:71023",
+      "NCBIGene:3269",
+      "CHEBI:18295",
+      "GO:0006954",
+      "MONDO:0005642"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-053",
+    "reference_id": "DB09183_MESH_D019698_1",
+    "branch": 1,
+    "asset_id": "length-053-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P87764",
+      "NCBITaxon:11103"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:85182",
+      "UniProtKB:P87764",
+      "GO:0039694",
+      "NCBITaxon:11103",
+      "MONDO:0005354"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-054",
+    "reference_id": "DB00502_MESH_D005879_1",
+    "branch": 1,
+    "asset_id": "length-054-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:5613",
+      "NCBIGene:1813",
+      "GO:0061527",
+      "MONDO:0002420",
+      "MONDO:0007661"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-055",
+    "reference_id": "DB00262_MESH_D005910_1",
+    "branch": 3,
+    "asset_id": "length-055-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3423",
+      "NCBIGene:2936",
+      "GO:0034599",
+      "GO:0008219",
+      "MONDO:0021042"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-056",
+    "reference_id": "DB06212_MESH_D007177_1",
+    "branch": 1,
+    "asset_id": "length-056-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:231426",
+      "NCBIGene:554",
+      "GO:0003091",
+      "GO:0070295",
+      "MONDO:0006802"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-057",
+    "reference_id": "DB00605_MESH_D013167_1",
+    "branch": 1,
+    "asset_id": "length-057-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:9352",
+      "NCBIGene:5742",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0005306"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-057",
+    "reference_id": "DB00605_MESH_D013167_1",
+    "branch": 2,
+    "asset_id": "length-057-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:9352",
+      "NCBIGene:5743",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0005306"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-058",
+    "reference_id": "DB00787_MESH_D006560_1",
+    "branch": 1,
+    "asset_id": "length-058-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "PFAM:PF11590"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:2453",
+      "PFAM:PF11590",
+      "GO:0039693",
+      "NCBITaxon:10298",
+      "MONDO:0043653"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-058",
+    "reference_id": "DB00787_MESH_D006560_1",
+    "branch": 2,
+    "asset_id": "length-058-002",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "PFAM:PF11590"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:2453",
+      "PFAM:PF11590",
+      "GO:0039693",
+      "NCBITaxon:10310",
+      "MONDO:0043653"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-059",
+    "reference_id": "DB09287_MESH_D003248_1",
+    "branch": 1,
+    "asset_id": "length-059-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "MESH:D054368"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:30742",
+      "MESH:D054368",
+      "GO:0120054",
+      "GO:0030421",
+      "MONDO:0002203"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-060",
+    "reference_id": "DB05336_MESH_C571912_1",
+    "branch": 1,
+    "asset_id": "length-060-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C4224790",
+      "NCBIGene:45025512",
+      "GO:0035635",
+      "NCBITaxon:1392",
+      "MONDO:0016595"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-061",
+    "reference_id": "DB00439_MESH_D006950_1",
+    "branch": 1,
+    "asset_id": "length-061-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": true,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:3558",
+      "NCBIGene:3156",
+      "GO:0006695",
+      "CHEBI:16113",
+      "MONDO:0007759"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:3558",
+      "NCBIGene:3156",
+      "GO:0006695",
+      "CHEBI:16113",
+      "MONDO:0007759"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-062",
+    "reference_id": "DB02703_MESH_D011023_1",
+    "branch": 1,
+    "asset_id": "length-062-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:29013",
+      "UniProtKB:P68790",
+      "GO:0006412",
+      "NCBITaxon:1280",
+      "MONDO:0005970"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-063",
+    "reference_id": "DB00759_MESH_D011778_1",
+    "branch": 1,
+    "asset_id": "length-063-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:27902",
+      "GO:0044391",
+      "GO:0006412",
+      "NCBITaxon:777",
+      "MONDO:0019186"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-064",
+    "reference_id": "DB00427_MESH_D003233_1",
+    "branch": 1,
+    "asset_id": "length-064-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:84116",
+      "NCBIGene:3269",
+      "GO:0004969",
+      "GO:0002441",
+      "MONDO:0005642"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-065",
+    "reference_id": "DB00335_MESH_D009203_1",
+    "branch": 1,
+    "asset_id": "length-065-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:2904",
+      "NCBIGene:153",
+      "GO:0042310",
+      "HP:0032263",
+      "MONDO:0005068"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-066",
+    "reference_id": "DB00283_MESH_D012223_1",
+    "branch": 1,
+    "asset_id": "length-066-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3738",
+      "NCBIGene:3269",
+      "GO:0004969",
+      "GO:0042311",
+      "MONDO:0006004"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-067",
+    "reference_id": "DB01165_MESH_D010032_1",
+    "branch": 1,
+    "asset_id": "length-067-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR013759"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:194135",
+      "InterPro:IPR013759",
+      "GO:0006265",
+      "NCBITaxon:2",
+      "MONDO:0004795"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-068",
+    "reference_id": "DB01059_MESH_D004403_1",
+    "branch": 1,
+    "asset_id": "length-068-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P0AES5"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100246",
+      "UniProtKB:P0AES5",
+      "GO:0006260",
+      "NCBITaxon:623",
+      "MONDO:0001517"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-068",
+    "reference_id": "DB01059_MESH_D004403_1",
+    "branch": 2,
+    "asset_id": "length-068-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P0AFI4"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:100246",
+      "UniProtKB:P0AFI4",
+      "GO:0006260",
+      "NCBITaxon:623",
+      "MONDO:0001517"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-069",
+    "reference_id": "DB11989_MESH_D014355_1",
+    "branch": 1,
+    "asset_id": "length-069-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:133833",
+      "GO:0000305",
+      "CHEBI:16991",
+      "NCBITaxon:5693",
+      "MONDO:0001444"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-070",
+    "reference_id": "DB00685_MESH_D011023_1",
+    "branch": 1,
+    "asset_id": "length-070-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR013760"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:9763",
+      "InterPro:IPR013760",
+      "GO:0006260",
+      "NCBITaxon:1280",
+      "MONDO:0005970"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-070",
+    "reference_id": "DB00685_MESH_D011023_1",
+    "branch": 2,
+    "asset_id": "length-070-002",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR035516"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:9763",
+      "InterPro:IPR035516",
+      "GO:0006260",
+      "NCBITaxon:1280",
+      "MONDO:0005970"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-071",
+    "reference_id": "DB00933_MESH_D012559_1",
+    "branch": 1,
+    "asset_id": "length-071-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:6780",
+      "NCBIGene:1813",
+      "CHEBI:18243",
+      "GO:0061527",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-072",
+    "reference_id": "DB00719_MESH_D011537_1",
+    "branch": 1,
+    "asset_id": "length-072-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:2946",
+      "NCBIGene:3269",
+      "GO:0004969",
+      "GO:0002441",
+      "HP:0000989"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-073",
+    "reference_id": "DB05829_MESH_D007011_1",
+    "branch": 1,
+    "asset_id": "length-073-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C0030520",
+      "NCBIGene:5745",
+      "GO:0055074",
+      "HP:0004363",
+      "MONDO:0001220"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-074",
+    "reference_id": "DB00730_MESH_D017229_1",
+    "branch": 1,
+    "asset_id": "length-074-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR005884",
+      "NCBITaxon:51028"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:45979",
+      "InterPro:IPR005884",
+      "GO:0009061",
+      "NCBITaxon:51028",
+      "MONDO:0005746"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-075",
+    "reference_id": "DB09078_MESH_D002292_2",
+    "branch": 1,
+    "asset_id": "length-075-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR016248"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:85994",
+      "InterPro:IPR016248",
+      "GO:0008283",
+      "CL:0001064",
+      "MONDO:0005086"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-075",
+    "reference_id": "DB09078_MESH_D002292_5",
+    "branch": 1,
+    "asset_id": "length-075-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:85994",
+      "NCBIGene:5979",
+      "GO:0008283",
+      "CL:0001064",
+      "MONDO:0005086"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-075",
+    "reference_id": "DB09078_MESH_D002292_4",
+    "branch": 1,
+    "asset_id": "length-075-003",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:85994",
+      "NCBIGene:3815",
+      "GO:0008283",
+      "CL:0001064",
+      "MONDO:0005086"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-075",
+    "reference_id": "DB09078_MESH_D002292_3",
+    "branch": 1,
+    "asset_id": "length-075-004",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:85994",
+      "NCBIGene:5156",
+      "GO:0008283",
+      "CL:0001064",
+      "MONDO:0005086"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-076",
+    "reference_id": "DB04911_MESH_D013207_1",
+    "branch": 1,
+    "asset_id": "length-076-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C1144403",
+      "GO:0009273",
+      "GO:0051301",
+      "NCBITaxon:1280",
+      "UMLS:C0038166"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-077",
+    "reference_id": "DB11614_MESH_D014581_1",
+    "branch": 2,
+    "asset_id": "length-077-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:135673",
+      "NCBIGene:3269",
+      "GO:0043117",
+      "GO:0006954",
+      "MONDO:0005492"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-077",
+    "reference_id": "DB11614_MESH_D014581_1",
+    "branch": 1,
+    "asset_id": "length-077-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:135673",
+      "NCBIGene:5724",
+      "GO:0043312",
+      "GO:0006954",
+      "MONDO:0005492"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-078",
+    "reference_id": "DB09033_MESH_D003093_1",
+    "branch": 1,
+    "asset_id": "length-078-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C1098513",
+      "NCBIGene:3676",
+      "NCBIGene:8174",
+      "GO:0006954",
+      "MONDO:0005101"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-078",
+    "reference_id": "DB09033_MESH_D003093_1",
+    "branch": 3,
+    "asset_id": "length-078-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C1098513",
+      "NCBIGene:3695",
+      "NCBIGene:8174",
+      "GO:0006954",
+      "MONDO:0005101"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-078",
+    "reference_id": "DB09033_MESH_D003093_1",
+    "branch": 2,
+    "asset_id": "length-078-003",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C1098513",
+      "NCBIGene:3676",
+      "NCBIGene:8174",
+      "GO:0072676",
+      "MONDO:0005101"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-078",
+    "reference_id": "DB09033_MESH_D003093_1",
+    "branch": 4,
+    "asset_id": "length-078-004",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C1098513",
+      "NCBIGene:3695",
+      "NCBIGene:8174",
+      "GO:0072676",
+      "MONDO:0005101"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-079",
+    "reference_id": "DB00970_MESH_D012512_1",
+    "branch": 2,
+    "asset_id": "length-079-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C0010934",
+      "CHEBI:16991",
+      "GO:0006260",
+      "HP:0031377",
+      "MONDO:0012817"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-079",
+    "reference_id": "DB00970_MESH_D012512_1",
+    "branch": 1,
+    "asset_id": "length-079-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C0010934",
+      "GO:0006351",
+      "GO:0006412",
+      "HP:0031377",
+      "MONDO:0012817"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-080",
+    "reference_id": "DB01017_MESH_D010930_1",
+    "branch": 1,
+    "asset_id": "length-080-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:Q8ZB62"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:50694",
+      "UniProtKB:Q8ZB62",
+      "GO:0006412",
+      "NCBITaxon:632",
+      "MONDO:0019095"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-080",
+    "reference_id": "DB01017_MESH_D010930_1",
+    "branch": 2,
+    "asset_id": "length-080-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:50694",
+      "NCBIGene:97454255",
+      "GO:0006412",
+      "NCBITaxon:632",
+      "MONDO:0019095"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-081",
+    "reference_id": "DB01330_MESH_D004716_1",
+    "branch": 1,
+    "asset_id": "length-081-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:Q8DR59"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:3499",
+      "UniProtKB:Q8DR59",
+      "GO:0009252",
+      "NCBITaxon:813",
+      "MONDO:0000918"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-082",
+    "reference_id": "DB01600_MESH_D001172_1",
+    "branch": 1,
+    "asset_id": "length-082-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": true,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:32221",
+      "NCBIGene:5742",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0008383"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:32221",
+      "NCBIGene:5742",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0008383"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-082",
+    "reference_id": "DB01600_MESH_D001172_1",
+    "branch": 2,
+    "asset_id": "length-082-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": true,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:32221",
+      "NCBIGene:5743",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0008383"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:32221",
+      "NCBIGene:5743",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0008383"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-083",
+    "reference_id": "DB01146_MESH_D012223_1",
+    "branch": 1,
+    "asset_id": "length-083-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:59788",
+      "NCBIGene:3269",
+      "GO:0006954",
+      "CHEBI:18295",
+      "MONDO:0006004"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:59788",
+      "NCBIGene:3269",
+      "CHEBI:18295",
+      "GO:0006954",
+      "MONDO:0006004"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-084",
+    "reference_id": "DB02703_MESH_D012612_1",
+    "branch": 1,
+    "asset_id": "length-084-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:B3CTE7"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:29013",
+      "UniProtKB:B3CTE7",
+      "GO:0006412",
+      "NCBITaxon:784",
+      "MONDO:0019365"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-085",
+    "reference_id": "DB00518_MESH_D020019_1",
+    "branch": 1,
+    "asset_id": "length-085-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "GO:0046323"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16664",
+      "GO:0046323",
+      "GO:0042773",
+      "NCBITaxon:6204",
+      "UMLS:C0338437"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-085",
+    "reference_id": "DB00518_MESH_D020019_1",
+    "branch": 2,
+    "asset_id": "length-085-002",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "InterPro:IPR000217"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16664",
+      "InterPro:IPR000217",
+      "GO:0048870",
+      "NCBITaxon:6204",
+      "UMLS:C0338437"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-086",
+    "reference_id": "DB08860_MESH_D006950_1",
+    "branch": 1,
+    "asset_id": "length-086-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": true,
+    "any_order_direct_links_present": true,
+    "any_order_witness": [
+      "CHEBI:32020",
+      "NCBIGene:3156",
+      "GO:0006695",
+      "CHEBI:16113",
+      "MONDO:0007759"
+    ],
+    "effective_reference_sequence": [
+      "CHEBI:32020",
+      "NCBIGene:3156",
+      "GO:0006695",
+      "CHEBI:16113",
+      "MONDO:0007759"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-087",
+    "reference_id": "DB01032_MESH_D033461_1",
+    "branch": 1,
+    "asset_id": "length-087-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "GO:0015711"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:8426",
+      "NCBIGene:9356",
+      "GO:0015711",
+      "CHEBI:17775",
+      "HP:0002149"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-087",
+    "reference_id": "DB01032_MESH_D033461_1",
+    "branch": 2,
+    "asset_id": "length-087-002",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "GO:0015711"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:8426",
+      "NCBIGene:9376",
+      "GO:0015711",
+      "CHEBI:17775",
+      "HP:0002149"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-087",
+    "reference_id": "DB01032_MESH_D033461_1",
+    "branch": 3,
+    "asset_id": "length-087-003",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "GO:0015711"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:8426",
+      "NCBIGene:55867",
+      "GO:0015711",
+      "CHEBI:17775",
+      "HP:0002149"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-088",
+    "reference_id": "DB00936_MESH_D010146_1",
+    "branch": 1,
+    "asset_id": "length-088-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16914",
+      "NCBIGene:5742",
+      "GO:0001516",
+      "GO:0006954",
+      "HP:0012531"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-088",
+    "reference_id": "DB00936_MESH_D010146_1",
+    "branch": 2,
+    "asset_id": "length-088-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16914",
+      "NCBIGene:5743",
+      "GO:0001516",
+      "GO:0006954",
+      "HP:0012531"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-089",
+    "reference_id": "DB01380_MESH_D007634_1",
+    "branch": 1,
+    "asset_id": "length-089-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16962",
+      "NCBIGene:301",
+      "GO:0050900",
+      "GO:0006954",
+      "MONDO:0003085"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-089",
+    "reference_id": "DB01380_MESH_D007634_1",
+    "branch": 6,
+    "asset_id": "length-089-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16962",
+      "NCBIGene:5742",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0003085"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-089",
+    "reference_id": "DB01380_MESH_D007634_1",
+    "branch": 2,
+    "asset_id": "length-089-003",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:16962",
+      "NCBIGene:301",
+      "REACT:R-HSA-2162123",
+      "GO:0006954",
+      "MONDO:0003085"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-090",
+    "reference_id": "DB06168_MESH_D056587_1",
+    "branch": 1,
+    "asset_id": "length-090-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C2718754",
+      "NCBIGene:3553",
+      "GO:0006954",
+      "HP:0005059",
+      "MONDO:0016168"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-091",
+    "reference_id": "DB01420_MESH_D003456_1",
+    "branch": 1,
+    "asset_id": "length-091-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:17347",
+      "NCBIGene:367",
+      "GO:0030521",
+      "GO:0003006",
+      "MONDO:0009047"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-092",
+    "reference_id": "DB00316_MESH_D018781_1",
+    "branch": 1,
+    "asset_id": "length-092-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:46195",
+      "NCBIGene:5742",
+      "GO:0001516",
+      "CHEBI:26333",
+      "HP:0012228"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-092",
+    "reference_id": "DB00316_MESH_D018781_1",
+    "branch": 2,
+    "asset_id": "length-092-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:46195",
+      "NCBIGene:5743",
+      "GO:0001516",
+      "CHEBI:26333",
+      "HP:0012228"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-092",
+    "reference_id": "DB00316_MESH_D018781_1",
+    "branch": 3,
+    "asset_id": "length-092-003",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:46195",
+      "NCBIGene:10728",
+      "GO:0001516",
+      "CHEBI:26333",
+      "HP:0012228"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-093",
+    "reference_id": "DB00218_MESH_D003234_1",
+    "branch": 1,
+    "asset_id": "length-093-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63611",
+      "UniProtKB:P72524",
+      "GO:0006260",
+      "NCBITaxon:1313",
+      "MONDO:0006668"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-093",
+    "reference_id": "DB00218_MESH_D003234_1",
+    "branch": 2,
+    "asset_id": "length-093-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:63611",
+      "UniProtKB:P72525",
+      "GO:0006260",
+      "NCBITaxon:1313",
+      "MONDO:0006668"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-094",
+    "reference_id": "DB00277_MESH_D001986_1",
+    "branch": 7,
+    "asset_id": "length-094-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "GO:0016575"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:28177",
+      "NCBIGene:3066",
+      "GO:0016575",
+      "GO:0006954",
+      "MONDO:0001358"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-095",
+    "reference_id": "DB06786_MESH_D016460_1",
+    "branch": 1,
+    "asset_id": "length-095-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:31663",
+      "NCBIGene:2908",
+      "MONDO:0002406",
+      "MONDO:0006547",
+      "MONDO:0006554"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-095",
+    "reference_id": "DB06786_MESH_D016460_1",
+    "branch": 2,
+    "asset_id": "length-095-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:31663",
+      "NCBIGene:2908",
+      "MONDO:0002406",
+      "HP:0000989",
+      "MONDO:0006554"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-096",
+    "reference_id": "DB06674_MESH_D015535_1",
+    "branch": 1,
+    "asset_id": "length-096-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "UMLS:C2353893",
+      "NCBIGene:7124",
+      "REACT:R-HSA-75893",
+      "GO:0006954",
+      "MONDO:0011849"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-097",
+    "reference_id": "DB01017_MESH_D001991_1",
+    "branch": 1,
+    "asset_id": "length-097-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "NCBIGene:66608889"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:50694",
+      "NCBIGene:66608889",
+      "GO:0006412",
+      "NCBITaxon:2104",
+      "MONDO:0003781"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-097",
+    "reference_id": "DB01017_MESH_D001991_1",
+    "branch": 2,
+    "asset_id": "length-097-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:P75179"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:50694",
+      "UniProtKB:P75179",
+      "GO:0006412",
+      "NCBITaxon:2104",
+      "MONDO:0003781"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-098",
+    "reference_id": "DB00711_MESH_D011657_1",
+    "branch": 2,
+    "asset_id": "length-098-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:4527",
+      "NCBIGene:5742",
+      "CHEBI:26333",
+      "GO:0006954",
+      "MONDO:0004802"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-098",
+    "reference_id": "DB00711_MESH_D011657_1",
+    "branch": 1,
+    "asset_id": "length-098-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:4527",
+      "NCBIGene:240",
+      "CHEBI:25029",
+      "GO:0006954",
+      "MONDO:0004802"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-099",
+    "reference_id": "DB00246_MESH_D012559_1",
+    "branch": 2,
+    "asset_id": "length-099-001",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:10119",
+      "NCBIGene:3356",
+      "GO:0060096",
+      "CHEBI:28790",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-099",
+    "reference_id": "DB00246_MESH_D012559_1",
+    "branch": 1,
+    "asset_id": "length-099-002",
+    "all_ids_normalized": true,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": true,
+    "missing_node_keys": [],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:10119",
+      "NCBIGene:1813",
+      "GO:0061527",
+      "HP:0000738",
+      "MONDO:0005090"
+    ],
+    "official_status": "FAILED"
+  },
+  {
+    "case_id": "length-100",
+    "reference_id": "DB02703_MESH_D009956_1",
+    "branch": 1,
+    "asset_id": "length-100-001",
+    "all_ids_normalized": false,
+    "identity_collapsed": false,
+    "all_direct_node_keys_present": false,
+    "missing_node_keys": [
+      "UniProtKB:S7JCG1"
+    ],
+    "reference_order_direct_links_present": false,
+    "any_order_direct_links_present": false,
+    "any_order_witness": null,
+    "effective_reference_sequence": [
+      "CHEBI:29013",
+      "UniProtKB:S7JCG1",
+      "GO:0006412",
+      "NCBITaxon:83554",
+      "MONDO:0005888"
+    ],
+    "official_status": "FAILED"
+  }
+]

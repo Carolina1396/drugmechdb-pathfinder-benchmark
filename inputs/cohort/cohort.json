@@ -1,0 +1,1106 @@
+[
+  {
+    "pair_id": "length-001",
+    "source_drug_key": "DB:DB00214",
+    "disease_mesh": "MESH:D004487",
+    "drug": "torsemide",
+    "disease": "Edema",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00214_MESH_D004487_1"
+    ]
+  },
+  {
+    "pair_id": "length-002",
+    "source_drug_key": "DB:DB08815",
+    "disease_mesh": "MESH:D012559",
+    "drug": "lurasidone",
+    "disease": "Schizophrenia",
+    "eligible_reference_count": 12,
+    "reference_ids": [
+      "DB08815_MESH_D012559_1"
+    ]
+  },
+  {
+    "pair_id": "length-003",
+    "source_drug_key": "DB:DB00262",
+    "disease_mesh": "MESH:D001932",
+    "drug": "carmustine",
+    "disease": "Malignant neoplasm of brain",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00262_MESH_D001932_1"
+    ]
+  },
+  {
+    "pair_id": "length-004",
+    "source_drug_key": "DB:DB08871",
+    "disease_mesh": "MESH:D008080",
+    "drug": "eribulin",
+    "disease": "Liposarcoma",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB08871_MESH_D008080_1"
+    ]
+  },
+  {
+    "pair_id": "length-005",
+    "source_drug_key": "DB:DB01059",
+    "disease_mesh": "MESH:D013290",
+    "drug": "norfloxacin",
+    "disease": "Streptococcal Infections",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01059_MESH_D013290_1"
+    ]
+  },
+  {
+    "pair_id": "length-006",
+    "source_drug_key": "DB:DB01420",
+    "disease_mesh": "MESH:D011628",
+    "drug": "Testosterone propionate",
+    "disease": "Delayed puberty",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01420_MESH_D011628_1"
+    ]
+  },
+  {
+    "pair_id": "length-007",
+    "source_drug_key": "DB:DB00257",
+    "disease_mesh": "MESH:D000152",
+    "drug": "Adapalene",
+    "disease": "Acne vulgaris",
+    "eligible_reference_count": 3,
+    "reference_ids": [
+      "DB00257_MESH_D000152_1",
+      "DB00257_MESH_D000152_3"
+    ]
+  },
+  {
+    "pair_id": "length-008",
+    "source_drug_key": "DB:DB00634",
+    "disease_mesh": "MESH:D012628",
+    "drug": "sulfacetamide",
+    "disease": "Seborrheic dermatitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00634_MESH_D012628_1"
+    ]
+  },
+  {
+    "pair_id": "length-009",
+    "source_drug_key": "DB:DB00634",
+    "disease_mesh": "MESH:D015863",
+    "drug": "sulfacetamide",
+    "disease": "Iridocyclitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00634_MESH_D015863_1"
+    ]
+  },
+  {
+    "pair_id": "length-010",
+    "source_drug_key": "DB:DB00393",
+    "disease_mesh": "MESH:D013345",
+    "drug": "nimodipine",
+    "disease": "Subarachnoid intracranial hemorrhage",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00393_MESH_D013345_1"
+    ]
+  },
+  {
+    "pair_id": "length-011",
+    "source_drug_key": "DB:DB12092",
+    "disease_mesh": "MESH:D011470",
+    "drug": "naftopidil",
+    "disease": "Benign prostatic hyperplasia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB12092_MESH_D011470_1"
+    ]
+  },
+  {
+    "pair_id": "length-012",
+    "source_drug_key": "DB:DB00218",
+    "disease_mesh": "MESH:D018784",
+    "drug": "moxifloxacin",
+    "disease": "Abdominal Abscess",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00218_MESH_D018784_1"
+    ]
+  },
+  {
+    "pair_id": "length-013",
+    "source_drug_key": "DB:DB00567",
+    "disease_mesh": "MESH:D013203",
+    "drug": "cefalexin",
+    "disease": "Infection due to Staphylococcus aureus",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00567_MESH_D013203_1"
+    ]
+  },
+  {
+    "pair_id": "length-014",
+    "source_drug_key": "DB:DB00687",
+    "disease_mesh": "MESH:D000312",
+    "drug": "Fludrocortisone acetate",
+    "disease": "Congenital adrenal hyperplasia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00687_MESH_D000312_2"
+    ]
+  },
+  {
+    "pair_id": "length-015",
+    "source_drug_key": "DB:DB06219",
+    "disease_mesh": "MESH:D017192",
+    "drug": "dalbavancin",
+    "disease": "Bacterial infection of skin",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06219_MESH_D017192_1"
+    ]
+  },
+  {
+    "pair_id": "length-016",
+    "source_drug_key": "DB:DB06742",
+    "disease_mesh": "MESH:D010612",
+    "drug": "ambroxol",
+    "disease": "Pharyngitis",
+    "eligible_reference_count": 3,
+    "reference_ids": [
+      "DB06742_MESH_D010612_1"
+    ]
+  },
+  {
+    "pair_id": "length-017",
+    "source_drug_key": "DB:DB01165",
+    "disease_mesh": "MESH:D018410",
+    "drug": "ofloxacin",
+    "disease": "Pneumonia, Bacterial",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01165_MESH_D018410_1"
+    ]
+  },
+  {
+    "pair_id": "length-018",
+    "source_drug_key": "DB:DB01208",
+    "disease_mesh": "MESH:D011019",
+    "drug": "Sparfloxacin",
+    "disease": "Pneumonia due to Mycoplasma pneumoniae",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01208_MESH_D011019_1"
+    ]
+  },
+  {
+    "pair_id": "length-019",
+    "source_drug_key": "DB:DB13164",
+    "disease_mesh": "MESH:D002289",
+    "drug": "olmutinib",
+    "disease": "Non-small cell lung cancer",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB13164_MESH_D002289_1"
+    ]
+  },
+  {
+    "pair_id": "length-020",
+    "source_drug_key": "DB:DB00595",
+    "disease_mesh": "MESH:D012061",
+    "drug": "oxytetracycline",
+    "disease": "Relapsing Fever",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00595_MESH_D012061_1"
+    ]
+  },
+  {
+    "pair_id": "length-021",
+    "source_drug_key": "DB:DB04819",
+    "disease_mesh": "MESH:D003233",
+    "drug": "methapyrilene",
+    "disease": "Allergic conjunctivitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB04819_MESH_D003233_1"
+    ]
+  },
+  {
+    "pair_id": "length-022",
+    "source_drug_key": "DB:DB00349",
+    "disease_mesh": "MESH:D065768",
+    "drug": "clobazam",
+    "disease": "Lennox-Gastaut syndrome",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00349_MESH_D065768_1"
+    ]
+  },
+  {
+    "pair_id": "length-023",
+    "source_drug_key": "DB:DB00439",
+    "disease_mesh": "MESH:D006937",
+    "drug": "Cerivastatin",
+    "disease": "Hypercholesterolemia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00439_MESH_D006937_1"
+    ]
+  },
+  {
+    "pair_id": "length-024",
+    "source_drug_key": "DB:DB01185",
+    "disease_mesh": "MESH:D003456",
+    "drug": "Fluoxymesterone",
+    "disease": "Cryptorchidism",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01185_MESH_D003456_3"
+    ]
+  },
+  {
+    "pair_id": "length-025",
+    "source_drug_key": "DB:DB01050",
+    "disease_mesh": "MESH:D010146",
+    "drug": "ibuprofen",
+    "disease": "Pain",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01050_MESH_D010146_1"
+    ]
+  },
+  {
+    "pair_id": "length-026",
+    "source_drug_key": "DB:DB00137",
+    "disease_mesh": "MESH:D000080343",
+    "drug": "lutein",
+    "disease": "Meibomian gland dysfunction",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00137_MESH_D000080343_2"
+    ]
+  },
+  {
+    "pair_id": "length-027",
+    "source_drug_key": "DB:DB04938",
+    "disease_mesh": "MESH:D004414",
+    "drug": "ospemifene",
+    "disease": "Dyspareunia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB04938_MESH_D004414_1"
+    ]
+  },
+  {
+    "pair_id": "length-028",
+    "source_drug_key": "DB:DB00976",
+    "disease_mesh": "MESH:D011019",
+    "drug": "telithromycin",
+    "disease": "Pneumonia due to Mycoplasma pneumoniae",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00976_MESH_D011019_1"
+    ]
+  },
+  {
+    "pair_id": "length-029",
+    "source_drug_key": "DB:DB01178",
+    "disease_mesh": "MESH:D001007",
+    "drug": "Chlormezanone",
+    "disease": "Anxiety",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01178_MESH_D001007_1"
+    ]
+  },
+  {
+    "pair_id": "length-030",
+    "source_drug_key": "DB:DB00711",
+    "disease_mesh": "MESH:D008118",
+    "drug": "diethylcarbamazine",
+    "disease": "Infection by Loa loa",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00711_MESH_D008118_1"
+    ]
+  },
+  {
+    "pair_id": "length-031",
+    "source_drug_key": "DB:DB00537",
+    "disease_mesh": "MESH:D059413",
+    "drug": "ciprofloxacin",
+    "disease": "Intraabdominal Infections",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00537_MESH_D059413_1"
+    ]
+  },
+  {
+    "pair_id": "length-032",
+    "source_drug_key": "DB:DB06799",
+    "disease_mesh": "MESH:D014552",
+    "drug": "methenamine",
+    "disease": "Urinary tract infectious disease",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06799_MESH_D014552_1"
+    ]
+  },
+  {
+    "pair_id": "length-033",
+    "source_drug_key": "DB:DB00262",
+    "disease_mesh": "MESH:D009101",
+    "drug": "carmustine",
+    "disease": "Multiple myeloma",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00262_MESH_D009101_1"
+    ]
+  },
+  {
+    "pair_id": "length-034",
+    "source_drug_key": "DB:DB00532",
+    "disease_mesh": "MESH:D004828",
+    "drug": "mephenytoin",
+    "disease": "Localization-related epilepsy",
+    "eligible_reference_count": 3,
+    "reference_ids": [
+      "DB00532_MESH_D004828_1"
+    ]
+  },
+  {
+    "pair_id": "length-035",
+    "source_drug_key": "DB:DB01044",
+    "disease_mesh": "MESH:D003234",
+    "drug": "Gatifloxacin",
+    "disease": "Bacterial conjunctivitis",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01044_MESH_D003234_1"
+    ]
+  },
+  {
+    "pair_id": "length-036",
+    "source_drug_key": "DB:DB00537",
+    "disease_mesh": "MESH:D018410",
+    "drug": "ciprofloxacin",
+    "disease": "Pneumonia, Bacterial",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00537_MESH_D018410_1"
+    ]
+  },
+  {
+    "pair_id": "length-037",
+    "source_drug_key": "DB:DB06820",
+    "disease_mesh": "MESH:D014008",
+    "drug": "sulconazole",
+    "disease": "Tinea pedis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06820_MESH_D014008_1"
+    ]
+  },
+  {
+    "pair_id": "length-038",
+    "source_drug_key": "DB:DB02701",
+    "disease_mesh": "MESH:D000152",
+    "drug": "nicotinamide",
+    "disease": "Acne vulgaris",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB02701_MESH_D000152_1"
+    ]
+  },
+  {
+    "pair_id": "length-039",
+    "source_drug_key": "DB:DB01005",
+    "disease_mesh": "MESH:D006258",
+    "drug": "hydroxycarbamide",
+    "disease": "Malignant tumor of head and/or neck",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01005_MESH_D006258_1"
+    ]
+  },
+  {
+    "pair_id": "length-040",
+    "source_drug_key": "DB:DB01214",
+    "disease_mesh": "MESH:D005902",
+    "drug": "metipranolol",
+    "disease": "Open-angle glaucoma",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01214_MESH_D005902_1"
+    ]
+  },
+  {
+    "pair_id": "length-041",
+    "source_drug_key": "DB:DB00432",
+    "disease_mesh": "MESH:D003110",
+    "drug": "trifluridine",
+    "disease": "Malignant tumor of colon",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00432_MESH_D003110_1"
+    ]
+  },
+  {
+    "pair_id": "length-042",
+    "source_drug_key": "DB:DB01235",
+    "disease_mesh": "MESH:D010301",
+    "drug": "levodopa",
+    "disease": "Postencephalitic parkinsonism",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01235_MESH_D010301_1"
+    ]
+  },
+  {
+    "pair_id": "length-043",
+    "source_drug_key": "DB:DB08933",
+    "disease_mesh": "MESH:D014008",
+    "drug": "luliconazole",
+    "disease": "Tinea pedis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB08933_MESH_D014008_1"
+    ]
+  },
+  {
+    "pair_id": "length-044",
+    "source_drug_key": "DB:DB00624",
+    "disease_mesh": "MESH:D007006",
+    "drug": "Testosterone",
+    "disease": "Hypogonadotropic hypogonadism",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00624_MESH_D007006_1"
+    ]
+  },
+  {
+    "pair_id": "length-045",
+    "source_drug_key": "DB:DB01619",
+    "disease_mesh": "MESH:D003233",
+    "drug": "Phenindamine",
+    "disease": "Allergic conjunctivitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01619_MESH_D003233_4"
+    ]
+  },
+  {
+    "pair_id": "length-046",
+    "source_drug_key": "DB:DB09526",
+    "disease_mesh": "MESH:D008548",
+    "drug": "hydroquinone",
+    "disease": "Melanosis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB09526_MESH_D008548_1"
+    ]
+  },
+  {
+    "pair_id": "length-047",
+    "source_drug_key": "DB:DB00632",
+    "disease_mesh": "MESH:D006560",
+    "drug": "docosanol",
+    "disease": "Herpes labialis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00632_MESH_D006560_1"
+    ]
+  },
+  {
+    "pair_id": "length-048",
+    "source_drug_key": "DB:B02362",
+    "disease_mesh": "MESH:D003882",
+    "drug": "aminobenzoic acid",
+    "disease": "Dermatomyositis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "B02362_MESH_D003882_1"
+    ]
+  },
+  {
+    "pair_id": "length-049",
+    "source_drug_key": "DB:DB01598",
+    "disease_mesh": "MESH:D010538",
+    "drug": "imipenem",
+    "disease": "Peritonitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01598_MESH_D010538_1"
+    ]
+  },
+  {
+    "pair_id": "length-050",
+    "source_drug_key": "DB:DB00199",
+    "disease_mesh": "MESH:D004894",
+    "drug": "erythromycin",
+    "disease": "Erythrasma",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00199_MESH_D004894_1"
+    ]
+  },
+  {
+    "pair_id": "length-051",
+    "source_drug_key": "DB:DB00783",
+    "disease_mesh": "MESH:D000152",
+    "drug": "Estradiol",
+    "disease": "Acne vulgaris",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00783_MESH_D000152_1"
+    ]
+  },
+  {
+    "pair_id": "length-052",
+    "source_drug_key": "DB:DB06766",
+    "disease_mesh": "MESH:D003233",
+    "drug": "alcaftadine",
+    "disease": "Conjunctivitis, Allergic",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06766_MESH_D003233_1"
+    ]
+  },
+  {
+    "pair_id": "length-053",
+    "source_drug_key": "DB:DB09183",
+    "disease_mesh": "MESH:D019698",
+    "drug": "dasabuvir",
+    "disease": "Chronic hepatitis C",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB09183_MESH_D019698_1"
+    ]
+  },
+  {
+    "pair_id": "length-054",
+    "source_drug_key": "DB:DB00502",
+    "disease_mesh": "MESH:D005879",
+    "drug": "haloperidol",
+    "disease": "Gilles de la Tourette's syndrome",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00502_MESH_D005879_1"
+    ]
+  },
+  {
+    "pair_id": "length-055",
+    "source_drug_key": "DB:DB00262",
+    "disease_mesh": "MESH:D005910",
+    "drug": "carmustine",
+    "disease": "Glioma, malignant",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00262_MESH_D005910_1"
+    ]
+  },
+  {
+    "pair_id": "length-056",
+    "source_drug_key": "DB:DB06212",
+    "disease_mesh": "MESH:D007177",
+    "drug": "tolvaptan",
+    "disease": "Inappropriate ADH Syndrome",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06212_MESH_D007177_1"
+    ]
+  },
+  {
+    "pair_id": "length-057",
+    "source_drug_key": "DB:DB00605",
+    "disease_mesh": "MESH:D013167",
+    "drug": "sulindac",
+    "disease": "Ankylosing spondylitis",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00605_MESH_D013167_1"
+    ]
+  },
+  {
+    "pair_id": "length-058",
+    "source_drug_key": "DB:DB00787",
+    "disease_mesh": "MESH:D006560",
+    "drug": "aciclovir",
+    "disease": "Herpes labialis",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00787_MESH_D006560_1"
+    ]
+  },
+  {
+    "pair_id": "length-059",
+    "source_drug_key": "DB:DB09287",
+    "disease_mesh": "MESH:D003248",
+    "drug": "Polyethylene glycol",
+    "disease": "Constipation",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB09287_MESH_D003248_1"
+    ]
+  },
+  {
+    "pair_id": "length-060",
+    "source_drug_key": "DB:DB05336",
+    "disease_mesh": "MESH:C571912",
+    "drug": "obiltoxaximab",
+    "disease": "Inhalation anthrax",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB05336_MESH_C571912_1"
+    ]
+  },
+  {
+    "pair_id": "length-061",
+    "source_drug_key": "DB:DB00439",
+    "disease_mesh": "MESH:D006950",
+    "drug": "Cerivastatin",
+    "disease": "Mixed hyperlipidemia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00439_MESH_D006950_1"
+    ]
+  },
+  {
+    "pair_id": "length-062",
+    "source_drug_key": "DB:DB02703",
+    "disease_mesh": "MESH:D011023",
+    "drug": "fusidic acid",
+    "disease": "Pneumonia, Staphylococcal",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB02703_MESH_D011023_1"
+    ]
+  },
+  {
+    "pair_id": "length-063",
+    "source_drug_key": "DB:DB00759",
+    "disease_mesh": "MESH:D011778",
+    "drug": "tetracycline",
+    "disease": "Q fever",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00759_MESH_D011778_1"
+    ]
+  },
+  {
+    "pair_id": "length-064",
+    "source_drug_key": "DB:DB00427",
+    "disease_mesh": "MESH:D003233",
+    "drug": "triprolidine",
+    "disease": "Allergic conjunctivitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00427_MESH_D003233_1"
+    ]
+  },
+  {
+    "pair_id": "length-065",
+    "source_drug_key": "DB:DB00335",
+    "disease_mesh": "MESH:D009203",
+    "drug": "atenolol",
+    "disease": "Myocardial infarction",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00335_MESH_D009203_1"
+    ]
+  },
+  {
+    "pair_id": "length-066",
+    "source_drug_key": "DB:DB00283",
+    "disease_mesh": "MESH:D012223",
+    "drug": "clemastine",
+    "disease": "Vasomotor rhinitis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00283_MESH_D012223_1"
+    ]
+  },
+  {
+    "pair_id": "length-067",
+    "source_drug_key": "DB:DB01165",
+    "disease_mesh": "MESH:D010032",
+    "drug": "ofloxacin",
+    "disease": "Otitis externa",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01165_MESH_D010032_1"
+    ]
+  },
+  {
+    "pair_id": "length-068",
+    "source_drug_key": "DB:DB01059",
+    "disease_mesh": "MESH:D004403",
+    "drug": "norfloxacin",
+    "disease": "Dysentery",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01059_MESH_D004403_1"
+    ]
+  },
+  {
+    "pair_id": "length-069",
+    "source_drug_key": "DB:DB11989",
+    "disease_mesh": "MESH:D014355",
+    "drug": "benznidazole",
+    "disease": "Infection by Trypanosoma cruzi",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB11989_MESH_D014355_1"
+    ]
+  },
+  {
+    "pair_id": "length-070",
+    "source_drug_key": "DB:DB00685",
+    "disease_mesh": "MESH:D011023",
+    "drug": "Trovafloxacin",
+    "disease": "Staphylococcal pneumonia",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00685_MESH_D011023_1"
+    ]
+  },
+  {
+    "pair_id": "length-071",
+    "source_drug_key": "DB:DB00933",
+    "disease_mesh": "MESH:D012559",
+    "drug": "Mesoridazine",
+    "disease": "Schizophrenia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00933_MESH_D012559_1"
+    ]
+  },
+  {
+    "pair_id": "length-072",
+    "source_drug_key": "DB:DB00719",
+    "disease_mesh": "MESH:D011537",
+    "drug": "azatadine",
+    "disease": "Itching of skin",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00719_MESH_D011537_1"
+    ]
+  },
+  {
+    "pair_id": "length-073",
+    "source_drug_key": "DB:DB05829",
+    "disease_mesh": "MESH:D007011",
+    "drug": "parathyroid hormone",
+    "disease": "Hypoparathyroidism",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB05829_MESH_D007011_1"
+    ]
+  },
+  {
+    "pair_id": "length-074",
+    "source_drug_key": "DB:DB00730",
+    "disease_mesh": "MESH:D017229",
+    "drug": "Thiabendazole",
+    "disease": "Enterobiasis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00730_MESH_D017229_1"
+    ]
+  },
+  {
+    "pair_id": "length-075",
+    "source_drug_key": "DB:DB09078",
+    "disease_mesh": "MESH:D002292",
+    "drug": "lenvatinib",
+    "disease": "Carcinoma, Renal Cell",
+    "eligible_reference_count": 4,
+    "reference_ids": [
+      "DB09078_MESH_D002292_2",
+      "DB09078_MESH_D002292_3",
+      "DB09078_MESH_D002292_4",
+      "DB09078_MESH_D002292_5"
+    ]
+  },
+  {
+    "pair_id": "length-076",
+    "source_drug_key": "DB:DB04911",
+    "disease_mesh": "MESH:D013207",
+    "drug": "oritavancin",
+    "disease": "Staphylococcal Skin Infections",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB04911_MESH_D013207_1"
+    ]
+  },
+  {
+    "pair_id": "length-077",
+    "source_drug_key": "DB:DB11614",
+    "disease_mesh": "MESH:D014581",
+    "drug": "rupatadine",
+    "disease": "Urticaria",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB11614_MESH_D014581_1"
+    ]
+  },
+  {
+    "pair_id": "length-078",
+    "source_drug_key": "DB:DB09033",
+    "disease_mesh": "MESH:D003093",
+    "drug": "Vedolizumab",
+    "disease": "Ulcerative colitis",
+    "eligible_reference_count": 4,
+    "reference_ids": [
+      "DB09033_MESH_D003093_1"
+    ]
+  },
+  {
+    "pair_id": "length-079",
+    "source_drug_key": "DB:DB00970",
+    "disease_mesh": "MESH:D012512",
+    "drug": "dactinomycin",
+    "disease": "Ewing's sarcoma",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00970_MESH_D012512_1"
+    ]
+  },
+  {
+    "pair_id": "length-080",
+    "source_drug_key": "DB:DB01017",
+    "disease_mesh": "MESH:D010930",
+    "drug": "minocycline",
+    "disease": "Plague",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01017_MESH_D010930_1"
+    ]
+  },
+  {
+    "pair_id": "length-081",
+    "source_drug_key": "DB:DB01330",
+    "disease_mesh": "MESH:D004716",
+    "drug": "cefotetan",
+    "disease": "Endometritis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01330_MESH_D004716_1"
+    ]
+  },
+  {
+    "pair_id": "length-082",
+    "source_drug_key": "DB:DB01600",
+    "disease_mesh": "MESH:D001172",
+    "drug": "tiaprofenic acid",
+    "disease": "Rheumatoid arthritis",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01600_MESH_D001172_1"
+    ]
+  },
+  {
+    "pair_id": "length-083",
+    "source_drug_key": "DB:DB01146",
+    "disease_mesh": "MESH:D012223",
+    "drug": "diphenylpyraline",
+    "disease": "Rhinitis, Vasomotor",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01146_MESH_D012223_1"
+    ]
+  },
+  {
+    "pair_id": "length-084",
+    "source_drug_key": "DB:DB02703",
+    "disease_mesh": "MESH:D012612",
+    "drug": "fusidic acid",
+    "disease": "Scrub Typhus",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB02703_MESH_D012612_1"
+    ]
+  },
+  {
+    "pair_id": "length-085",
+    "source_drug_key": "DB:DB00518",
+    "disease_mesh": "MESH:D020019",
+    "drug": "albendazole",
+    "disease": "Cerebral cysticercosis",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00518_MESH_D020019_1"
+    ]
+  },
+  {
+    "pair_id": "length-086",
+    "source_drug_key": "DB:DB08860",
+    "disease_mesh": "MESH:D006950",
+    "drug": "Pitavastatin",
+    "disease": "Mixed hyperlipidemia",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB08860_MESH_D006950_1"
+    ]
+  },
+  {
+    "pair_id": "length-087",
+    "source_drug_key": "DB:DB01032",
+    "disease_mesh": "MESH:D033461",
+    "drug": "probenecid",
+    "disease": "Hyperuricemia",
+    "eligible_reference_count": 3,
+    "reference_ids": [
+      "DB01032_MESH_D033461_1"
+    ]
+  },
+  {
+    "pair_id": "length-088",
+    "source_drug_key": "DB:DB00936",
+    "disease_mesh": "MESH:D010146",
+    "drug": "salicylic acid",
+    "disease": "Pain",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00936_MESH_D010146_1"
+    ]
+  },
+  {
+    "pair_id": "length-089",
+    "source_drug_key": "DB:DB01380",
+    "disease_mesh": "MESH:D007634",
+    "drug": "cortisone acetate",
+    "disease": "Keratitis",
+    "eligible_reference_count": 3,
+    "reference_ids": [
+      "DB01380_MESH_D007634_1"
+    ]
+  },
+  {
+    "pair_id": "length-090",
+    "source_drug_key": "DB:DB06168",
+    "disease_mesh": "MESH:D056587",
+    "drug": "canakinumab",
+    "disease": "Cryopyrin associated periodic syndrome",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06168_MESH_D056587_1"
+    ]
+  },
+  {
+    "pair_id": "length-091",
+    "source_drug_key": "DB:DB01420",
+    "disease_mesh": "MESH:D003456",
+    "drug": "Testosterone propionate",
+    "disease": "Undescended testicle",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB01420_MESH_D003456_1"
+    ]
+  },
+  {
+    "pair_id": "length-092",
+    "source_drug_key": "DB:DB00316",
+    "disease_mesh": "MESH:D018781",
+    "drug": "Acetaminophen",
+    "disease": "Tension-Type Headache",
+    "eligible_reference_count": 3,
+    "reference_ids": [
+      "DB00316_MESH_D018781_1"
+    ]
+  },
+  {
+    "pair_id": "length-093",
+    "source_drug_key": "DB:DB00218",
+    "disease_mesh": "MESH:D003234",
+    "drug": "moxifloxacin",
+    "disease": "Conjunctivitis, Bacterial",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00218_MESH_D003234_1"
+    ]
+  },
+  {
+    "pair_id": "length-094",
+    "source_drug_key": "DB:DB00277",
+    "disease_mesh": "MESH:D001986",
+    "drug": "theophylline",
+    "disease": "Bronchospasm",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB00277_MESH_D001986_1"
+    ]
+  },
+  {
+    "pair_id": "length-095",
+    "source_drug_key": "DB:DB06786",
+    "disease_mesh": "MESH:D016460",
+    "drug": "halcinonide",
+    "disease": "Granuloma annulare",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB06786_MESH_D016460_1"
+    ]
+  },
+  {
+    "pair_id": "length-096",
+    "source_drug_key": "DB:DB06674",
+    "disease_mesh": "MESH:D015535",
+    "drug": "golimumab",
+    "disease": "Psoriasis with arthropathy",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB06674_MESH_D015535_1"
+    ]
+  },
+  {
+    "pair_id": "length-097",
+    "source_drug_key": "DB:DB01017",
+    "disease_mesh": "MESH:D001991",
+    "drug": "minocycline",
+    "disease": "Bronchitis",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB01017_MESH_D001991_1"
+    ]
+  },
+  {
+    "pair_id": "length-098",
+    "source_drug_key": "DB:DB00711",
+    "disease_mesh": "MESH:D011657",
+    "drug": "diethylcarbamazine",
+    "disease": "Eosinophilic asthma",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00711_MESH_D011657_1"
+    ]
+  },
+  {
+    "pair_id": "length-099",
+    "source_drug_key": "DB:DB00246",
+    "disease_mesh": "MESH:D012559",
+    "drug": "ziprasidone",
+    "disease": "Schizophrenia",
+    "eligible_reference_count": 2,
+    "reference_ids": [
+      "DB00246_MESH_D012559_1"
+    ]
+  },
+  {
+    "pair_id": "length-100",
+    "source_drug_key": "DB:DB02703",
+    "disease_mesh": "MESH:D009956",
+    "drug": "fusidic acid",
+    "disease": "Psittacosis",
+    "eligible_reference_count": 1,
+    "reference_ids": [
+      "DB02703_MESH_D009956_1"
+    ]
+  }
+]

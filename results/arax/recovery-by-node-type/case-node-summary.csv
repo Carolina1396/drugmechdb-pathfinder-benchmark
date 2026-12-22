@@ -1,0 +1,17 @@
+node_type,expected_case_node_checks,mapped,in_graph,found,recovery_percent,official_found,found_unmapped
+BiologicalProcess,121,118,118,9,7.63,9,0
+Cell,2,2,2,0,0.0,0,0
+CellularComponent,5,5,5,0,0.0,0,0
+CellularComponent / ChemicalSubstance,2,2,2,0,0.0,0,0
+ChemicalSubstance,30,29,29,9,31.03,10,0
+Disease,2,2,2,2,100.0,2,0
+Drug,2,2,2,0,0.0,0,0
+GeneFamily,17,1,1,0,0.0,0,0
+GrossAnatomicalStructure,2,2,2,0,0.0,0,0
+MacromolecularComplex,1,1,1,0,0.0,0,0
+MolecularActivity,7,7,7,0,0.0,0,0
+OrganismTaxon,41,40,37,11,27.5,11,0
+Pathway,6,6,6,0,0.0,0,0
+PhenotypicFeature,25,24,24,4,16.67,4,0
+Protein,97,96,82,54,56.25,54,0
+TOTAL,360,337,320,89,26.41,90,0

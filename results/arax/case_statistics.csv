@@ -1,0 +1,101 @@
+case_id,name,included,returned_paths,direct_paths,multihop_paths,all_endpoints_normalized,all_expected_intermediates_normalized,unresolved_expected_ids,any_singleton_passed
+length-001,torsemide — Edema,True,500,0,500,True,True,[],True
+length-002,lurasidone — Schizophrenia,True,500,0,500,True,True,[],True
+length-003,carmustine — Malignant neoplasm of brain,True,500,0,500,True,True,[],True
+length-004,eribulin — Liposarcoma,True,500,0,500,True,True,[],False
+length-005,norfloxacin — Streptococcal Infections,True,500,0,500,True,True,[],False
+length-006,Testosterone propionate — Delayed puberty,True,500,0,500,True,True,[],True
+length-007,Adapalene — Acne vulgaris,True,500,0,500,True,True,[],False
+length-008,sulfacetamide — Seborrheic dermatitis,True,500,0,500,True,False,['PFAM:PF00809'],True
+length-009,sulfacetamide — Iridocyclitis,True,500,0,500,True,False,['PFAM:PF00809'],False
+length-010,nimodipine — Subarachnoid intracranial hemorrhage,True,500,0,500,True,False,['InterPro:IPR005446'],False
+length-011,naftopidil — Benign prostatic hyperplasia,True,500,0,500,True,True,[],True
+length-012,moxifloxacin — Abdominal Abscess,True,500,0,500,True,True,[],False
+length-013,cefalexin — Infection due to Staphylococcus aureus,True,500,0,500,True,False,['InterPro:IPR001460'],False
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,True,500,0,500,True,True,[],True
+length-015,dalbavancin — Bacterial infection of skin,True,500,0,500,True,True,[],False
+length-016,ambroxol — Pharyngitis,True,500,0,500,True,False,['PFAM:PF06512'],True
+length-017,"ofloxacin — Pneumonia, Bacterial",True,500,0,500,True,False,['InterPro:IPR013759'],False
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,True,500,0,500,True,True,[],True
+length-019,olmutinib — Non-small cell lung cancer,True,500,0,500,True,True,[],False
+length-020,oxytetracycline — Relapsing Fever,True,500,0,500,True,True,[],False
+length-021,methapyrilene — Allergic conjunctivitis,True,500,0,500,True,True,[],True
+length-022,clobazam — Lennox-Gastaut syndrome,True,500,0,500,True,False,['InterPro:IPR006028'],False
+length-023,Cerivastatin — Hypercholesterolemia,True,500,0,500,True,True,[],True
+length-024,Fluoxymesterone — Cryptorchidism,True,500,0,500,True,True,[],True
+length-025,ibuprofen — Pain,True,500,0,500,True,True,[],True
+length-026,lutein — Meibomian gland dysfunction,True,500,0,500,True,True,[],False
+length-027,ospemifene — Dyspareunia,True,500,0,500,True,True,[],True
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,True,500,0,500,True,True,[],True
+length-029,Chlormezanone — Anxiety,True,500,0,500,True,True,[],True
+length-030,diethylcarbamazine — Infection by Loa loa,True,500,0,500,True,True,[],True
+length-031,ciprofloxacin — Intraabdominal Infections,True,500,0,500,True,True,[],False
+length-032,methenamine — Urinary tract infectious disease,True,500,0,500,True,True,[],False
+length-033,carmustine — Multiple myeloma,True,500,0,500,True,True,[],True
+length-034,mephenytoin — Localization-related epilepsy,True,500,0,500,True,False,"['InterPro:IPR001696', 'MESH:D000066829']",False
+length-035,Gatifloxacin — Bacterial conjunctivitis,True,500,0,500,True,True,[],False
+length-036,"ciprofloxacin — Pneumonia, Bacterial",True,500,0,500,True,True,[],False
+length-037,sulconazole — Tinea pedis,True,500,0,500,True,True,[],False
+length-038,nicotinamide — Acne vulgaris,True,500,0,500,True,True,[],False
+length-039,hydroxycarbamide — Malignant tumor of head and/or neck,True,500,0,500,True,True,[],True
+length-040,metipranolol — Open-angle glaucoma,True,500,0,500,True,True,[],True
+length-041,trifluridine — Malignant tumor of colon,True,500,0,500,True,True,[],False
+length-042,levodopa — Postencephalitic parkinsonism,True,500,0,500,True,True,[],True
+length-043,luliconazole — Tinea pedis,True,500,0,500,True,False,['InterPro:IPR001128'],True
+length-044,Testosterone — Hypogonadotropic hypogonadism,True,500,0,500,True,True,[],True
+length-045,Phenindamine — Allergic conjunctivitis,True,500,0,500,True,True,[],True
+length-046,hydroquinone — Melanosis,True,500,0,500,True,True,[],True
+length-047,docosanol — Herpes labialis,True,500,0,500,True,True,[],True
+length-048,aminobenzoic acid — Dermatomyositis,True,0,0,0,False,True,[],False
+length-049,imipenem — Peritonitis,True,500,0,500,True,True,[],False
+length-050,erythromycin — Erythrasma,True,500,0,500,True,True,[],False
+length-051,Estradiol — Acne vulgaris,True,500,0,500,True,True,[],True
+length-052,"alcaftadine — Conjunctivitis, Allergic",True,500,0,500,True,True,[],True
+length-053,dasabuvir — Chronic hepatitis C,True,500,0,500,True,False,['NCBITaxon:11103'],False
+length-054,haloperidol — Gilles de la Tourette's syndrome,True,500,0,500,True,True,[],True
+length-055,"carmustine — Glioma, malignant",True,500,0,500,True,True,[],True
+length-056,tolvaptan — Inappropriate ADH Syndrome,True,500,0,500,True,True,[],True
+length-057,sulindac — Ankylosing spondylitis,True,500,0,500,True,True,[],True
+length-058,aciclovir — Herpes labialis,True,500,0,500,True,False,['PFAM:PF11590'],True
+length-059,Polyethylene glycol — Constipation,True,500,0,500,True,False,['MESH:D054368'],False
+length-060,obiltoxaximab — Inhalation anthrax,True,500,0,500,True,True,[],False
+length-061,Cerivastatin — Mixed hyperlipidemia,True,500,0,500,True,True,[],True
+length-062,"fusidic acid — Pneumonia, Staphylococcal",True,500,0,500,True,True,[],False
+length-063,tetracycline — Q fever,True,500,0,500,True,True,[],True
+length-064,triprolidine — Allergic conjunctivitis,True,500,0,500,True,True,[],True
+length-065,atenolol — Myocardial infarction,True,500,0,500,True,True,[],True
+length-066,clemastine — Vasomotor rhinitis,True,500,0,500,True,True,[],True
+length-067,ofloxacin — Otitis externa,True,500,0,500,True,False,['InterPro:IPR013759'],False
+length-068,norfloxacin — Dysentery,True,500,0,500,True,True,[],False
+length-069,benznidazole — Infection by Trypanosoma cruzi,True,500,0,500,True,True,[],True
+length-070,Trovafloxacin — Staphylococcal pneumonia,True,500,0,500,True,False,"['InterPro:IPR013760', 'InterPro:IPR035516']",False
+length-071,Mesoridazine — Schizophrenia,True,500,0,500,True,True,[],True
+length-072,azatadine — Itching of skin,True,500,0,500,True,True,[],True
+length-073,parathyroid hormone — Hypoparathyroidism,True,500,0,500,True,True,[],True
+length-074,Thiabendazole — Enterobiasis,True,500,0,500,True,False,['InterPro:IPR005884'],False
+length-075,"lenvatinib — Carcinoma, Renal Cell",True,500,0,500,True,False,['InterPro:IPR016248'],True
+length-076,oritavancin — Staphylococcal Skin Infections,True,500,0,500,True,True,[],False
+length-077,rupatadine — Urticaria,True,500,0,500,True,True,[],True
+length-078,Vedolizumab — Ulcerative colitis,True,500,0,500,True,True,[],False
+length-079,dactinomycin — Ewing's sarcoma,True,500,0,500,True,True,[],False
+length-080,minocycline — Plague,True,500,0,500,True,True,[],False
+length-081,cefotetan — Endometritis,True,500,0,500,True,True,[],False
+length-082,tiaprofenic acid — Rheumatoid arthritis,True,500,0,500,True,True,[],True
+length-083,"diphenylpyraline — Rhinitis, Vasomotor",True,500,0,500,True,True,[],True
+length-084,fusidic acid — Scrub Typhus,True,500,0,500,True,True,[],False
+length-085,albendazole — Cerebral cysticercosis,True,500,0,500,True,False,"['GO:0046323', 'InterPro:IPR000217']",True
+length-086,Pitavastatin — Mixed hyperlipidemia,True,500,0,500,True,True,[],True
+length-087,probenecid — Hyperuricemia,True,500,0,500,True,False,['GO:0015711'],True
+length-088,salicylic acid — Pain,True,500,0,500,True,True,[],True
+length-089,cortisone acetate — Keratitis,True,500,0,500,True,True,[],True
+length-090,canakinumab — Cryopyrin associated periodic syndrome,True,500,0,500,True,True,[],True
+length-091,Testosterone propionate — Undescended testicle,True,500,0,500,True,True,[],True
+length-092,Acetaminophen — Tension-Type Headache,True,500,0,500,True,True,[],True
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",True,500,0,500,True,True,[],False
+length-094,theophylline — Bronchospasm,True,500,0,500,True,False,['GO:0016575'],True
+length-095,halcinonide — Granuloma annulare,True,500,0,500,True,True,[],True
+length-096,golimumab — Psoriasis with arthropathy,True,500,0,500,True,True,[],False
+length-097,minocycline — Bronchitis,True,500,0,500,True,True,[],True
+length-098,diethylcarbamazine — Eosinophilic asthma,True,500,0,500,True,True,[],True
+length-099,ziprasidone — Schizophrenia,True,500,0,500,True,True,[],True
+length-100,fusidic acid — Psittacosis,True,500,0,500,True,False,['UniProtKB:S7JCG1'],False

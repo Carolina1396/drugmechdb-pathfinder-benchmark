@@ -1,0 +1,38 @@
+{
+  "time_utc": "2026-12-21T19:13:03.279948+00:00",
+  "graph_identity": {
+    "version": "1.0.2",
+    "translator:buildVersion": "388d8fe696cb",
+    "translator:babelVersion": "2026jul22",
+    "translator:biolinkVersion": "4.4.4"
+  },
+  "benchmark_graph_releases": [
+    "1.0.2"
+  ],
+  "successful_normalizer_inputs": 388,
+  "distinct_preferred_ids": 384,
+  "normalized_inputs_direct_graph_key_present": 371,
+  "preferred_ids_direct_graph_key_present": 367,
+  "normalized_inputs_no_direct_key_but_preferred_id_in_graph_equivalences": 0,
+  "normalized_inputs_no_direct_key_but_some_saved_identifier_matches": 0,
+  "normalized_inputs_no_match_under_saved_identifiers": 17,
+  "direct_key_ci_property_disagreements": [],
+  "absent_key_with_populated_ci_properties": [],
+  "reference_counts": {
+    "total": 157,
+    "collapsed_identity": 1,
+    "missing_direct_node_key": 44,
+    "all_nodes_present_and_distinct": 112,
+    "reference_order_direct_links_present": 6,
+    "some_order_direct_links_present": 9,
+    "official_statuses_for_some_order_present": {
+      "FAILED": 9
+    }
+  },
+  "limits": [
+    "Full tier-0 KG, not verified membership in the deployed Pathfinder search backbone.",
+    "Direct non-ontology edges, either direction, any predicate; no predicate/qualifier/negation correctness test or endpoint subclass-inference expansion.",
+    "Benchmark responses record graph release; live build identity is verified now, not retrospectively proven for the benchmark instant.",
+    "No pre-ranking candidate list or per-candidate model scores: retrieval and ranking misses cannot yet be separated."
+  ]
+}

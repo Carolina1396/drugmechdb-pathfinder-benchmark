@@ -1,0 +1,96 @@
+{
+  "query_cases": 100,
+  "assets": 517,
+  "asset_statuses": {
+    "FAILED": 417,
+    "PASSED": 96,
+    "NO_RESULTS": 4
+  },
+  "http_statuses": {
+    "200": 100
+  },
+  "returned_paths": 49500,
+  "passing_assets_with_first_match_top_10": 40,
+  "combined_node_assets": 157,
+  "combined_node_assets_passed": 1,
+  "official_harness_totals": {
+    "query_cases": 100,
+    "assets": 517,
+    "asset_statuses": {
+      "FAILED": 417,
+      "PASSED": 96,
+      "NO_RESULTS": 4
+    },
+    "http_statuses": {
+      "200": 100
+    },
+    "returned_paths": 49500,
+    "passing_assets_with_first_match_top_10": 40,
+    "combined_node_assets": 157,
+    "combined_node_assets_passed": 1
+  },
+  "excluded_controls": {
+    "assets": 0,
+    "case_ids": [],
+    "reason": "Direct-only references have no expected intermediates; endpoint presence is not intermediate recovery."
+  },
+  "ranking_policy": "Official ranks retained, including any direct paths in returned results. Direct-only reference controls excluded from recovery totals.",
+  "by_asset_kind": {
+    "all_intermediates": {
+      "assets": 157,
+      "statuses": {
+        "FAILED": 155,
+        "PASSED": 1,
+        "NO_RESULTS": 1
+      },
+      "scored_assets": 157,
+      "mean_ndcg_at_500": 0.0024640306193282908
+    },
+    "singleton": {
+      "assets": 360,
+      "statuses": {
+        "FAILED": 262,
+        "PASSED": 95,
+        "NO_RESULTS": 3
+      },
+      "scored_assets": 360,
+      "mean_ndcg_at_500": 0.07934872604592917
+    }
+  },
+  "normalization": {
+    "distinct_requested": 410,
+    "null_ids": [
+      "DRUGBANK:B02362",
+      "GO:0015711",
+      "GO:0016575",
+      "GO:0046323",
+      "InterPro:IPR000217",
+      "InterPro:IPR001128",
+      "InterPro:IPR001460",
+      "InterPro:IPR001696",
+      "InterPro:IPR005446",
+      "InterPro:IPR005884",
+      "InterPro:IPR006028",
+      "InterPro:IPR013759",
+      "InterPro:IPR013760",
+      "InterPro:IPR016248",
+      "InterPro:IPR035516",
+      "MESH:D000066829",
+      "MESH:D054368",
+      "NCBITaxon:11103",
+      "PFAM:PF00809",
+      "PFAM:PF06512",
+      "PFAM:PF11590",
+      "UniProtKB:S7JCG1"
+    ],
+    "failed_requests": []
+  },
+  "complete": true,
+  "queries_with_http_200": 100,
+  "queries_with_paths": 99,
+  "valid_service_run": true,
+  "analysis_code_sha256": {
+    "summarize_testharness.py": "63d665fbc08fb6040cdbb15233c2df49c4bdb04b9d4ecb1c0cafb29f5dc2322f",
+    "summarize.py": "970ce9e86a607536acb01a80fa340b6e5fa47914c311193cc7ec062b61ac1785"
+  }
+}

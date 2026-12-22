@@ -1,0 +1,6406 @@
+[
+  {
+    "source_id": "CHEBI:16136",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:16136",
+    "direct_graph_key_present": true,
+    "local_name": "hydrogen sulfide",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16136"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16136"
+    ]
+  },
+  {
+    "source_id": "CHEBI:23044",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:23044",
+    "direct_graph_key_present": true,
+    "local_name": "carotenoid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:23044"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:23044"
+    ]
+  },
+  {
+    "source_id": "CHEBI:8005",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:8005",
+    "direct_graph_key_present": true,
+    "local_name": "peptidoglycan",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:8005"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:8005"
+    ]
+  },
+  {
+    "source_id": "CL:0000317",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CL:0000317",
+    "direct_graph_key_present": true,
+    "local_name": "sebocyte",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CL:0000317"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CL:0000317"
+    ]
+  },
+  {
+    "source_id": "CL:0001064",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CL:0001064",
+    "direct_graph_key_present": true,
+    "local_name": "malignant cell",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CL:0001064"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CL:0001064"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:B02362",
+    "roles": "drug",
+    "normalized": false,
+    "effective_id": "DRUGBANK:B02362",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "DRUGBANK:DB00137",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:28838",
+    "direct_graph_key_present": true,
+    "local_name": "Lutein",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:28838"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:28838"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00199",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:42355",
+    "direct_graph_key_present": true,
+    "local_name": "Erythromycin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:42355"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:42355"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00214",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:9637",
+    "direct_graph_key_present": true,
+    "local_name": "Torasemide",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:9637"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:9637"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00218",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:63611",
+    "direct_graph_key_present": true,
+    "local_name": "Moxifloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:63611"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:63611"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00246",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:10119",
+    "direct_graph_key_present": true,
+    "local_name": "Ziprasidone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:10119"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:10119"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00257",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3764",
+    "direct_graph_key_present": true,
+    "local_name": "Clotrimazole",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3764"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3764"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00262",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3423",
+    "direct_graph_key_present": true,
+    "local_name": "Carmustine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3423"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3423"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00277",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:28177",
+    "direct_graph_key_present": true,
+    "local_name": "Theophylline",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:28177"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:28177"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00283",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3738",
+    "direct_graph_key_present": true,
+    "local_name": "Clemastine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3738"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3738"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00316",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:46195",
+    "direct_graph_key_present": true,
+    "local_name": "Acetaminophen",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:46195"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:46195"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00335",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:2904",
+    "direct_graph_key_present": true,
+    "local_name": "Atenolol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:2904"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:2904"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00349",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:31413",
+    "direct_graph_key_present": true,
+    "local_name": "Clobazam",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:31413"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:31413"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00393",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:7575",
+    "direct_graph_key_present": true,
+    "local_name": "Nimodipine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:7575"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:7575"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00427",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:84116",
+    "direct_graph_key_present": true,
+    "local_name": "Triprolidine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:84116"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:84116"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00432",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:75179",
+    "direct_graph_key_present": true,
+    "local_name": "Trifluridine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:75179"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:75179"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00439",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3558",
+    "direct_graph_key_present": true,
+    "local_name": "Cerivastatin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3558"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3558"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00502",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:5613",
+    "direct_graph_key_present": true,
+    "local_name": "Haloperidol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:5613"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:5613"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00518",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:16664",
+    "direct_graph_key_present": true,
+    "local_name": "Albendazole",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16664"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16664"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00532",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:6757",
+    "direct_graph_key_present": true,
+    "local_name": "Mephenytoin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:6757"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:6757"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00537",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:100241",
+    "direct_graph_key_present": true,
+    "local_name": "Ciprofloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:100241"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:100241"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00567",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3534",
+    "direct_graph_key_present": true,
+    "local_name": "Cephalexin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3534"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3534"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00595",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:133011",
+    "direct_graph_key_present": true,
+    "local_name": "Oxytetracycline",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:133011"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:133011"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00605",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:9352",
+    "direct_graph_key_present": true,
+    "local_name": "Sulindac",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:9352"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:9352"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00624",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:17347",
+    "direct_graph_key_present": true,
+    "local_name": "Testosterone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:17347"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:17347"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00632",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:31000",
+    "direct_graph_key_present": true,
+    "local_name": "Docosanol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:31000"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:31000"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00634",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:63845",
+    "direct_graph_key_present": true,
+    "local_name": "Sulfacetamide",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:63845"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:63845"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00685",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:9763",
+    "direct_graph_key_present": true,
+    "local_name": "Trovafloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:9763"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:9763"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00687",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:50885",
+    "direct_graph_key_present": true,
+    "local_name": "Fludrocortisone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:50885"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:50885"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00711",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:4527",
+    "direct_graph_key_present": true,
+    "local_name": "Diethylcarbamazine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:4527"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:4527"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00719",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:2946",
+    "direct_graph_key_present": true,
+    "local_name": "Azatadine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:2946"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:2946"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00730",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:45979",
+    "direct_graph_key_present": true,
+    "local_name": "Thiabendazole",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:45979"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:45979"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00759",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:27902",
+    "direct_graph_key_present": true,
+    "local_name": "Tetracycline",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:27902"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:27902"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00783",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:16469",
+    "direct_graph_key_present": true,
+    "local_name": "Estradiol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16469"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16469"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00787",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:2453",
+    "direct_graph_key_present": true,
+    "local_name": "Acyclovir",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:2453"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:2453"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00933",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:6780",
+    "direct_graph_key_present": true,
+    "local_name": "Mesoridazine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:6780"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:6780"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00936",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:16914",
+    "direct_graph_key_present": true,
+    "local_name": "Salicylic acid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16914"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16914"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00970",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C0010934",
+    "direct_graph_key_present": true,
+    "local_name": "dactinomycin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0010934"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0010934"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB00976",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:29688",
+    "direct_graph_key_present": true,
+    "local_name": "Telithromycin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:29688"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:29688"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01005",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:44423",
+    "direct_graph_key_present": true,
+    "local_name": "Hydroxyurea",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:44423"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:44423"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01017",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:50694",
+    "direct_graph_key_present": true,
+    "local_name": "Minocycline",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:50694"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:50694"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01032",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:8426",
+    "direct_graph_key_present": true,
+    "local_name": "Probenecid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:8426"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:8426"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01044",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:5280",
+    "direct_graph_key_present": true,
+    "local_name": "Gatifloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:5280"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:5280"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01050",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:5855",
+    "direct_graph_key_present": true,
+    "local_name": "Ibuprofen",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:5855"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:5855"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01059",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:100246",
+    "direct_graph_key_present": true,
+    "local_name": "Norfloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:100246"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:100246"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01146",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:59788",
+    "direct_graph_key_present": true,
+    "local_name": "Diphenylpyraline",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:59788"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:59788"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01165",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:194135",
+    "direct_graph_key_present": true,
+    "local_name": "Ofloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:194135"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:194135"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01178",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3619",
+    "direct_graph_key_present": true,
+    "local_name": "Chlormezanone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3619"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3619"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01185",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:5120",
+    "direct_graph_key_present": true,
+    "local_name": "Fluoxymesterone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:5120"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:5120"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01208",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:23765",
+    "direct_graph_key_present": true,
+    "local_name": "Sparfloxacin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:23765"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:23765"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01214",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:6897",
+    "direct_graph_key_present": true,
+    "local_name": "Metipranolol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:6897"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:6897"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01235",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C0023570",
+    "direct_graph_key_present": true,
+    "local_name": "levodopa",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0023570"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0023570"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01330",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:3499",
+    "direct_graph_key_present": true,
+    "local_name": "Cefotetan",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:3499"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:3499"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01380",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:16962",
+    "direct_graph_key_present": true,
+    "local_name": "Cortisone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16962"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16962"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01420",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:17347",
+    "direct_graph_key_present": true,
+    "local_name": "Testosterone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:17347"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:17347"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01598",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:190509",
+    "direct_graph_key_present": true,
+    "local_name": "Imipenem",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:190509"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:190509"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01600",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:32221",
+    "direct_graph_key_present": true,
+    "local_name": "Tiaprofenic acid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:32221"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:32221"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB01619",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:8065",
+    "direct_graph_key_present": true,
+    "local_name": "Phenindamine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:8065"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:8065"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB02701",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:17154",
+    "direct_graph_key_present": true,
+    "local_name": "Nicotinamide",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:17154"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:17154"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB02703",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:29013",
+    "direct_graph_key_present": true,
+    "local_name": "Fusidic acid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:29013"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:29013"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB04819",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:6820",
+    "direct_graph_key_present": true,
+    "local_name": "Methapyrilene",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:6820"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:6820"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB04911",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C1144403",
+    "direct_graph_key_present": true,
+    "local_name": "oritavancin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C1144403"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C1144403"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB04938",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:73275",
+    "direct_graph_key_present": true,
+    "local_name": "Ospemifene",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:73275"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:73275"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB05336",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C4224790",
+    "direct_graph_key_present": true,
+    "local_name": "obiltoxaximab",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C4224790"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C4224790"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB05829",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C0030520",
+    "direct_graph_key_present": true,
+    "local_name": "parathyroid hormone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0030520"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0030520"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06168",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C2718754",
+    "direct_graph_key_present": true,
+    "local_name": "Ilaris",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C2718754"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C2718754"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06212",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:231426",
+    "direct_graph_key_present": true,
+    "local_name": "Tolvaptan",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:231426"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:231426"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06219",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C1172636",
+    "direct_graph_key_present": true,
+    "local_name": "dalbavancin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C1172636"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C1172636"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06674",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C2353893",
+    "direct_graph_key_present": true,
+    "local_name": "golimumab",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C2353893"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C2353893"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06742",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:135590",
+    "direct_graph_key_present": true,
+    "local_name": "Ambroxol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:135590"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:135590"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06766",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:71023",
+    "direct_graph_key_present": true,
+    "local_name": "Alcaftadine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:71023"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:71023"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06786",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:31663",
+    "direct_graph_key_present": true,
+    "local_name": "Halcinonide",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:31663"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:31663"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06799",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:6824",
+    "direct_graph_key_present": true,
+    "local_name": "Methenamine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:6824"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:6824"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB06820",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:77776",
+    "direct_graph_key_present": true,
+    "local_name": "Sulconazole",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:77776"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:77776"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB08815",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:70735",
+    "direct_graph_key_present": true,
+    "local_name": "Lurasidone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:70735"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:70735"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB08860",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:32020",
+    "direct_graph_key_present": true,
+    "local_name": "Pitavastatin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:32020"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:32020"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB08871",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:63587",
+    "direct_graph_key_present": true,
+    "local_name": "Eribulin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:63587"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:63587"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB08933",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:34825",
+    "direct_graph_key_present": true,
+    "local_name": "Luliconazole",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:34825"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:34825"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB09033",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C1098513",
+    "direct_graph_key_present": true,
+    "local_name": "LDP-02",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C1098513"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C1098513"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB09078",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:85994",
+    "direct_graph_key_present": true,
+    "local_name": "Lenvatinib",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:85994"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:85994"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB09183",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:85182",
+    "direct_graph_key_present": true,
+    "local_name": "Dasabuvir",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:85182"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:85182"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB09287",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:30742",
+    "direct_graph_key_present": true,
+    "local_name": "Polyethylene glycol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:30742"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:30742"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB09526",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:17594",
+    "direct_graph_key_present": true,
+    "local_name": "Hydroquinone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:17594"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:17594"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB11614",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:135673",
+    "direct_graph_key_present": true,
+    "local_name": "Rupatadine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:135673"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:135673"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB11989",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:133833",
+    "direct_graph_key_present": true,
+    "local_name": "Benznidazole",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:133833"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:133833"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB12092",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "CHEBI:31891",
+    "direct_graph_key_present": true,
+    "local_name": "Naftopidil",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:31891"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:31891"
+    ]
+  },
+  {
+    "source_id": "DRUGBANK:DB13164",
+    "roles": "drug",
+    "normalized": true,
+    "effective_id": "UMLS:C4301624",
+    "direct_graph_key_present": true,
+    "local_name": "olmutinib",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C4301624"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C4301624"
+    ]
+  },
+  {
+    "source_id": "GO:0000028",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0000028",
+    "direct_graph_key_present": true,
+    "local_name": "ribosomal small subunit assembly",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0000028"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0000028"
+    ]
+  },
+  {
+    "source_id": "GO:0000278",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0000278",
+    "direct_graph_key_present": true,
+    "local_name": "mitotic cell cycle",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0000278"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0000278"
+    ]
+  },
+  {
+    "source_id": "GO:0000305",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0000305",
+    "direct_graph_key_present": true,
+    "local_name": "response to oxygen radical",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0000305"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0000305"
+    ]
+  },
+  {
+    "source_id": "GO:0001516",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0001516",
+    "direct_graph_key_present": true,
+    "local_name": "prostaglandin biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0001516"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0001516"
+    ]
+  },
+  {
+    "source_id": "GO:0001963",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0001963",
+    "direct_graph_key_present": true,
+    "local_name": "synaptic transmission, dopaminergic",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0001963"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0001963"
+    ]
+  },
+  {
+    "source_id": "GO:0002441",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0002441",
+    "direct_graph_key_present": true,
+    "local_name": "histamine secretion involved in inflammatory response",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0002441"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0002441"
+    ]
+  },
+  {
+    "source_id": "GO:0003006",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0003006",
+    "direct_graph_key_present": true,
+    "local_name": "developmental process involved in reproduction",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0003006"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0003006"
+    ]
+  },
+  {
+    "source_id": "GO:0003092",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0003092",
+    "direct_graph_key_present": true,
+    "local_name": "renal water retention",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0003092"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0003092"
+    ]
+  },
+  {
+    "source_id": "GO:0004969",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0004969",
+    "direct_graph_key_present": true,
+    "local_name": "histamine receptor activity",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0004969"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0004969"
+    ]
+  },
+  {
+    "source_id": "GO:0005183",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0005183",
+    "direct_graph_key_present": true,
+    "local_name": "gonadotropin hormone-releasing hormone activity",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0005183"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0005183"
+    ]
+  },
+  {
+    "source_id": "GO:0005886",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0005886",
+    "direct_graph_key_present": true,
+    "local_name": "plasma membrane",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0005886"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0005886"
+    ]
+  },
+  {
+    "source_id": "GO:0006260",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006260",
+    "direct_graph_key_present": true,
+    "local_name": "DNA replication",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006260"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006260"
+    ]
+  },
+  {
+    "source_id": "GO:0006265",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006265",
+    "direct_graph_key_present": true,
+    "local_name": "DNA topological change",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006265"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006265"
+    ]
+  },
+  {
+    "source_id": "GO:0006351",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006351",
+    "direct_graph_key_present": true,
+    "local_name": "DNA-templated transcription",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006351"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006351"
+    ]
+  },
+  {
+    "source_id": "GO:0006412",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006412",
+    "direct_graph_key_present": true,
+    "local_name": "translation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006412"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006412"
+    ]
+  },
+  {
+    "source_id": "GO:0006695",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006695",
+    "direct_graph_key_present": true,
+    "local_name": "cholesterol biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006695"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006695"
+    ]
+  },
+  {
+    "source_id": "GO:0006696",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006696",
+    "direct_graph_key_present": true,
+    "local_name": "ergosterol biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006696"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006696"
+    ]
+  },
+  {
+    "source_id": "GO:0006814",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006814",
+    "direct_graph_key_present": true,
+    "local_name": "sodium ion transport",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006814"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006814"
+    ]
+  },
+  {
+    "source_id": "GO:0006915",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006915",
+    "direct_graph_key_present": true,
+    "local_name": "apoptotic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006915"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006915"
+    ]
+  },
+  {
+    "source_id": "GO:0006939",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006939",
+    "direct_graph_key_present": true,
+    "local_name": "smooth muscle contraction",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006939"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006939"
+    ]
+  },
+  {
+    "source_id": "GO:0006954",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0006954",
+    "direct_graph_key_present": true,
+    "local_name": "inflammatory response",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0006954"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0006954"
+    ]
+  },
+  {
+    "source_id": "GO:0007283",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0007283",
+    "direct_graph_key_present": true,
+    "local_name": "spermatogenesis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0007283"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0007283"
+    ]
+  },
+  {
+    "source_id": "GO:0008217",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0008217",
+    "direct_graph_key_present": true,
+    "local_name": "regulation of blood pressure",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0008217"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0008217"
+    ]
+  },
+  {
+    "source_id": "GO:0008219",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0008219",
+    "direct_graph_key_present": true,
+    "local_name": "cell death",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0008219"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0008219"
+    ]
+  },
+  {
+    "source_id": "GO:0008283",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0008283",
+    "direct_graph_key_present": true,
+    "local_name": "cell population proliferation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0008283"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0008283"
+    ]
+  },
+  {
+    "source_id": "GO:0009061",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0009061",
+    "direct_graph_key_present": true,
+    "local_name": "anaerobic respiration",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0009061"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0009061"
+    ]
+  },
+  {
+    "source_id": "GO:0009252",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0009252",
+    "direct_graph_key_present": true,
+    "local_name": "peptidoglycan biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0009252"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0009252"
+    ]
+  },
+  {
+    "source_id": "GO:0009273",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0009273",
+    "direct_graph_key_present": true,
+    "local_name": "peptidoglycan-based cell wall biogenesis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0009273"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0009273"
+    ]
+  },
+  {
+    "source_id": "GO:0009274",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0009274",
+    "direct_graph_key_present": true,
+    "local_name": "peptidoglycan-based cell wall",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0009274"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0009274"
+    ]
+  },
+  {
+    "source_id": "GO:0009340",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0009340",
+    "direct_graph_key_present": true,
+    "local_name": "DNA topoisomerase IV complex",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0009340"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0009340"
+    ]
+  },
+  {
+    "source_id": "GO:0014046",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0014046",
+    "direct_graph_key_present": true,
+    "local_name": "dopamine secretion",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0014046"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0014046"
+    ]
+  },
+  {
+    "source_id": "GO:0015711",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "GO:0015711",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "GO:0016032",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0016032",
+    "direct_graph_key_present": true,
+    "local_name": "viral process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0016032"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0016032"
+    ]
+  },
+  {
+    "source_id": "GO:0016209",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0016209",
+    "direct_graph_key_present": true,
+    "local_name": "antioxidant activity",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0016209"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0016209"
+    ]
+  },
+  {
+    "source_id": "GO:0016575",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "GO:0016575",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "GO:0016917",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0016917",
+    "direct_graph_key_present": true,
+    "local_name": "GABA receptor activity",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0016917"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0016917"
+    ]
+  },
+  {
+    "source_id": "GO:0019369",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0019369",
+    "direct_graph_key_present": true,
+    "local_name": "arachidonate metabolic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0019369"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0019369"
+    ]
+  },
+  {
+    "source_id": "GO:0030164",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0030164",
+    "direct_graph_key_present": true,
+    "local_name": "protein denaturation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0030164"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0030164"
+    ]
+  },
+  {
+    "source_id": "GO:0030421",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0030421",
+    "direct_graph_key_present": true,
+    "local_name": "defecation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0030421"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0030421"
+    ]
+  },
+  {
+    "source_id": "GO:0030521",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0030521",
+    "direct_graph_key_present": true,
+    "local_name": "androgen receptor signaling pathway",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0030521"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0030521"
+    ]
+  },
+  {
+    "source_id": "GO:0031424",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0031424",
+    "direct_graph_key_present": true,
+    "local_name": "keratinization",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0031424"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0031424"
+    ]
+  },
+  {
+    "source_id": "GO:0034599",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0034599",
+    "direct_graph_key_present": true,
+    "local_name": "cellular response to oxidative stress",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0034599"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0034599"
+    ]
+  },
+  {
+    "source_id": "GO:0034699",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0034699",
+    "direct_graph_key_present": true,
+    "local_name": "response to luteinizing hormone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0034699"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0034699"
+    ]
+  },
+  {
+    "source_id": "GO:0035635",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0035635",
+    "direct_graph_key_present": true,
+    "local_name": "entry of bacterium into host cell",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0035635"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0035635"
+    ]
+  },
+  {
+    "source_id": "GO:0038060",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0038060",
+    "direct_graph_key_present": true,
+    "local_name": "nitric oxide-cGMP-mediated signaling",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0038060"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0038060"
+    ]
+  },
+  {
+    "source_id": "GO:0039693",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0039693",
+    "direct_graph_key_present": true,
+    "local_name": "viral DNA genome replication",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0039693"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0039693"
+    ]
+  },
+  {
+    "source_id": "GO:0039694",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0039694",
+    "direct_graph_key_present": true,
+    "local_name": "viral RNA genome replication",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0039694"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0039694"
+    ]
+  },
+  {
+    "source_id": "GO:0042310",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0042310",
+    "direct_graph_key_present": true,
+    "local_name": "vasoconstriction",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0042310"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0042310"
+    ]
+  },
+  {
+    "source_id": "GO:0042311",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0042311",
+    "direct_graph_key_present": true,
+    "local_name": "vasodilation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0042311"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0042311"
+    ]
+  },
+  {
+    "source_id": "GO:0042438",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0042438",
+    "direct_graph_key_present": true,
+    "local_name": "melanin biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0042438"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0042438"
+    ]
+  },
+  {
+    "source_id": "GO:0042773",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0042773",
+    "direct_graph_key_present": true,
+    "local_name": "ATP synthesis coupled electron transport",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0042773"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0042773"
+    ]
+  },
+  {
+    "source_id": "GO:0043043",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0043043",
+    "direct_graph_key_present": true,
+    "local_name": "peptide biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0043043"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0043043"
+    ]
+  },
+  {
+    "source_id": "GO:0043117",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0043117",
+    "direct_graph_key_present": true,
+    "local_name": "positive regulation of vascular permeability",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0043117"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0043117"
+    ]
+  },
+  {
+    "source_id": "GO:0043312",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0043312",
+    "direct_graph_key_present": true,
+    "local_name": "neutrophil degranulation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0043312"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0043312"
+    ]
+  },
+  {
+    "source_id": "GO:0043627",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0043627",
+    "direct_graph_key_present": true,
+    "local_name": "response to estrogen",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0043627"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0043627"
+    ]
+  },
+  {
+    "source_id": "GO:0044391",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0044391",
+    "direct_graph_key_present": true,
+    "local_name": "ribosomal subunit",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0044391"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0044391"
+    ]
+  },
+  {
+    "source_id": "GO:0044787",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0044787",
+    "direct_graph_key_present": true,
+    "local_name": "bacterial-type DNA replication",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0044787"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0044787"
+    ]
+  },
+  {
+    "source_id": "GO:0046323",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "GO:0046323",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "GO:0046656",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0046656",
+    "direct_graph_key_present": true,
+    "local_name": "folic acid biosynthetic process",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0046656"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0046656"
+    ]
+  },
+  {
+    "source_id": "GO:0048870",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0048870",
+    "direct_graph_key_present": true,
+    "local_name": "cell motility",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0048870"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0048870"
+    ]
+  },
+  {
+    "source_id": "GO:0050900",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0050900",
+    "direct_graph_key_present": true,
+    "local_name": "leukocyte migration",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0050900"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0050900"
+    ]
+  },
+  {
+    "source_id": "GO:0051225",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0051225",
+    "direct_graph_key_present": true,
+    "local_name": "spindle assembly",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0051225"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0051225"
+    ]
+  },
+  {
+    "source_id": "GO:0051301",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0051301",
+    "direct_graph_key_present": true,
+    "local_name": "cell division",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0051301"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0051301"
+    ]
+  },
+  {
+    "source_id": "GO:0051932",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0051932",
+    "direct_graph_key_present": true,
+    "local_name": "synaptic transmission, GABAergic",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0051932"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0051932"
+    ]
+  },
+  {
+    "source_id": "GO:0055074",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0055074",
+    "direct_graph_key_present": true,
+    "local_name": "calcium ion homeostasis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0055074"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0055074"
+    ]
+  },
+  {
+    "source_id": "GO:0060096",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0060096",
+    "direct_graph_key_present": true,
+    "local_name": "serotonin secretion, neurotransmission",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0060096"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0060096"
+    ]
+  },
+  {
+    "source_id": "GO:0061527",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0061527",
+    "direct_graph_key_present": true,
+    "local_name": "dopamine secretion, neurotransmission",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0061527"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0061527"
+    ]
+  },
+  {
+    "source_id": "GO:0061530",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0061530",
+    "direct_graph_key_present": true,
+    "local_name": "aspartate secretion, neurotransmission",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0061530"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0061530"
+    ]
+  },
+  {
+    "source_id": "GO:0061534",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0061534",
+    "direct_graph_key_present": true,
+    "local_name": "gamma-aminobutyric acid secretion, neurotransmission",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0061534"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0061534"
+    ]
+  },
+  {
+    "source_id": "GO:0061535",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0061535",
+    "direct_graph_key_present": true,
+    "local_name": "glutamate secretion, neurotransmission",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0061535"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0061535"
+    ]
+  },
+  {
+    "source_id": "GO:0070295",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0070295",
+    "direct_graph_key_present": true,
+    "local_name": "renal water absorption",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0070295"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0070295"
+    ]
+  },
+  {
+    "source_id": "GO:0072676",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0072676",
+    "direct_graph_key_present": true,
+    "local_name": "lymphocyte migration",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0072676"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0072676"
+    ]
+  },
+  {
+    "source_id": "GO:0090592",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0090592",
+    "direct_graph_key_present": true,
+    "local_name": "DNA synthesis involved in DNA replication",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0090592"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0090592"
+    ]
+  },
+  {
+    "source_id": "GO:0120054",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0120054",
+    "direct_graph_key_present": true,
+    "local_name": "intestinal motility",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0120054"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0120054"
+    ]
+  },
+  {
+    "source_id": "GO:0120217",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0120217",
+    "direct_graph_key_present": true,
+    "local_name": "DNA gyrase complex",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0120217"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0120217"
+    ]
+  },
+  {
+    "source_id": "HP:0000709",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MONDO:0005485",
+    "direct_graph_key_present": true,
+    "local_name": "psychotic disorder",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005485"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005485"
+    ]
+  },
+  {
+    "source_id": "HP:0000738",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0000738",
+    "direct_graph_key_present": true,
+    "local_name": "Hallucinations",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0000738"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0000738"
+    ]
+  },
+  {
+    "source_id": "HP:0000741",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0000741",
+    "direct_graph_key_present": true,
+    "local_name": "Apathy",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0000741"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0000741"
+    ]
+  },
+  {
+    "source_id": "HP:0000988",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MONDO:0006547",
+    "direct_graph_key_present": true,
+    "local_name": "exanthem",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0006547"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0006547"
+    ]
+  },
+  {
+    "source_id": "HP:0000989",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0000989",
+    "direct_graph_key_present": true,
+    "local_name": "Pruritus",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0000989"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0000989"
+    ]
+  },
+  {
+    "source_id": "HP:0002465",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0002465",
+    "direct_graph_key_present": true,
+    "local_name": "Poor speech",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0002465"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0002465"
+    ]
+  },
+  {
+    "source_id": "HP:0004363",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0004363",
+    "direct_graph_key_present": true,
+    "local_name": "Abnormal circulating calcium concentration",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0004363"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0004363"
+    ]
+  },
+  {
+    "source_id": "HP:0005059",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0005059",
+    "direct_graph_key_present": true,
+    "local_name": "Arthralgia/arthritis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0005059"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0005059"
+    ]
+  },
+  {
+    "source_id": "HP:0007906",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0007906",
+    "direct_graph_key_present": true,
+    "local_name": "Ocular hypertension",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0007906"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0007906"
+    ]
+  },
+  {
+    "source_id": "HP:0011037",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0011037",
+    "direct_graph_key_present": true,
+    "local_name": "Decreased urine output",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0011037"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0011037"
+    ]
+  },
+  {
+    "source_id": "HP:0011123",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MONDO:0002406",
+    "direct_graph_key_present": true,
+    "local_name": "dermatitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0002406"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0002406"
+    ]
+  },
+  {
+    "source_id": "HP:0012154",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0012154",
+    "direct_graph_key_present": true,
+    "local_name": "Anhedonia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0012154"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0012154"
+    ]
+  },
+  {
+    "source_id": "HP:0012531",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0012531",
+    "direct_graph_key_present": true,
+    "local_name": "Pain",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0012531"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0012531"
+    ]
+  },
+  {
+    "source_id": "HP:0020219",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0020219",
+    "direct_graph_key_present": true,
+    "local_name": "Motor seizure",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0020219"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0020219"
+    ]
+  },
+  {
+    "source_id": "HP:0025249",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0025249",
+    "direct_graph_key_present": true,
+    "local_name": "Comedo",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0025249"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0025249"
+    ]
+  },
+  {
+    "source_id": "HP:0030213",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0030213",
+    "direct_graph_key_present": true,
+    "local_name": "Emotional dearth",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0030213"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0030213"
+    ]
+  },
+  {
+    "source_id": "HP:0031377",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0031377",
+    "direct_graph_key_present": true,
+    "local_name": "Abnormal cell proliferation",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0031377"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0031377"
+    ]
+  },
+  {
+    "source_id": "HP:0032263",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0032263",
+    "direct_graph_key_present": true,
+    "local_name": "Increased blood pressure",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0032263"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0032263"
+    ]
+  },
+  {
+    "source_id": "HP:0032792",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0032792",
+    "direct_graph_key_present": true,
+    "local_name": "Tonic seizure",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0032792"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0032792"
+    ]
+  },
+  {
+    "source_id": "HP:0033050",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0033050",
+    "direct_graph_key_present": true,
+    "local_name": "Pharyngalgia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0033050"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0033050"
+    ]
+  },
+  {
+    "source_id": "HP:0100033",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MONDO:0002420",
+    "direct_graph_key_present": true,
+    "local_name": "tic disorder",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0002420"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0002420"
+    ]
+  },
+  {
+    "source_id": "HP:0100543",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "HP:0100543",
+    "direct_graph_key_present": true,
+    "local_name": "Cognitive impairment",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0100543"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0100543"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR000217",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR000217",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR001128",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR001128",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR001460",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR001460",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR001696",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR001696",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR005446",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR005446",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR005884",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR005884",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR006028",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR006028",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR013759",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR013759",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR013760",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR013760",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR016248",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR016248",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "InterPro:IPR035516",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "InterPro:IPR035516",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "MESH:C571912",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0016595",
+    "direct_graph_key_present": true,
+    "local_name": "inhalational anthrax",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0016595"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0016595"
+    ]
+  },
+  {
+    "source_id": "MESH:D000066829",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "MESH:D000066829",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "MESH:D000080343",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0025610",
+    "direct_graph_key_present": true,
+    "local_name": "Posterior blepharitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0025610"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0025610"
+    ]
+  },
+  {
+    "source_id": "MESH:D000152",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0011438",
+    "direct_graph_key_present": true,
+    "local_name": "acne",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0011438"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0011438"
+    ]
+  },
+  {
+    "source_id": "MESH:D000312",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0018479",
+    "direct_graph_key_present": true,
+    "local_name": "congenital adrenal hyperplasia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0018479"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0018479"
+    ]
+  },
+  {
+    "source_id": "MESH:D000450",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:27584",
+    "direct_graph_key_present": true,
+    "local_name": "Aldosterone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:27584"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:27584"
+    ]
+  },
+  {
+    "source_id": "MESH:D000900",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:36047",
+    "direct_graph_key_present": true,
+    "local_name": "antibacterial drug",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:36047"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:36047"
+    ]
+  },
+  {
+    "source_id": "MESH:D001007",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0011918",
+    "direct_graph_key_present": true,
+    "local_name": "anxiety",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0011918"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0011918"
+    ]
+  },
+  {
+    "source_id": "MESH:D001172",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0008383",
+    "direct_graph_key_present": true,
+    "local_name": "rheumatoid arthritis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0008383"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0008383"
+    ]
+  },
+  {
+    "source_id": "MESH:D001932",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001657",
+    "direct_graph_key_present": true,
+    "local_name": "brain cancer",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001657"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001657"
+    ]
+  },
+  {
+    "source_id": "MESH:D001986",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001358",
+    "direct_graph_key_present": true,
+    "local_name": "bronchial disorder",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001358"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001358"
+    ]
+  },
+  {
+    "source_id": "MESH:D001991",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0003781",
+    "direct_graph_key_present": true,
+    "local_name": "bronchitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0003781"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0003781"
+    ]
+  },
+  {
+    "source_id": "MESH:D002289",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005233",
+    "direct_graph_key_present": true,
+    "local_name": "non-small cell lung carcinoma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005233"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005233"
+    ]
+  },
+  {
+    "source_id": "MESH:D002292",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005086",
+    "direct_graph_key_present": true,
+    "local_name": "renal cell carcinoma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005086"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005086"
+    ]
+  },
+  {
+    "source_id": "MESH:D002784",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:16113",
+    "direct_graph_key_present": true,
+    "local_name": "Cholesterol",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16113"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16113"
+    ]
+  },
+  {
+    "source_id": "MESH:D003093",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005101",
+    "direct_graph_key_present": true,
+    "local_name": "ulcerative colitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005101"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005101"
+    ]
+  },
+  {
+    "source_id": "MESH:D003110",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005401",
+    "direct_graph_key_present": true,
+    "local_name": "colonic neoplasm",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005401"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005401"
+    ]
+  },
+  {
+    "source_id": "MESH:D003233",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005642",
+    "direct_graph_key_present": true,
+    "local_name": "atopic conjunctivitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005642"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005642"
+    ]
+  },
+  {
+    "source_id": "MESH:D003234",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0006668",
+    "direct_graph_key_present": true,
+    "local_name": "bacterial conjunctivitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0006668"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0006668"
+    ]
+  },
+  {
+    "source_id": "MESH:D003248",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0002203",
+    "direct_graph_key_present": true,
+    "local_name": "constipation disorder",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0002203"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0002203"
+    ]
+  },
+  {
+    "source_id": "MESH:D003456",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0009047",
+    "direct_graph_key_present": true,
+    "local_name": "cryptorchidism",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0009047"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0009047"
+    ]
+  },
+  {
+    "source_id": "MESH:D003882",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0016367",
+    "direct_graph_key_present": true,
+    "local_name": "dermatomyositis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0016367"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0016367"
+    ]
+  },
+  {
+    "source_id": "MESH:D004247",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:16991",
+    "direct_graph_key_present": true,
+    "local_name": "deoxyribonucleic acid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16991"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16991"
+    ]
+  },
+  {
+    "source_id": "MESH:D004295",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UMLS:C0013023",
+    "direct_graph_key_present": true,
+    "local_name": "Dopa",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0013023"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0013023"
+    ]
+  },
+  {
+    "source_id": "MESH:D004298",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:18243",
+    "direct_graph_key_present": true,
+    "local_name": "Dopamine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:18243"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:18243"
+    ]
+  },
+  {
+    "source_id": "MESH:D004403",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001517",
+    "direct_graph_key_present": true,
+    "local_name": "dysentery",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001517"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001517"
+    ]
+  },
+  {
+    "source_id": "MESH:D004414",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001196",
+    "direct_graph_key_present": true,
+    "local_name": "psychologic dyspareunia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001196"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001196"
+    ]
+  },
+  {
+    "source_id": "MESH:D004487",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0000969",
+    "direct_graph_key_present": true,
+    "local_name": "Edema",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0000969"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0000969"
+    ]
+  },
+  {
+    "source_id": "MESH:D004716",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0000918",
+    "direct_graph_key_present": true,
+    "local_name": "endometritis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0000918"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0000918"
+    ]
+  },
+  {
+    "source_id": "MESH:D004828",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005384",
+    "direct_graph_key_present": true,
+    "local_name": "focal epilepsy",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005384"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005384"
+    ]
+  },
+  {
+    "source_id": "MESH:D004894",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0002885",
+    "direct_graph_key_present": true,
+    "local_name": "erythrasma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0002885"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0002885"
+    ]
+  },
+  {
+    "source_id": "MESH:D004967",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:50114",
+    "direct_graph_key_present": true,
+    "local_name": "estrogen",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:50114"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:50114"
+    ]
+  },
+  {
+    "source_id": "MESH:D005438",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:50885",
+    "direct_graph_key_present": true,
+    "local_name": "Fludrocortisone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:50885"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:50885"
+    ]
+  },
+  {
+    "source_id": "MESH:D005557",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:16842",
+    "direct_graph_key_present": true,
+    "local_name": "Formaldehyde",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:16842"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:16842"
+    ]
+  },
+  {
+    "source_id": "MESH:D005879",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0007661",
+    "direct_graph_key_present": true,
+    "local_name": "Tourette syndrome",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0007661"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0007661"
+    ]
+  },
+  {
+    "source_id": "MESH:D005902",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005338",
+    "direct_graph_key_present": true,
+    "local_name": "open-angle glaucoma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005338"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005338"
+    ]
+  },
+  {
+    "source_id": "MESH:D005910",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0021042",
+    "direct_graph_key_present": true,
+    "local_name": "glioma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0021042"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0021042"
+    ]
+  },
+  {
+    "source_id": "MESH:D006258",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005586",
+    "direct_graph_key_present": true,
+    "local_name": "head and neck neoplasm",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005586"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005586"
+    ]
+  },
+  {
+    "source_id": "MESH:D006560",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0043653",
+    "direct_graph_key_present": true,
+    "local_name": "herpes labialis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0043653"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0043653"
+    ]
+  },
+  {
+    "source_id": "MESH:D006632",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:18295",
+    "direct_graph_key_present": true,
+    "local_name": "Histamine",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:18295"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:18295"
+    ]
+  },
+  {
+    "source_id": "MESH:D006937",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0003124",
+    "direct_graph_key_present": true,
+    "local_name": "Hypercholesterolemia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0003124"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0003124"
+    ]
+  },
+  {
+    "source_id": "MESH:D006950",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0007759",
+    "direct_graph_key_present": true,
+    "local_name": "hyperlipidemia, familial combined, LPL related",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0007759"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0007759"
+    ]
+  },
+  {
+    "source_id": "MESH:D007006",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0002146",
+    "direct_graph_key_present": true,
+    "local_name": "hypogonadism",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0002146"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0002146"
+    ]
+  },
+  {
+    "source_id": "MESH:D007011",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001220",
+    "direct_graph_key_present": true,
+    "local_name": "hypoparathyroidism",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001220"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001220"
+    ]
+  },
+  {
+    "source_id": "MESH:D007177",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0006802",
+    "direct_graph_key_present": true,
+    "local_name": "inappropriate ADH syndrome",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0006802"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0006802"
+    ]
+  },
+  {
+    "source_id": "MESH:D007319",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MONDO:0013600",
+    "direct_graph_key_present": true,
+    "local_name": "insomnia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0013600"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0013600"
+    ]
+  },
+  {
+    "source_id": "MESH:D007634",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0003085",
+    "direct_graph_key_present": true,
+    "local_name": "keratitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0003085"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0003085"
+    ]
+  },
+  {
+    "source_id": "MESH:D007641",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:50176",
+    "direct_graph_key_present": true,
+    "local_name": "keratolytic drug",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:50176"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:50176"
+    ]
+  },
+  {
+    "source_id": "MESH:D007986",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UMLS:C0023607",
+    "direct_graph_key_present": true,
+    "local_name": "luteinizing hormone",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0023607"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0023607"
+    ]
+  },
+  {
+    "source_id": "MESH:D008080",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005060",
+    "direct_graph_key_present": true,
+    "local_name": "liposarcoma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005060"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005060"
+    ]
+  },
+  {
+    "source_id": "MESH:D008118",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0016566",
+    "direct_graph_key_present": true,
+    "local_name": "loiasis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0016566"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0016566"
+    ]
+  },
+  {
+    "source_id": "MESH:D008543",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:25179",
+    "direct_graph_key_present": true,
+    "local_name": "melanins",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:25179"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:25179"
+    ]
+  },
+  {
+    "source_id": "MESH:D008548",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0000736",
+    "direct_graph_key_present": true,
+    "local_name": "dyschromatosis universalis hereditaria",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0000736"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0000736"
+    ]
+  },
+  {
+    "source_id": "MESH:D009101",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0009693",
+    "direct_graph_key_present": true,
+    "local_name": "plasma cell myeloma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0009693"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0009693"
+    ]
+  },
+  {
+    "source_id": "MESH:D009203",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005068",
+    "direct_graph_key_present": true,
+    "local_name": "myocardial infarction",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005068"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005068"
+    ]
+  },
+  {
+    "source_id": "MESH:D009956",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005888",
+    "direct_graph_key_present": true,
+    "local_name": "ornithosis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005888"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005888"
+    ]
+  },
+  {
+    "source_id": "MESH:D010032",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0004795",
+    "direct_graph_key_present": true,
+    "local_name": "otitis externa",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0004795"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0004795"
+    ]
+  },
+  {
+    "source_id": "MESH:D010146",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0012531",
+    "direct_graph_key_present": true,
+    "local_name": "Pain",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0012531"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0012531"
+    ]
+  },
+  {
+    "source_id": "MESH:D010301",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001945",
+    "direct_graph_key_present": true,
+    "local_name": "postencephalitic Parkinson disease",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001945"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001945"
+    ]
+  },
+  {
+    "source_id": "MESH:D010538",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:1010128",
+    "direct_graph_key_present": true,
+    "local_name": "peritonitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:1010128"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:1010128"
+    ]
+  },
+  {
+    "source_id": "MESH:D010612",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0002258",
+    "direct_graph_key_present": true,
+    "local_name": "pharyngitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0002258"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0002258"
+    ]
+  },
+  {
+    "source_id": "MESH:D010930",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0019095",
+    "direct_graph_key_present": true,
+    "local_name": "plague",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0019095"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0019095"
+    ]
+  },
+  {
+    "source_id": "MESH:D011019",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005867",
+    "direct_graph_key_present": true,
+    "local_name": "Mycoplasma pneumoniae pneumonia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005867"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005867"
+    ]
+  },
+  {
+    "source_id": "MESH:D011023",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005970",
+    "direct_graph_key_present": true,
+    "local_name": "staphylococcal pneumonia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005970"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005970"
+    ]
+  },
+  {
+    "source_id": "MESH:D011453",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:26333",
+    "direct_graph_key_present": true,
+    "local_name": "prostaglandin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:26333"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:26333"
+    ]
+  },
+  {
+    "source_id": "MESH:D011470",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0010811",
+    "direct_graph_key_present": true,
+    "local_name": "benign prostatic hyperplasia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0010811"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0010811"
+    ]
+  },
+  {
+    "source_id": "MESH:D011537",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0000989",
+    "direct_graph_key_present": true,
+    "local_name": "Pruritus",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0000989"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0000989"
+    ]
+  },
+  {
+    "source_id": "MESH:D011628",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0000823",
+    "direct_graph_key_present": true,
+    "local_name": "Delayed puberty",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0000823"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0000823"
+    ]
+  },
+  {
+    "source_id": "MESH:D011657",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0004802",
+    "direct_graph_key_present": true,
+    "local_name": "pulmonary eosinophilia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0004802"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0004802"
+    ]
+  },
+  {
+    "source_id": "MESH:D011778",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0019186",
+    "direct_graph_key_present": true,
+    "local_name": "Q fever",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0019186"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0019186"
+    ]
+  },
+  {
+    "source_id": "MESH:D012061",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0019633",
+    "direct_graph_key_present": true,
+    "local_name": "relapsing fever",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0019633"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0019633"
+    ]
+  },
+  {
+    "source_id": "MESH:D012223",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0006004",
+    "direct_graph_key_present": true,
+    "local_name": "vasomotor rhinitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0006004"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0006004"
+    ]
+  },
+  {
+    "source_id": "MESH:D012338",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MESH:D012338",
+    "direct_graph_key_present": true,
+    "local_name": "RNA, Ribosomal, 23S",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MESH:D012338"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MESH:D012338"
+    ]
+  },
+  {
+    "source_id": "MESH:D012512",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0012817",
+    "direct_graph_key_present": true,
+    "local_name": "Ewing sarcoma",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0012817"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0012817"
+    ]
+  },
+  {
+    "source_id": "MESH:D012559",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005090",
+    "direct_graph_key_present": true,
+    "local_name": "schizophrenia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005090"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005090"
+    ]
+  },
+  {
+    "source_id": "MESH:D012612",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0019365",
+    "direct_graph_key_present": true,
+    "local_name": "scrub typhus",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0019365"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0019365"
+    ]
+  },
+  {
+    "source_id": "MESH:D012628",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0006608",
+    "direct_graph_key_present": true,
+    "local_name": "seborrheic dermatitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0006608"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0006608"
+    ]
+  },
+  {
+    "source_id": "MESH:D012701",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:28790",
+    "direct_graph_key_present": true,
+    "local_name": "Serotonin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:28790"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:28790"
+    ]
+  },
+  {
+    "source_id": "MESH:D013167",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005306",
+    "direct_graph_key_present": true,
+    "local_name": "ankylosing spondylitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005306"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005306"
+    ]
+  },
+  {
+    "source_id": "MESH:D013203",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0024313",
+    "direct_graph_key_present": true,
+    "local_name": "staphylococcal infection",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0024313"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0024313"
+    ]
+  },
+  {
+    "source_id": "MESH:D013207",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "UMLS:C0038166",
+    "direct_graph_key_present": true,
+    "local_name": "Staphylococcal Skin Infections",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0038166"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0038166"
+    ]
+  },
+  {
+    "source_id": "MESH:D013290",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0021680",
+    "direct_graph_key_present": true,
+    "local_name": "streptococcal infection",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0021680"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0021680"
+    ]
+  },
+  {
+    "source_id": "MESH:D013345",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005099",
+    "direct_graph_key_present": true,
+    "local_name": "subarachnoid hemorrhage",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005099"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005099"
+    ]
+  },
+  {
+    "source_id": "MESH:D014008",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005984",
+    "direct_graph_key_present": true,
+    "local_name": "tinea pedis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005984"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005984"
+    ]
+  },
+  {
+    "source_id": "MESH:D014355",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0001444",
+    "direct_graph_key_present": true,
+    "local_name": "Chagas disease",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001444"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001444"
+    ]
+  },
+  {
+    "source_id": "MESH:D014527",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:17775",
+    "direct_graph_key_present": true,
+    "local_name": "Uric acid",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:17775"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:17775"
+    ]
+  },
+  {
+    "source_id": "MESH:D014552",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0100338",
+    "direct_graph_key_present": true,
+    "local_name": "urinary tract infection",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0100338"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0100338"
+    ]
+  },
+  {
+    "source_id": "MESH:D014581",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005492",
+    "direct_graph_key_present": true,
+    "local_name": "urticaria",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005492"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005492"
+    ]
+  },
+  {
+    "source_id": "MESH:D015289",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "CHEBI:25029",
+    "direct_graph_key_present": true,
+    "local_name": "leukotriene",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "CHEBI:25029"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "CHEBI:25029"
+    ]
+  },
+  {
+    "source_id": "MESH:D015535",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0011849",
+    "direct_graph_key_present": true,
+    "local_name": "psoriatic arthritis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0011849"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0011849"
+    ]
+  },
+  {
+    "source_id": "MESH:D015863",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0004773",
+    "direct_graph_key_present": true,
+    "local_name": "iridocyclitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0004773"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0004773"
+    ]
+  },
+  {
+    "source_id": "MESH:D016460",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0006554",
+    "direct_graph_key_present": true,
+    "local_name": "granuloma annulare",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0006554"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0006554"
+    ]
+  },
+  {
+    "source_id": "MESH:D017192",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0024295",
+    "direct_graph_key_present": true,
+    "local_name": "skin disease caused by bacterial infection",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0024295"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0024295"
+    ]
+  },
+  {
+    "source_id": "MESH:D017229",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005746",
+    "direct_graph_key_present": true,
+    "local_name": "enterobiasis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005746"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005746"
+    ]
+  },
+  {
+    "source_id": "MESH:D018168",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UMLS:C0140278",
+    "direct_graph_key_present": true,
+    "local_name": "Retinoic Acid Receptor",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0140278"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0140278"
+    ]
+  },
+  {
+    "source_id": "MESH:D018410",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0004652",
+    "direct_graph_key_present": true,
+    "local_name": "bacterial pneumonia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0004652"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0004652"
+    ]
+  },
+  {
+    "source_id": "MESH:D018781",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0012228",
+    "direct_graph_key_present": true,
+    "local_name": "Tension-type headache",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0012228"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0012228"
+    ]
+  },
+  {
+    "source_id": "MESH:D018784",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "UMLS:C0243001",
+    "direct_graph_key_present": true,
+    "local_name": "Abdominal Abscess",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0243001"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0243001"
+    ]
+  },
+  {
+    "source_id": "MESH:D019698",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0005354",
+    "direct_graph_key_present": true,
+    "local_name": "chronic hepatitis C virus infection",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0005354"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0005354"
+    ]
+  },
+  {
+    "source_id": "MESH:D020019",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "UMLS:C0338437",
+    "direct_graph_key_present": true,
+    "local_name": "Neurocysticercosis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C0338437"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C0338437"
+    ]
+  },
+  {
+    "source_id": "MESH:D033461",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "HP:0002149",
+    "direct_graph_key_present": true,
+    "local_name": "Hyperuricemia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "HP:0002149"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "HP:0002149"
+    ]
+  },
+  {
+    "source_id": "MESH:D054368",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "MESH:D054368",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "MESH:D056587",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0016168",
+    "direct_graph_key_present": true,
+    "local_name": "cryopyrin-associated periodic syndrome",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0016168"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0016168"
+    ]
+  },
+  {
+    "source_id": "MESH:D059268",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "MONDO:0001410",
+    "direct_graph_key_present": true,
+    "local_name": "postmenopausal atrophic vaginitis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0001410"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0001410"
+    ]
+  },
+  {
+    "source_id": "MESH:D059413",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "UMLS:C1112209",
+    "direct_graph_key_present": true,
+    "local_name": "Abdominal Infection",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UMLS:C1112209"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UMLS:C1112209"
+    ]
+  },
+  {
+    "source_id": "MESH:D065768",
+    "roles": "disease",
+    "normalized": true,
+    "effective_id": "MONDO:0016532",
+    "direct_graph_key_present": true,
+    "local_name": "Lennox-Gastaut syndrome",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "MONDO:0016532"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "MONDO:0016532"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:100942",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:100942",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "NCBITaxon:10298",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:10298",
+    "direct_graph_key_present": true,
+    "local_name": "Human alphaherpesvirus 1 (Herpes simplex virus type 1)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:10298"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:10298"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:10310",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:10310",
+    "direct_graph_key_present": true,
+    "local_name": "Human alphaherpesvirus 2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:10310"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:10310"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:11103",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "NCBITaxon:11103",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "NCBITaxon:1280",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:1280",
+    "direct_graph_key_present": true,
+    "local_name": "Staphylococcus aureus",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:1280"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:1280"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:1313",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:1313",
+    "direct_graph_key_present": true,
+    "local_name": "Streptococcus pneumoniae",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:1313"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:1313"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:1314",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:1314",
+    "direct_graph_key_present": true,
+    "local_name": "Streptococcus pyogenes",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:1314"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:1314"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:138",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:138",
+    "direct_graph_key_present": true,
+    "local_name": "Borrelia (Relapsing Fever Borrelia)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:138"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:138"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:1392",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:1392",
+    "direct_graph_key_present": true,
+    "local_name": "Bacillus anthracis (anthrax bacterium)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:1392"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:1392"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:1747",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:1747",
+    "direct_graph_key_present": true,
+    "local_name": "Cutibacterium acnes",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:1747"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:1747"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:2",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:2",
+    "direct_graph_key_present": true,
+    "local_name": "Bacteria (bacteria)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:2"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:2"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:2104",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:2104",
+    "direct_graph_key_present": true,
+    "local_name": "Mycoplasmoides pneumoniae (Filterable agent of primary atypical pneumonia)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:2104"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:2104"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:237561",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:237561",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "NCBITaxon:38301",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:38301",
+    "direct_graph_key_present": true,
+    "local_name": "Corynebacterium minutissimum",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:38301"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:38301"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:51028",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:51028",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "NCBITaxon:55193",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:55193",
+    "direct_graph_key_present": true,
+    "local_name": "Malassezia",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:55193"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:55193"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:5551",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:5551",
+    "direct_graph_key_present": true,
+    "local_name": "Trichophyton rubrum",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:5551"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:5551"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:562",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:562",
+    "direct_graph_key_present": true,
+    "local_name": "Escherichia coli (E. coli)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:562"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:562"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:5693",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:5693",
+    "direct_graph_key_present": true,
+    "local_name": "Trypanosoma cruzi",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:5693"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:5693"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:6204",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:6204",
+    "direct_graph_key_present": true,
+    "local_name": "Taenia solium (pork tapeworm)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:6204"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:6204"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:623",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:623",
+    "direct_graph_key_present": true,
+    "local_name": "Shigella flexneri",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:623"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:623"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:632",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:632",
+    "direct_graph_key_present": true,
+    "local_name": "Yersinia pestis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:632"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:632"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:777",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:777",
+    "direct_graph_key_present": true,
+    "local_name": "Coxiella burnetii",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:777"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:777"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:784",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:784",
+    "direct_graph_key_present": true,
+    "local_name": "Orientia tsutsugamushi",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:784"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:784"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:813",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:813",
+    "direct_graph_key_present": true,
+    "local_name": "Chlamydia trachomatis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:813"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:813"
+    ]
+  },
+  {
+    "source_id": "NCBITaxon:83554",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBITaxon:83554",
+    "direct_graph_key_present": true,
+    "local_name": "Chlamydia psittaci",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBITaxon:83554"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBITaxon:83554"
+    ]
+  },
+  {
+    "source_id": "PFAM:PF00809",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "PFAM:PF00809",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "PFAM:PF06512",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "PFAM:PF06512",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "PFAM:PF11590",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "PFAM:PF11590",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "PR:000028799",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "PR:000028799",
+    "direct_graph_key_present": true,
+    "local_name": "tubulin",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "PR:000028799"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "PR:000028799"
+    ]
+  },
+  {
+    "source_id": "REACT:R-HSA-109704",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "REACT:R-HSA-109704",
+    "direct_graph_key_present": true,
+    "local_name": "PI3K Cascade (Homo sapiens)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "REACT:R-HSA-109704"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "REACT:R-HSA-109704"
+    ]
+  },
+  {
+    "source_id": "REACT:R-HSA-181438",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "REACT:R-HSA-181438",
+    "direct_graph_key_present": true,
+    "local_name": "Toll Like Receptor 2 (TLR2) Cascade (Homo sapiens)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "REACT:R-HSA-181438"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "REACT:R-HSA-181438"
+    ]
+  },
+  {
+    "source_id": "REACT:R-HSA-2162123",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "REACT:R-HSA-2162123",
+    "direct_graph_key_present": true,
+    "local_name": "Synthesis of Prostaglandins (PG) and Thromboxanes (TX) (Homo sapiens)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "REACT:R-HSA-2162123"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "REACT:R-HSA-2162123"
+    ]
+  },
+  {
+    "source_id": "REACT:R-HSA-432040",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "GO:0003091",
+    "direct_graph_key_present": true,
+    "local_name": "renal water homeostasis",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "GO:0003091"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "GO:0003091"
+    ]
+  },
+  {
+    "source_id": "REACT:R-HSA-5673001",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "REACT:R-HSA-5673001",
+    "direct_graph_key_present": true,
+    "local_name": "RAF/MAP kinase cascade (Homo sapiens)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "REACT:R-HSA-5673001"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "REACT:R-HSA-5673001"
+    ]
+  },
+  {
+    "source_id": "REACT:R-HSA-75893",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "REACT:R-HSA-75893",
+    "direct_graph_key_present": true,
+    "local_name": "TNF signaling (Homo sapiens)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "REACT:R-HSA-75893"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "REACT:R-HSA-75893"
+    ]
+  },
+  {
+    "source_id": "UBERON:0000054",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UBERON:0000054",
+    "direct_graph_key_present": true,
+    "local_name": "macula",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UBERON:0000054"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UBERON:0000054"
+    ]
+  },
+  {
+    "source_id": "UBERON:0001796",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UBERON:0001796",
+    "direct_graph_key_present": true,
+    "local_name": "aqueous humor of eyeball",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UBERON:0001796"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UBERON:0001796"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:B3CTE7",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:B3CTE7",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:B5RLS3",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:B5RLS3",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:B5RMG4",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:B5RMG4",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P00390",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:2936",
+    "direct_graph_key_present": true,
+    "local_name": "GSR",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:2936"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:2936"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P00533",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:1956",
+    "direct_graph_key_present": true,
+    "local_name": "EGFR",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:1956"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:1956"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P01375",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:7124",
+    "direct_graph_key_present": true,
+    "local_name": "TNF",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:7124"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:7124"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P01584",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3553",
+    "direct_graph_key_present": true,
+    "local_name": "IL1B",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3553"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3553"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P03200",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3783713",
+    "direct_graph_key_present": true,
+    "local_name": "BLLF1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3783713"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3783713"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P03372",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:2099",
+    "direct_graph_key_present": true,
+    "local_name": "ESR1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:2099"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:2099"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P04035",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3156",
+    "direct_graph_key_present": true,
+    "local_name": "HMGCR",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3156"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3156"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P04083",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:301",
+    "direct_graph_key_present": true,
+    "local_name": "ANXA1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:301"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:301"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P04150",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:2908",
+    "direct_graph_key_present": true,
+    "local_name": "NR3C1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:2908"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:2908"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P07550",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:154",
+    "direct_graph_key_present": true,
+    "local_name": "ADRB2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:154"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:154"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P07949",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:5979",
+    "direct_graph_key_present": true,
+    "local_name": "RET",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:5979"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:5979"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P08235",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:4306",
+    "direct_graph_key_present": true,
+    "local_name": "NR3C2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:4306"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:4306"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P08588",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:153",
+    "direct_graph_key_present": true,
+    "local_name": "ADRB1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:153"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:153"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P09917",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:240",
+    "direct_graph_key_present": true,
+    "local_name": "ALOX5",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:240"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:240"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P0AD65",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P0AD65",
+    "direct_graph_key_present": true,
+    "local_name": "MRDA_ECOLI Peptidoglycan D,D-transpeptidase MrdA (sprot)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UniProtKB:P0AD65"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UniProtKB:P0AD65"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P0AES4",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P0AES4",
+    "direct_graph_key_present": true,
+    "local_name": "GYRA_ECOLI DNA gyrase subunit A (sprot)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UniProtKB:P0AES4"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UniProtKB:P0AES4"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P0AES5",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P0AES5",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P0AFI2",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P0AFI2",
+    "direct_graph_key_present": true,
+    "local_name": "PARC_ECOLI DNA topoisomerase 4 subunit A (sprot)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UniProtKB:P0AFI2"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UniProtKB:P0AFI2"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P0AFI4",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P0AFI4",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P0DG02",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:69900861",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P0DG06",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P0DG06",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P10275",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:367",
+    "direct_graph_key_present": true,
+    "local_name": "AR",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:367"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:367"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P10613",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3641571",
+    "direct_graph_key_present": true,
+    "local_name": "ERG11",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3641571"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3641571"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P10721",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3815",
+    "direct_graph_key_present": true,
+    "local_name": "KIT",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3815"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3815"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P13423",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:45025512",
+    "direct_graph_key_present": true,
+    "local_name": "pagA",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:45025512"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:45025512"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P13612",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3676",
+    "direct_graph_key_present": true,
+    "local_name": "ITGA4",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3676"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3676"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P14416",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:1813",
+    "direct_graph_key_present": true,
+    "local_name": "DRD2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:1813"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:1813"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P14679",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:7299",
+    "direct_graph_key_present": true,
+    "local_name": "TYR",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:7299"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:7299"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P16234",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:5156",
+    "direct_graph_key_present": true,
+    "local_name": "PDGFRA",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:5156"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:5156"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P21397",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:4128",
+    "direct_graph_key_present": true,
+    "local_name": "MAOA",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:4128"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:4128"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P22446",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P22446",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P23219",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:5742",
+    "direct_graph_key_present": true,
+    "local_name": "PTGS1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:5742"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:5742"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P23921",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:6240",
+    "direct_graph_key_present": true,
+    "local_name": "RRM1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:6240"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:6240"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P25100",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:146",
+    "direct_graph_key_present": true,
+    "local_name": "ADRA1D",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:146"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:146"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P25105",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:5724",
+    "direct_graph_key_present": true,
+    "local_name": "PTAFR",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:5724"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:5724"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P26010",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3695",
+    "direct_graph_key_present": true,
+    "local_name": "ITGB7",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3695"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3695"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P28223",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3356",
+    "direct_graph_key_present": true,
+    "local_name": "HTR2A",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3356"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3356"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P30518",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:554",
+    "direct_graph_key_present": true,
+    "local_name": "AVPR2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:554"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:554"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P35354",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:5743",
+    "direct_graph_key_present": true,
+    "local_name": "PTGS2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:5743"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:5743"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P35367",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3269",
+    "direct_graph_key_present": true,
+    "local_name": "HRH1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3269"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3269"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P35462",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:1814",
+    "direct_graph_key_present": true,
+    "local_name": "DRD3",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:1814"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:1814"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P46775",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:66608889",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P68790",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P68790",
+    "direct_graph_key_present": true,
+    "local_name": "EFG_STAAU Elongation factor G (sprot)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UniProtKB:P68790"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UniProtKB:P68790"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P72524",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P72524",
+    "direct_graph_key_present": true,
+    "local_name": "GYRA_STRPN DNA gyrase subunit A (sprot)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UniProtKB:P72524"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UniProtKB:P72524"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P72525",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P72525",
+    "direct_graph_key_present": true,
+    "local_name": "PARC_STRPN DNA topoisomerase 4 subunit A (sprot)",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "UniProtKB:P72525"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "UniProtKB:P72525"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:P75179",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P75179",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P75352",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P75352",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:P87764",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:P87764",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:Q03431",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:5745",
+    "direct_graph_key_present": true,
+    "local_name": "PTH1R",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:5745"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:5745"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q13477",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:8174",
+    "direct_graph_key_present": true,
+    "local_name": "MADCAM1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:8174"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:8174"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q13621",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:6557",
+    "direct_graph_key_present": true,
+    "local_name": "SLC12A1",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:6557"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:6557"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q15185",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:10728",
+    "direct_graph_key_present": true,
+    "local_name": "PTGES3",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:10728"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:10728"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q2FYS4",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3920058",
+    "direct_graph_key_present": true,
+    "local_name": "SAOUHSC_01352",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3920058"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3920058"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q2G2Q0",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3919179",
+    "direct_graph_key_present": true,
+    "local_name": "SAOUHSC_00006",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3919179"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3919179"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q4U2R8",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:9356",
+    "direct_graph_key_present": true,
+    "local_name": "SLC22A6",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:9356"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:9356"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q8DR59",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:Q8DR59",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:Q8TCC7",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:9376",
+    "direct_graph_key_present": true,
+    "local_name": "SLC22A8",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:9376"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:9376"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q8ZB62",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "UniProtKB:Q8ZB62",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  },
+  {
+    "source_id": "UniProtKB:Q8ZJ88",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:97454255",
+    "direct_graph_key_present": true,
+    "local_name": "rpsD",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:97454255"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:97454255"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q92731",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:2100",
+    "direct_graph_key_present": true,
+    "local_name": "ESR2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:2100"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:2100"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q92769",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:3066",
+    "direct_graph_key_present": true,
+    "local_name": "HDAC2",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:3066"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:3066"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:Q9NSA0",
+    "roles": "intermediate",
+    "normalized": true,
+    "effective_id": "NCBIGene:55867",
+    "direct_graph_key_present": true,
+    "local_name": "SLC22A11",
+    "ci_properties_populated": true,
+    "ci_name_categories_agree_with_local": true,
+    "preferred_id_graph_alias_candidates": [
+      "NCBIGene:55867"
+    ],
+    "any_saved_normalizer_identifier_candidates": [
+      "NCBIGene:55867"
+    ]
+  },
+  {
+    "source_id": "UniProtKB:S7JCG1",
+    "roles": "intermediate",
+    "normalized": false,
+    "effective_id": "UniProtKB:S7JCG1",
+    "direct_graph_key_present": false,
+    "local_name": "",
+    "ci_properties_populated": false,
+    "ci_name_categories_agree_with_local": false,
+    "preferred_id_graph_alias_candidates": [],
+    "any_saved_normalizer_identifier_candidates": []
+  }
+]

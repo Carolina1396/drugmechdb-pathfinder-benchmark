@@ -1,0 +1,3192 @@
+[
+  {
+    "subject": "CHEBI:100241",
+    "object": "GO:0006260",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:100241",
+    "object": "MONDO:0004652",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:100241",
+    "object": "NCBITaxon:562",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:located_in"
+    ]
+  },
+  {
+    "subject": "CHEBI:100241",
+    "object": "UMLS:C1112209",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:100241",
+    "object": "UniProtKB:P0AES4",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:100246",
+    "object": "MONDO:0001517",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:10119",
+    "object": "HP:0000738",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:10119",
+    "object": "MONDO:0005090",
+    "edge_count": 10,
+    "predicates": [
+      "biolink:affects",
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:10119",
+    "object": "NCBIGene:1813",
+    "edge_count": 12,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:10119",
+    "object": "NCBIGene:3356",
+    "edge_count": 11,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:133011",
+    "object": "GO:0006412",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:133011",
+    "object": "MONDO:0019633",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:133833",
+    "object": "MONDO:0001444",
+    "edge_count": 10,
+    "predicates": [
+      "biolink:affects",
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:135590",
+    "object": "HP:0033050",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:135590",
+    "object": "MONDO:0002258",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:in_clinical_trials_for"
+    ]
+  },
+  {
+    "subject": "CHEBI:135673",
+    "object": "MONDO:0005492",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:135673",
+    "object": "NCBIGene:3269",
+    "edge_count": 9,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:135673",
+    "object": "NCBIGene:5724",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16113",
+    "object": "GO:0006695",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:associated_with",
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:16113",
+    "object": "HP:0003124",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:affects",
+      "biolink:causes",
+      "biolink:correlated_with",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:16113",
+    "object": "MONDO:0007759",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "CHEBI:16113",
+    "object": "NCBIGene:3156",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:16469",
+    "object": "GO:0043627",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16469",
+    "object": "MONDO:0011438",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:16469",
+    "object": "NCBIGene:2099",
+    "edge_count": 110,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16469",
+    "object": "NCBIGene:2100",
+    "edge_count": 58,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16664",
+    "object": "UMLS:C0338437",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:correlated_with",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:16914",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16914",
+    "object": "HP:0012531",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:has_side_effect",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:16914",
+    "object": "NCBIGene:5742",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16914",
+    "object": "NCBIGene:5743",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:16962",
+    "object": "MONDO:0003085",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:16991",
+    "object": "GO:0006260",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:16991",
+    "object": "MONDO:0001444",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "CHEBI:16991",
+    "object": "MONDO:0012817",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "CHEBI:17154",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:17154",
+    "object": "MONDO:0011438",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:related_to",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:17154",
+    "object": "REACT:R-HSA-181438",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:17347",
+    "object": "GO:0030521",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:17347",
+    "object": "HP:0000823",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:17347",
+    "object": "MONDO:0002146",
+    "edge_count": 10,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:in_clinical_trials_for",
+      "biolink:related_to",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:17347",
+    "object": "MONDO:0009047",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:contributes_to",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:17347",
+    "object": "NCBIGene:367",
+    "edge_count": 37,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:17347",
+    "object": "UMLS:C0023607",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:17594",
+    "object": "CHEBI:25179",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:17594",
+    "object": "GO:0042438",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:17594",
+    "object": "MONDO:0000736",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:17594",
+    "object": "NCBIGene:7299",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:17775",
+    "object": "HP:0002149",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:affects",
+      "biolink:causes",
+      "biolink:correlated_with",
+      "biolink:in_clinical_trials_for",
+      "biolink:predisposes_to_condition",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:17775",
+    "object": "NCBIGene:9356",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:17775",
+    "object": "NCBIGene:9376",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:18243",
+    "object": "MONDO:0005090",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:affects",
+      "biolink:causes",
+      "biolink:correlated_with",
+      "biolink:predisposes_to_condition",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:18243",
+    "object": "NCBIGene:1813",
+    "edge_count": 27,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:18295",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:18295",
+    "object": "MONDO:0005642",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:contributes_to",
+      "biolink:correlated_with",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:18295",
+    "object": "MONDO:0006004",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:18295",
+    "object": "NCBIGene:3269",
+    "edge_count": 26,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:190509",
+    "object": "MONDO:1010128",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:190509",
+    "object": "UniProtKB:P0AD65",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:194135",
+    "object": "MONDO:0004652",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:194135",
+    "object": "MONDO:0004795",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:194135",
+    "object": "NCBITaxon:2",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:located_in"
+    ]
+  },
+  {
+    "subject": "CHEBI:23044",
+    "object": "CHEBI:28838",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:coexists_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:23044",
+    "object": "GO:0016209",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:231426",
+    "object": "MONDO:0006802",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:231426",
+    "object": "NCBIGene:554",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:23765",
+    "object": "MONDO:0005867",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:2453",
+    "object": "MONDO:0043653",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:2453",
+    "object": "NCBITaxon:10298",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:25029",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:25029",
+    "object": "NCBIGene:240",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:25179",
+    "object": "GO:0042438",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:25179",
+    "object": "MONDO:0000736",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:contributes_to"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "CHEBI:5855",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "GO:0001516",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "HP:0012531",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:affects",
+      "biolink:causes",
+      "biolink:predisposes_to_condition",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "MONDO:0003085",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:contributes_to"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "MONDO:0008383",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:contributes_to",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "NCBIGene:5742",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:26333",
+    "object": "NCBIGene:5743",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:affects",
+      "biolink:derives_from",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:27584",
+    "object": "MONDO:0018479",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:contributes_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:27584",
+    "object": "NCBIGene:4306",
+    "edge_count": 22,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:27902",
+    "object": "GO:0006412",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:27902",
+    "object": "MONDO:0019186",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:28177",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:28177",
+    "object": "MONDO:0001358",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:28177",
+    "object": "NCBIGene:3066",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:28790",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:28790",
+    "object": "MONDO:0005090",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:affects",
+      "biolink:causes",
+      "biolink:related_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:28790",
+    "object": "NCBIGene:3356",
+    "edge_count": 18,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:28790",
+    "object": "NCBIGene:4128",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:28838",
+    "object": "CHEBI:23044",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:28838",
+    "object": "HP:0025610",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:29013",
+    "object": "GO:0006412",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:29013",
+    "object": "MONDO:0005888",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:29013",
+    "object": "MONDO:0005970",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:29013",
+    "object": "MONDO:0019365",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:29013",
+    "object": "UniProtKB:P68790",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:2904",
+    "object": "GO:0042310",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:2904",
+    "object": "MONDO:0005068",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:2904",
+    "object": "NCBIGene:153",
+    "edge_count": 21,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:2946",
+    "object": "HP:0000989",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:2946",
+    "object": "NCBIGene:3269",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:29688",
+    "object": "MONDO:0005867",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:30742",
+    "object": "GO:0030421",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:30742",
+    "object": "MONDO:0002203",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:31000",
+    "object": "MONDO:0043653",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:31413",
+    "object": "MONDO:0016532",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:31663",
+    "object": "MONDO:0002406",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect"
+    ]
+  },
+  {
+    "subject": "CHEBI:31663",
+    "object": "MONDO:0006547",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:31663",
+    "object": "MONDO:0006554",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:31663",
+    "object": "NCBIGene:2908",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:31891",
+    "object": "MONDO:0010811",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:31891",
+    "object": "NCBIGene:146",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:32020",
+    "object": "MONDO:0007759",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:32020",
+    "object": "NCBIGene:3156",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:32221",
+    "object": "MONDO:0008383",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:32221",
+    "object": "NCBIGene:5742",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:32221",
+    "object": "NCBIGene:5743",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:3423",
+    "object": "GO:0008219",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:3423",
+    "object": "GO:0034599",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:3423",
+    "object": "MONDO:0001657",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3423",
+    "object": "MONDO:0009693",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3423",
+    "object": "MONDO:0021042",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3423",
+    "object": "NCBIGene:2936",
+    "edge_count": 12,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:34825",
+    "object": "MONDO:0005984",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:3499",
+    "object": "MONDO:0000918",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:3534",
+    "object": "MONDO:0024313",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:in_clinical_trials_for"
+    ]
+  },
+  {
+    "subject": "CHEBI:3558",
+    "object": "CHEBI:16113",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:3558",
+    "object": "HP:0003124",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3558",
+    "object": "MONDO:0007759",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:3558",
+    "object": "NCBIGene:3156",
+    "edge_count": 11,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:36047",
+    "object": "MONDO:0011438",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3619",
+    "object": "MONDO:0011918",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3619",
+    "object": "MONDO:0013600",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:3738",
+    "object": "MONDO:0006004",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:3738",
+    "object": "NCBIGene:3269",
+    "edge_count": 12,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:42355",
+    "object": "GO:0006412",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:42355",
+    "object": "MESH:D012338",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:42355",
+    "object": "MONDO:0002885",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:44423",
+    "object": "MONDO:0005586",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:44423",
+    "object": "NCBIGene:6240",
+    "edge_count": 9,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:4527",
+    "object": "CHEBI:25029",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:4527",
+    "object": "GO:0019369",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:4527",
+    "object": "MONDO:0016566",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:4527",
+    "object": "NCBIGene:240",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:4527",
+    "object": "NCBIGene:5742",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:45979",
+    "object": "MONDO:0005746",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:46195",
+    "object": "CHEBI:26333",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:46195",
+    "object": "GO:0001516",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:disrupts"
+    ]
+  },
+  {
+    "subject": "CHEBI:46195",
+    "object": "HP:0012228",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:46195",
+    "object": "NCBIGene:5742",
+    "edge_count": 18,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:46195",
+    "object": "NCBIGene:5743",
+    "edge_count": 21,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:50114",
+    "object": "MONDO:0001410",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:50114",
+    "object": "NCBIGene:2099",
+    "edge_count": 10,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:50694",
+    "object": "MONDO:0003781",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:contributes_to",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:50694",
+    "object": "MONDO:0019095",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:50885",
+    "object": "MONDO:0018479",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:50885",
+    "object": "NCBIGene:4306",
+    "edge_count": 13,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:5120",
+    "object": "MONDO:0009047",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:5120",
+    "object": "NCBIGene:367",
+    "edge_count": 12,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:5280",
+    "object": "MONDO:0006668",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:5613",
+    "object": "MONDO:0002420",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:correlated_with",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:5613",
+    "object": "MONDO:0007661",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:correlated_with",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:5613",
+    "object": "NCBIGene:1813",
+    "edge_count": 32,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:5855",
+    "object": "CHEBI:26333",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:5855",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:5855",
+    "object": "HP:0012531",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:correlated_with",
+      "biolink:disrupts",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:5855",
+    "object": "NCBIGene:5742",
+    "edge_count": 18,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:5855",
+    "object": "NCBIGene:5743",
+    "edge_count": 26,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:59788",
+    "object": "MONDO:0006004",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:59788",
+    "object": "NCBIGene:3269",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:63587",
+    "object": "MONDO:0005060",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:63611",
+    "object": "MONDO:0006668",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:63611",
+    "object": "UMLS:C0243001",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:63845",
+    "object": "MONDO:0004773",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:63845",
+    "object": "MONDO:0006608",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:6757",
+    "object": "MONDO:0005384",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:6780",
+    "object": "MONDO:0005090",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:6780",
+    "object": "NCBIGene:1813",
+    "edge_count": 10,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:6820",
+    "object": "MONDO:0005642",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:6820",
+    "object": "NCBIGene:3269",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:6824",
+    "object": "CHEBI:16842",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:6824",
+    "object": "MONDO:0100338",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:6897",
+    "object": "MONDO:0005338",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:6897",
+    "object": "NCBIGene:153",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:6897",
+    "object": "NCBIGene:154",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:70735",
+    "object": "MONDO:0005090",
+    "edge_count": 9,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:70735",
+    "object": "MONDO:0005485",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:in_clinical_trials_for"
+    ]
+  },
+  {
+    "subject": "CHEBI:70735",
+    "object": "NCBIGene:1813",
+    "edge_count": 12,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:70735",
+    "object": "NCBIGene:3356",
+    "edge_count": 13,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:71023",
+    "object": "MONDO:0005642",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:71023",
+    "object": "NCBIGene:3269",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:73275",
+    "object": "MONDO:0001196",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:73275",
+    "object": "MONDO:0001410",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:73275",
+    "object": "NCBIGene:2099",
+    "edge_count": 10,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:75179",
+    "object": "MONDO:0005401",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:in_clinical_trials_for"
+    ]
+  },
+  {
+    "subject": "CHEBI:7575",
+    "object": "GO:0008217",
+    "edge_count": 4,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:7575",
+    "object": "MONDO:0005099",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:77776",
+    "object": "MONDO:0005984",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:8005",
+    "object": "NCBITaxon:1280",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:located_in"
+    ]
+  },
+  {
+    "subject": "CHEBI:8065",
+    "object": "MONDO:0005642",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:8065",
+    "object": "NCBIGene:3269",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:84116",
+    "object": "MONDO:0005642",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "CHEBI:84116",
+    "object": "NCBIGene:3269",
+    "edge_count": 13,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:8426",
+    "object": "HP:0002149",
+    "edge_count": 7,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:8426",
+    "object": "NCBIGene:55867",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:8426",
+    "object": "NCBIGene:9356",
+    "edge_count": 11,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:8426",
+    "object": "NCBIGene:9376",
+    "edge_count": 14,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:85182",
+    "object": "MONDO:0005354",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:85994",
+    "object": "GO:0008283",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "CHEBI:85994",
+    "object": "MONDO:0005086",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:85994",
+    "object": "NCBIGene:3815",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:85994",
+    "object": "NCBIGene:5156",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:85994",
+    "object": "NCBIGene:5979",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9352",
+    "object": "CHEBI:26333",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9352",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9352",
+    "object": "MONDO:0005306",
+    "edge_count": 5,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:9352",
+    "object": "NCBIGene:5742",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9352",
+    "object": "NCBIGene:5743",
+    "edge_count": 14,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9637",
+    "object": "HP:0000969",
+    "edge_count": 8,
+    "predicates": [
+      "biolink:applied_to_treat",
+      "biolink:has_side_effect",
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "CHEBI:9637",
+    "object": "NCBIGene:6557",
+    "edge_count": 11,
+    "predicates": [
+      "biolink:affects",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9763",
+    "object": "GO:0006260",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "CHEBI:9763",
+    "object": "MONDO:0005970",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats"
+    ]
+  },
+  {
+    "subject": "GO:0006954",
+    "object": "MONDO:0005101",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:genetic_association"
+    ]
+  },
+  {
+    "subject": "GO:0006954",
+    "object": "MONDO:0008383",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:genetic_association"
+    ]
+  },
+  {
+    "subject": "GO:0030421",
+    "object": "MONDO:0002203",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "GO:0051301",
+    "object": "NCBITaxon:1280",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:occurs_in"
+    ]
+  },
+  {
+    "subject": "GO:0072676",
+    "object": "MONDO:0005101",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:genetic_association"
+    ]
+  },
+  {
+    "subject": "HP:0000738",
+    "object": "MONDO:0005090",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0000741",
+    "object": "MONDO:0005090",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0000989",
+    "object": "MONDO:0002406",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:coexists_with",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "HP:0003124",
+    "object": "GO:0006695",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "HP:0007906",
+    "object": "MONDO:0005338",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:coexists_with",
+      "biolink:predisposes_to_condition"
+    ]
+  },
+  {
+    "subject": "HP:0012154",
+    "object": "MONDO:0005090",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0012531",
+    "object": "HP:0033050",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0025249",
+    "object": "MONDO:0011438",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0030213",
+    "object": "MONDO:0005090",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0033050",
+    "object": "HP:0012531",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "HP:0100543",
+    "object": "MONDO:0005090",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:coexists_with",
+      "biolink:predisposes_to_condition"
+    ]
+  },
+  {
+    "subject": "MONDO:0000918",
+    "object": "NCBITaxon:813",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "MONDO:0002203",
+    "object": "GO:0030421",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:manifestation_of"
+    ]
+  },
+  {
+    "subject": "MONDO:0002258",
+    "object": "HP:0033050",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "MONDO:0002406",
+    "object": "HP:0000989",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "MONDO:0002406",
+    "object": "MONDO:0006547",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "MONDO:0002420",
+    "object": "MONDO:0007661",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "MONDO:0005090",
+    "object": "HP:0000738",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with",
+      "biolink:has_phenotype"
+    ]
+  },
+  {
+    "subject": "MONDO:0005090",
+    "object": "HP:0012154",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "MONDO:0005090",
+    "object": "HP:0100543",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "MONDO:0005090",
+    "object": "MONDO:0005485",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with",
+      "biolink:manifestation_of"
+    ]
+  },
+  {
+    "subject": "MONDO:0005101",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:genetic_association"
+    ]
+  },
+  {
+    "subject": "MONDO:0005101",
+    "object": "GO:0072676",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:genetic_association"
+    ]
+  },
+  {
+    "subject": "MONDO:0005485",
+    "object": "MONDO:0005090",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "MONDO:0005867",
+    "object": "NCBITaxon:2104",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:occurs_in"
+    ]
+  },
+  {
+    "subject": "MONDO:0007661",
+    "object": "MONDO:0002420",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "MONDO:0008383",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:genetic_association"
+    ]
+  },
+  {
+    "subject": "MONDO:0008383",
+    "object": "NCBIGene:5743",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:condition_associated_with_gene"
+    ]
+  },
+  {
+    "subject": "MONDO:0009047",
+    "object": "GO:0007283",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "MONDO:0011438",
+    "object": "HP:0025249",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "MONDO:0011438",
+    "object": "NCBITaxon:1747",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "MONDO:0013600",
+    "object": "MONDO:0011918",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:predisposes_to_condition"
+    ]
+  },
+  {
+    "subject": "MONDO:0019186",
+    "object": "NCBITaxon:777",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "MONDO:0019633",
+    "object": "NCBITaxon:138",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:occurs_in"
+    ]
+  },
+  {
+    "subject": "MONDO:0024313",
+    "object": "NCBITaxon:1280",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "MONDO:0100338",
+    "object": "NCBITaxon:2",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:occurs_in",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:10728",
+    "object": "GO:0001516",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:153",
+    "object": "CHEBI:2904",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects_sensitivity_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:1813",
+    "object": "CHEBI:18243",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects_sensitivity_to",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:1813",
+    "object": "CHEBI:5613",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects_sensitivity_to",
+      "biolink:directly_physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:1813",
+    "object": "MONDO:0005090",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:predisposes_to_condition",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:1814",
+    "object": "GO:0001963",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:1956",
+    "object": "MONDO:0005233",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:associated_with",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:2099",
+    "object": "CHEBI:16469",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:affects_sensitivity_to",
+      "biolink:decreases_sensitivity_to",
+      "biolink:increases_sensitivity_to",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:2099",
+    "object": "CHEBI:50114",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:2099",
+    "object": "GO:0043627",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:2099",
+    "object": "MONDO:0011438",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:2100",
+    "object": "CHEBI:16469",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects_sensitivity_to",
+      "biolink:directly_physically_interacts_with",
+      "biolink:increases_sensitivity_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:240",
+    "object": "CHEBI:25029",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with",
+      "biolink:produces"
+    ]
+  },
+  {
+    "subject": "NCBIGene:2936",
+    "object": "GO:0034599",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:301",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3156",
+    "object": "CHEBI:16113",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3156",
+    "object": "GO:0006695",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:actively_involved_in",
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3269",
+    "object": "CHEBI:18295",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects_sensitivity_to",
+      "biolink:directly_physically_interacts_with",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3269",
+    "object": "GO:0004969",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:enables"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3269",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3356",
+    "object": "CHEBI:28790",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects_sensitivity_to",
+      "biolink:decreases_sensitivity_to",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3356",
+    "object": "MONDO:0005090",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:associated_with",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3553",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:367",
+    "object": "CHEBI:17347",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:affects_sensitivity_to",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:367",
+    "object": "GO:0007283",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:actively_involved_in",
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "NCBIGene:367",
+    "object": "GO:0030521",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:367",
+    "object": "HP:0000823",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:367",
+    "object": "MONDO:0009047",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3676",
+    "object": "NCBIGene:8174",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:physically_interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:3815",
+    "object": "MONDO:0005086",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:4128",
+    "object": "CHEBI:28790",
+    "edge_count": 9,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "NCBIGene:554",
+    "object": "GO:0070295",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5724",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5742",
+    "object": "CHEBI:46195",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:affects_sensitivity_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5742",
+    "object": "GO:0001516",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5743",
+    "object": "CHEBI:26333",
+    "edge_count": 6,
+    "predicates": [
+      "biolink:affects",
+      "biolink:interacts_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5743",
+    "object": "CHEBI:46195",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:decreases_sensitivity_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5743",
+    "object": "CHEBI:5855",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:increases_sensitivity_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5743",
+    "object": "GO:0001516",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5743",
+    "object": "HP:0012531",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5743",
+    "object": "MONDO:0008383",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:gene_associated_with_condition",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5745",
+    "object": "MONDO:0001220",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:5979",
+    "object": "MONDO:0005086",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "NCBIGene:7124",
+    "object": "GO:0006954",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:7124",
+    "object": "MONDO:0011849",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBIGene:7299",
+    "object": "GO:0042438",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:actively_involved_in"
+    ]
+  },
+  {
+    "subject": "NCBIGene:8174",
+    "object": "NCBIGene:3676",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "NCBIGene:9356",
+    "object": "CHEBI:17775",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:affects",
+      "biolink:has_substrate"
+    ]
+  },
+  {
+    "subject": "NCBIGene:9376",
+    "object": "CHEBI:17775",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects",
+      "biolink:has_substrate"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:10298",
+    "object": "MONDO:0043653",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:1280",
+    "object": "CHEBI:8005",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:produces"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:1280",
+    "object": "MONDO:0024313",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:1313",
+    "object": "MONDO:0004652",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:138",
+    "object": "MONDO:0019633",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:1392",
+    "object": "MONDO:0016595",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:1747",
+    "object": "MONDO:0011438",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:2",
+    "object": "MONDO:0004795",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:2",
+    "object": "MONDO:0100338",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:2104",
+    "object": "MESH:D012338",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:has_part"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:2104",
+    "object": "MONDO:0003781",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:2104",
+    "object": "MONDO:0005867",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:38301",
+    "object": "MONDO:0002885",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:55193",
+    "object": "MONDO:0006608",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:5551",
+    "object": "MONDO:0005984",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:562",
+    "object": "UMLS:C1112209",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:5693",
+    "object": "MONDO:0001444",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:6204",
+    "object": "UMLS:C0338437",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:632",
+    "object": "MONDO:0019095",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:causes",
+      "biolink:related_to"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:777",
+    "object": "MONDO:0019186",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:784",
+    "object": "MONDO:0019365",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "NCBITaxon:83554",
+    "object": "MONDO:0005888",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:causes"
+    ]
+  },
+  {
+    "subject": "UMLS:C0010934",
+    "object": "GO:0006351",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "UMLS:C0010934",
+    "object": "GO:0006412",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:associated_with"
+    ]
+  },
+  {
+    "subject": "UMLS:C0010934",
+    "object": "MONDO:0012817",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C0023570",
+    "object": "MONDO:0001945",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C0023570",
+    "object": "NCBIGene:1814",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C0023607",
+    "object": "CHEBI:17347",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:coexists_with"
+    ]
+  },
+  {
+    "subject": "UMLS:C0023607",
+    "object": "MONDO:0002146",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:contributes_to",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C0030520",
+    "object": "MONDO:0001220",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C0030520",
+    "object": "NCBIGene:5745",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C1098513",
+    "object": "MONDO:0005101",
+    "edge_count": 3,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C1098513",
+    "object": "NCBIGene:3676",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C1098513",
+    "object": "NCBIGene:3695",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C1098513",
+    "object": "NCBIGene:8174",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C2353893",
+    "object": "MONDO:0011849",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C2353893",
+    "object": "NCBIGene:7124",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C2718754",
+    "object": "MONDO:0016168",
+    "edge_count": 2,
+    "predicates": [
+      "biolink:in_clinical_trials_for",
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C2718754",
+    "object": "NCBIGene:3553",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  },
+  {
+    "subject": "UMLS:C4301624",
+    "object": "MONDO:0005233",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:treats_or_applied_or_studied_to_treat"
+    ]
+  },
+  {
+    "subject": "UMLS:C4301624",
+    "object": "NCBIGene:1956",
+    "edge_count": 1,
+    "predicates": [
+      "biolink:affects"
+    ]
+  }
+]

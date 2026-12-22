@@ -1,0 +1,518 @@
+case_id,case_name,asset_id,kind,all_expected_ids_normalized,all_endpoint_ids_normalized,required_nodes,normalized_node_groups,normalization_collapse_below_requirement,expected_node_matching_endpoint,expected_endpoint_matches,status
+length-001,torsemide — Edema,length-001-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-001,torsemide — Edema,length-001-002,singleton,True,True,1,1,False,False,[],FAILED
+length-001,torsemide — Edema,length-001-003,singleton,True,True,1,1,False,False,[],FAILED
+length-001,torsemide — Edema,length-001-004,singleton,True,True,1,1,False,False,[],PASSED
+length-002,lurasidone — Schizophrenia,length-002-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-003,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-004,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-005,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-006,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-007,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-008,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-009,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-010,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-011,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-012,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-013,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-014,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-015,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-016,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-017,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-018,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-019,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-020,singleton,True,True,1,1,False,False,[],FAILED
+length-002,lurasidone — Schizophrenia,length-002-021,singleton,True,True,1,1,False,False,[],PASSED
+length-003,carmustine — Malignant neoplasm of brain,length-003-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-003,carmustine — Malignant neoplasm of brain,length-003-002,singleton,True,True,1,1,False,False,[],FAILED
+length-003,carmustine — Malignant neoplasm of brain,length-003-003,singleton,True,True,1,1,False,False,[],FAILED
+length-003,carmustine — Malignant neoplasm of brain,length-003-004,singleton,True,True,1,1,False,False,[],PASSED
+length-004,eribulin — Liposarcoma,length-004-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-004,eribulin — Liposarcoma,length-004-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-004,eribulin — Liposarcoma,length-004-003,singleton,True,True,1,1,False,False,[],FAILED
+length-004,eribulin — Liposarcoma,length-004-004,singleton,True,True,1,1,False,False,[],FAILED
+length-004,eribulin — Liposarcoma,length-004-005,singleton,True,True,1,1,False,False,[],FAILED
+length-004,eribulin — Liposarcoma,length-004-006,singleton,True,True,1,1,False,False,[],FAILED
+length-005,norfloxacin — Streptococcal Infections,length-005-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-005,norfloxacin — Streptococcal Infections,length-005-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-005,norfloxacin — Streptococcal Infections,length-005-003,singleton,True,True,1,1,False,False,[],FAILED
+length-005,norfloxacin — Streptococcal Infections,length-005-004,singleton,True,True,1,1,False,False,[],FAILED
+length-005,norfloxacin — Streptococcal Infections,length-005-005,singleton,True,True,1,1,False,False,[],FAILED
+length-005,norfloxacin — Streptococcal Infections,length-005-006,singleton,True,True,1,1,False,False,[],FAILED
+length-006,Testosterone propionate — Delayed puberty,length-006-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-006,Testosterone propionate — Delayed puberty,length-006-002,singleton,True,True,1,1,False,False,[],FAILED
+length-006,Testosterone propionate — Delayed puberty,length-006-003,singleton,True,True,1,1,False,False,[],FAILED
+length-006,Testosterone propionate — Delayed puberty,length-006-004,singleton,True,True,1,1,False,False,[],PASSED
+length-007,Adapalene — Acne vulgaris,length-007-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-003,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-004,singleton,True,True,1,1,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-005,singleton,True,True,1,1,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-006,singleton,True,True,1,1,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-007,singleton,True,True,1,1,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-008,singleton,True,True,1,1,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-009,singleton,True,True,1,1,False,False,[],FAILED
+length-007,Adapalene — Acne vulgaris,length-007-010,singleton,True,True,1,1,False,False,[],FAILED
+length-008,sulfacetamide — Seborrheic dermatitis,length-008-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-008,sulfacetamide — Seborrheic dermatitis,length-008-002,singleton,True,True,1,1,False,False,[],FAILED
+length-008,sulfacetamide — Seborrheic dermatitis,length-008-003,singleton,True,True,1,1,False,False,[],PASSED
+length-008,sulfacetamide — Seborrheic dermatitis,length-008-004,singleton,False,True,1,1,False,False,[],FAILED
+length-009,sulfacetamide — Iridocyclitis,length-009-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-009,sulfacetamide — Iridocyclitis,length-009-002,singleton,True,True,1,1,False,False,[],FAILED
+length-009,sulfacetamide — Iridocyclitis,length-009-003,singleton,True,True,1,1,False,False,[],FAILED
+length-009,sulfacetamide — Iridocyclitis,length-009-004,singleton,False,True,1,1,False,False,[],FAILED
+length-010,nimodipine — Subarachnoid intracranial hemorrhage,length-010-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-010,nimodipine — Subarachnoid intracranial hemorrhage,length-010-002,singleton,True,True,1,1,False,False,[],FAILED
+length-010,nimodipine — Subarachnoid intracranial hemorrhage,length-010-003,singleton,True,True,1,1,False,False,[],FAILED
+length-010,nimodipine — Subarachnoid intracranial hemorrhage,length-010-004,singleton,False,True,1,1,False,False,[],FAILED
+length-011,naftopidil — Benign prostatic hyperplasia,length-011-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-011,naftopidil — Benign prostatic hyperplasia,length-011-002,singleton,True,True,1,1,False,False,[],FAILED
+length-011,naftopidil — Benign prostatic hyperplasia,length-011-003,singleton,True,True,1,1,False,False,[],FAILED
+length-011,naftopidil — Benign prostatic hyperplasia,length-011-004,singleton,True,True,1,1,False,False,[],PASSED
+length-012,moxifloxacin — Abdominal Abscess,length-012-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-012,moxifloxacin — Abdominal Abscess,length-012-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-012,moxifloxacin — Abdominal Abscess,length-012-003,singleton,True,True,1,1,False,False,[],FAILED
+length-012,moxifloxacin — Abdominal Abscess,length-012-004,singleton,True,True,1,1,False,False,[],FAILED
+length-012,moxifloxacin — Abdominal Abscess,length-012-005,singleton,True,True,1,1,False,False,[],FAILED
+length-012,moxifloxacin — Abdominal Abscess,length-012-006,singleton,True,True,1,1,False,False,[],FAILED
+length-013,cefalexin — Infection due to Staphylococcus aureus,length-013-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-013,cefalexin — Infection due to Staphylococcus aureus,length-013-002,singleton,True,True,1,1,False,False,[],FAILED
+length-013,cefalexin — Infection due to Staphylococcus aureus,length-013-003,singleton,False,True,1,1,False,False,[],FAILED
+length-013,cefalexin — Infection due to Staphylococcus aureus,length-013-004,singleton,True,True,1,1,False,False,[],FAILED
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,length-014-001,all_intermediates,True,True,3,3,False,True,['CHEBI:50885'],PASSED
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,length-014-002,singleton,True,True,1,1,False,False,[],PASSED
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,length-014-003,singleton,True,True,1,1,False,True,['CHEBI:50885'],PASSED
+length-014,Fludrocortisone acetate — Congenital adrenal hyperplasia,length-014-004,singleton,True,True,1,1,False,False,[],PASSED
+length-015,dalbavancin — Bacterial infection of skin,length-015-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-015,dalbavancin — Bacterial infection of skin,length-015-002,singleton,True,True,1,1,False,False,[],FAILED
+length-015,dalbavancin — Bacterial infection of skin,length-015-003,singleton,True,True,1,1,False,False,[],FAILED
+length-015,dalbavancin — Bacterial infection of skin,length-015-004,singleton,True,True,1,1,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-002,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-003,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-004,singleton,True,True,1,1,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-005,singleton,True,True,1,1,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-006,singleton,True,True,1,1,False,False,[],FAILED
+length-016,ambroxol — Pharyngitis,length-016-007,singleton,True,True,1,1,False,False,[],PASSED
+length-016,ambroxol — Pharyngitis,length-016-008,singleton,False,True,1,1,False,False,[],FAILED
+length-017,"ofloxacin — Pneumonia, Bacterial",length-017-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-017,"ofloxacin — Pneumonia, Bacterial",length-017-002,singleton,True,True,1,1,False,False,[],FAILED
+length-017,"ofloxacin — Pneumonia, Bacterial",length-017-003,singleton,False,True,1,1,False,False,[],FAILED
+length-017,"ofloxacin — Pneumonia, Bacterial",length-017-004,singleton,True,True,1,1,False,False,[],FAILED
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,length-018-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,length-018-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,length-018-003,singleton,True,True,1,1,False,False,[],FAILED
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,length-018-004,singleton,True,True,1,1,False,False,[],PASSED
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,length-018-005,singleton,True,True,1,1,False,False,[],FAILED
+length-018,Sparfloxacin — Pneumonia due to Mycoplasma pneumoniae,length-018-006,singleton,True,True,1,1,False,False,[],FAILED
+length-019,olmutinib — Non-small cell lung cancer,length-019-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-019,olmutinib — Non-small cell lung cancer,length-019-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-019,olmutinib — Non-small cell lung cancer,length-019-003,singleton,True,True,1,1,False,False,[],FAILED
+length-019,olmutinib — Non-small cell lung cancer,length-019-004,singleton,True,True,1,1,False,False,[],FAILED
+length-019,olmutinib — Non-small cell lung cancer,length-019-005,singleton,True,True,1,1,False,False,[],FAILED
+length-019,olmutinib — Non-small cell lung cancer,length-019-006,singleton,True,True,1,1,False,False,[],FAILED
+length-020,oxytetracycline — Relapsing Fever,length-020-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-020,oxytetracycline — Relapsing Fever,length-020-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-020,oxytetracycline — Relapsing Fever,length-020-003,singleton,True,True,1,1,False,False,[],FAILED
+length-020,oxytetracycline — Relapsing Fever,length-020-004,singleton,True,True,1,1,False,False,[],FAILED
+length-020,oxytetracycline — Relapsing Fever,length-020-005,singleton,True,True,1,1,False,False,[],FAILED
+length-020,oxytetracycline — Relapsing Fever,length-020-006,singleton,True,True,1,1,False,False,[],FAILED
+length-021,methapyrilene — Allergic conjunctivitis,length-021-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-021,methapyrilene — Allergic conjunctivitis,length-021-002,singleton,True,True,1,1,False,False,[],FAILED
+length-021,methapyrilene — Allergic conjunctivitis,length-021-003,singleton,True,True,1,1,False,False,[],FAILED
+length-021,methapyrilene — Allergic conjunctivitis,length-021-004,singleton,True,True,1,1,False,False,[],PASSED
+length-022,clobazam — Lennox-Gastaut syndrome,length-022-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-022,clobazam — Lennox-Gastaut syndrome,length-022-002,singleton,True,True,1,1,False,False,[],FAILED
+length-022,clobazam — Lennox-Gastaut syndrome,length-022-003,singleton,True,True,1,1,False,False,[],FAILED
+length-022,clobazam — Lennox-Gastaut syndrome,length-022-004,singleton,False,True,1,1,False,False,[],FAILED
+length-023,Cerivastatin — Hypercholesterolemia,length-023-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-023,Cerivastatin — Hypercholesterolemia,length-023-002,singleton,True,True,1,1,False,False,[],PASSED
+length-023,Cerivastatin — Hypercholesterolemia,length-023-003,singleton,True,True,1,1,False,False,[],FAILED
+length-023,Cerivastatin — Hypercholesterolemia,length-023-004,singleton,True,True,1,1,False,False,[],PASSED
+length-024,Fluoxymesterone — Cryptorchidism,length-024-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-024,Fluoxymesterone — Cryptorchidism,length-024-002,singleton,True,True,1,1,False,False,[],FAILED
+length-024,Fluoxymesterone — Cryptorchidism,length-024-003,singleton,True,True,1,1,False,False,[],FAILED
+length-024,Fluoxymesterone — Cryptorchidism,length-024-004,singleton,True,True,1,1,False,False,[],PASSED
+length-025,ibuprofen — Pain,length-025-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-025,ibuprofen — Pain,length-025-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-025,ibuprofen — Pain,length-025-003,singleton,True,True,1,1,False,False,[],FAILED
+length-025,ibuprofen — Pain,length-025-004,singleton,True,True,1,1,False,False,[],FAILED
+length-025,ibuprofen — Pain,length-025-005,singleton,True,True,1,1,False,False,[],PASSED
+length-025,ibuprofen — Pain,length-025-006,singleton,True,True,1,1,False,False,[],PASSED
+length-026,lutein — Meibomian gland dysfunction,length-026-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-026,lutein — Meibomian gland dysfunction,length-026-002,singleton,True,True,1,1,False,False,[],FAILED
+length-026,lutein — Meibomian gland dysfunction,length-026-003,singleton,True,True,1,1,False,False,[],FAILED
+length-026,lutein — Meibomian gland dysfunction,length-026-004,singleton,True,True,1,1,False,False,[],FAILED
+length-027,ospemifene — Dyspareunia,length-027-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-027,ospemifene — Dyspareunia,length-027-002,singleton,True,True,1,1,False,False,[],PASSED
+length-027,ospemifene — Dyspareunia,length-027-003,singleton,True,True,1,1,False,False,[],PASSED
+length-027,ospemifene — Dyspareunia,length-027-004,singleton,True,True,1,1,False,False,[],FAILED
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,length-028-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,length-028-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,length-028-003,singleton,True,True,1,1,False,False,[],FAILED
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,length-028-004,singleton,True,True,1,1,False,False,[],FAILED
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,length-028-005,singleton,True,True,1,1,False,False,[],FAILED
+length-028,telithromycin — Pneumonia due to Mycoplasma pneumoniae,length-028-006,singleton,True,True,1,1,False,False,[],PASSED
+length-029,Chlormezanone — Anxiety,length-029-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-029,Chlormezanone — Anxiety,length-029-002,singleton,True,True,1,1,False,False,[],FAILED
+length-029,Chlormezanone — Anxiety,length-029-003,singleton,True,True,1,1,False,False,[],FAILED
+length-029,Chlormezanone — Anxiety,length-029-004,singleton,True,True,1,1,False,False,[],PASSED
+length-030,diethylcarbamazine — Infection by Loa loa,length-030-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-030,diethylcarbamazine — Infection by Loa loa,length-030-002,singleton,True,True,1,1,False,False,[],FAILED
+length-030,diethylcarbamazine — Infection by Loa loa,length-030-003,singleton,True,True,1,1,False,False,[],PASSED
+length-030,diethylcarbamazine — Infection by Loa loa,length-030-004,singleton,True,True,1,1,False,False,[],FAILED
+length-031,ciprofloxacin — Intraabdominal Infections,length-031-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-031,ciprofloxacin — Intraabdominal Infections,length-031-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-031,ciprofloxacin — Intraabdominal Infections,length-031-003,singleton,True,True,1,1,False,False,[],FAILED
+length-031,ciprofloxacin — Intraabdominal Infections,length-031-004,singleton,True,True,1,1,False,False,[],FAILED
+length-031,ciprofloxacin — Intraabdominal Infections,length-031-005,singleton,True,True,1,1,False,False,[],FAILED
+length-031,ciprofloxacin — Intraabdominal Infections,length-031-006,singleton,True,True,1,1,False,False,[],FAILED
+length-032,methenamine — Urinary tract infectious disease,length-032-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-032,methenamine — Urinary tract infectious disease,length-032-002,singleton,True,True,1,1,False,False,[],FAILED
+length-032,methenamine — Urinary tract infectious disease,length-032-003,singleton,True,True,1,1,False,False,[],FAILED
+length-032,methenamine — Urinary tract infectious disease,length-032-004,singleton,True,True,1,1,False,False,[],FAILED
+length-033,carmustine — Multiple myeloma,length-033-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-033,carmustine — Multiple myeloma,length-033-002,singleton,True,True,1,1,False,False,[],FAILED
+length-033,carmustine — Multiple myeloma,length-033-003,singleton,True,True,1,1,False,False,[],FAILED
+length-033,carmustine — Multiple myeloma,length-033-004,singleton,True,True,1,1,False,False,[],PASSED
+length-034,mephenytoin — Localization-related epilepsy,length-034-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-002,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-003,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-004,singleton,True,True,1,1,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-005,singleton,True,True,1,1,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-006,singleton,True,True,1,1,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-007,singleton,False,True,1,1,False,False,[],FAILED
+length-034,mephenytoin — Localization-related epilepsy,length-034-008,singleton,False,True,1,1,False,False,[],FAILED
+length-035,Gatifloxacin — Bacterial conjunctivitis,length-035-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-035,Gatifloxacin — Bacterial conjunctivitis,length-035-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-035,Gatifloxacin — Bacterial conjunctivitis,length-035-003,singleton,True,True,1,1,False,False,[],FAILED
+length-035,Gatifloxacin — Bacterial conjunctivitis,length-035-004,singleton,True,True,1,1,False,False,[],FAILED
+length-035,Gatifloxacin — Bacterial conjunctivitis,length-035-005,singleton,True,True,1,1,False,False,[],FAILED
+length-035,Gatifloxacin — Bacterial conjunctivitis,length-035-006,singleton,True,True,1,1,False,False,[],FAILED
+length-036,"ciprofloxacin — Pneumonia, Bacterial",length-036-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-036,"ciprofloxacin — Pneumonia, Bacterial",length-036-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-036,"ciprofloxacin — Pneumonia, Bacterial",length-036-003,singleton,True,True,1,1,False,False,[],FAILED
+length-036,"ciprofloxacin — Pneumonia, Bacterial",length-036-004,singleton,True,True,1,1,False,False,[],FAILED
+length-036,"ciprofloxacin — Pneumonia, Bacterial",length-036-005,singleton,True,True,1,1,False,False,[],FAILED
+length-036,"ciprofloxacin — Pneumonia, Bacterial",length-036-006,singleton,True,True,1,1,False,False,[],FAILED
+length-037,sulconazole — Tinea pedis,length-037-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-037,sulconazole — Tinea pedis,length-037-002,singleton,True,True,1,1,False,False,[],FAILED
+length-037,sulconazole — Tinea pedis,length-037-003,singleton,True,True,1,1,False,False,[],FAILED
+length-037,sulconazole — Tinea pedis,length-037-004,singleton,True,True,1,1,False,False,[],FAILED
+length-038,nicotinamide — Acne vulgaris,length-038-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-038,nicotinamide — Acne vulgaris,length-038-002,singleton,True,True,1,1,False,False,[],FAILED
+length-038,nicotinamide — Acne vulgaris,length-038-003,singleton,True,True,1,1,False,False,[],FAILED
+length-038,nicotinamide — Acne vulgaris,length-038-004,singleton,True,True,1,1,False,False,[],FAILED
+length-039,hydroxycarbamide — Malignant tumor of head and/or neck,length-039-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-039,hydroxycarbamide — Malignant tumor of head and/or neck,length-039-002,singleton,True,True,1,1,False,False,[],FAILED
+length-039,hydroxycarbamide — Malignant tumor of head and/or neck,length-039-003,singleton,True,True,1,1,False,False,[],FAILED
+length-039,hydroxycarbamide — Malignant tumor of head and/or neck,length-039-004,singleton,True,True,1,1,False,False,[],PASSED
+length-040,metipranolol — Open-angle glaucoma,length-040-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-040,metipranolol — Open-angle glaucoma,length-040-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-040,metipranolol — Open-angle glaucoma,length-040-003,singleton,True,True,1,1,False,False,[],PASSED
+length-040,metipranolol — Open-angle glaucoma,length-040-004,singleton,True,True,1,1,False,False,[],FAILED
+length-040,metipranolol — Open-angle glaucoma,length-040-005,singleton,True,True,1,1,False,False,[],PASSED
+length-040,metipranolol — Open-angle glaucoma,length-040-006,singleton,True,True,1,1,False,False,[],PASSED
+length-041,trifluridine — Malignant tumor of colon,length-041-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-041,trifluridine — Malignant tumor of colon,length-041-002,singleton,True,True,1,1,False,False,[],FAILED
+length-041,trifluridine — Malignant tumor of colon,length-041-003,singleton,True,True,1,1,False,False,[],FAILED
+length-041,trifluridine — Malignant tumor of colon,length-041-004,singleton,True,True,1,1,False,False,[],FAILED
+length-042,levodopa — Postencephalitic parkinsonism,length-042-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-042,levodopa — Postencephalitic parkinsonism,length-042-002,singleton,True,True,1,1,False,False,[],FAILED
+length-042,levodopa — Postencephalitic parkinsonism,length-042-003,singleton,True,True,1,1,False,False,[],FAILED
+length-042,levodopa — Postencephalitic parkinsonism,length-042-004,singleton,True,True,1,1,False,False,[],PASSED
+length-043,luliconazole — Tinea pedis,length-043-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-043,luliconazole — Tinea pedis,length-043-002,singleton,True,True,1,1,False,False,[],FAILED
+length-043,luliconazole — Tinea pedis,length-043-003,singleton,False,True,1,1,False,False,[],FAILED
+length-043,luliconazole — Tinea pedis,length-043-004,singleton,True,True,1,1,False,False,[],PASSED
+length-044,Testosterone — Hypogonadotropic hypogonadism,length-044-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-044,Testosterone — Hypogonadotropic hypogonadism,length-044-002,singleton,True,True,1,1,False,False,[],FAILED
+length-044,Testosterone — Hypogonadotropic hypogonadism,length-044-003,singleton,True,True,1,1,False,False,[],FAILED
+length-044,Testosterone — Hypogonadotropic hypogonadism,length-044-004,singleton,True,True,1,1,False,False,[],PASSED
+length-045,Phenindamine — Allergic conjunctivitis,length-045-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-045,Phenindamine — Allergic conjunctivitis,length-045-002,singleton,True,True,1,1,False,False,[],FAILED
+length-045,Phenindamine — Allergic conjunctivitis,length-045-003,singleton,True,True,1,1,False,False,[],FAILED
+length-045,Phenindamine — Allergic conjunctivitis,length-045-004,singleton,True,True,1,1,False,False,[],PASSED
+length-046,hydroquinone — Melanosis,length-046-001,all_intermediates,True,True,3,3,False,False,[],PASSED
+length-046,hydroquinone — Melanosis,length-046-002,singleton,True,True,1,1,False,False,[],PASSED
+length-046,hydroquinone — Melanosis,length-046-003,singleton,True,True,1,1,False,False,[],PASSED
+length-046,hydroquinone — Melanosis,length-046-004,singleton,True,True,1,1,False,False,[],PASSED
+length-047,docosanol — Herpes labialis,length-047-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-047,docosanol — Herpes labialis,length-047-002,singleton,True,True,1,1,False,False,[],FAILED
+length-047,docosanol — Herpes labialis,length-047-003,singleton,True,True,1,1,False,False,[],PASSED
+length-047,docosanol — Herpes labialis,length-047-004,singleton,True,True,1,1,False,False,[],FAILED
+length-048,aminobenzoic acid — Dermatomyositis,length-048-001,all_intermediates,True,False,3,3,False,False,[],NO_RESULTS
+length-048,aminobenzoic acid — Dermatomyositis,length-048-002,singleton,True,False,1,1,False,False,[],NO_RESULTS
+length-048,aminobenzoic acid — Dermatomyositis,length-048-003,singleton,True,False,1,1,False,False,[],NO_RESULTS
+length-048,aminobenzoic acid — Dermatomyositis,length-048-004,singleton,True,False,1,1,False,False,[],NO_RESULTS
+length-049,imipenem — Peritonitis,length-049-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-049,imipenem — Peritonitis,length-049-002,singleton,True,True,1,1,False,False,[],FAILED
+length-049,imipenem — Peritonitis,length-049-003,singleton,True,True,1,1,False,False,[],FAILED
+length-049,imipenem — Peritonitis,length-049-004,singleton,True,True,1,1,False,False,[],FAILED
+length-050,erythromycin — Erythrasma,length-050-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-050,erythromycin — Erythrasma,length-050-002,singleton,True,True,1,1,False,False,[],FAILED
+length-050,erythromycin — Erythrasma,length-050-003,singleton,True,True,1,1,False,False,[],FAILED
+length-050,erythromycin — Erythrasma,length-050-004,singleton,True,True,1,1,False,False,[],FAILED
+length-051,Estradiol — Acne vulgaris,length-051-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-051,Estradiol — Acne vulgaris,length-051-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-051,Estradiol — Acne vulgaris,length-051-003,singleton,True,True,1,1,False,False,[],FAILED
+length-051,Estradiol — Acne vulgaris,length-051-004,singleton,True,True,1,1,False,False,[],FAILED
+length-051,Estradiol — Acne vulgaris,length-051-005,singleton,True,True,1,1,False,False,[],FAILED
+length-051,Estradiol — Acne vulgaris,length-051-006,singleton,True,True,1,1,False,False,[],PASSED
+length-052,"alcaftadine — Conjunctivitis, Allergic",length-052-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-052,"alcaftadine — Conjunctivitis, Allergic",length-052-002,singleton,True,True,1,1,False,False,[],FAILED
+length-052,"alcaftadine — Conjunctivitis, Allergic",length-052-003,singleton,True,True,1,1,False,False,[],PASSED
+length-052,"alcaftadine — Conjunctivitis, Allergic",length-052-004,singleton,True,True,1,1,False,False,[],PASSED
+length-053,dasabuvir — Chronic hepatitis C,length-053-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-053,dasabuvir — Chronic hepatitis C,length-053-002,singleton,True,True,1,1,False,False,[],FAILED
+length-053,dasabuvir — Chronic hepatitis C,length-053-003,singleton,False,True,1,1,False,False,[],FAILED
+length-053,dasabuvir — Chronic hepatitis C,length-053-004,singleton,True,True,1,1,False,False,[],FAILED
+length-054,haloperidol — Gilles de la Tourette's syndrome,length-054-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-054,haloperidol — Gilles de la Tourette's syndrome,length-054-002,singleton,True,True,1,1,False,False,[],FAILED
+length-054,haloperidol — Gilles de la Tourette's syndrome,length-054-003,singleton,True,True,1,1,False,False,[],PASSED
+length-054,haloperidol — Gilles de la Tourette's syndrome,length-054-004,singleton,True,True,1,1,False,False,[],FAILED
+length-055,"carmustine — Glioma, malignant",length-055-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-055,"carmustine — Glioma, malignant",length-055-002,singleton,True,True,1,1,False,False,[],FAILED
+length-055,"carmustine — Glioma, malignant",length-055-003,singleton,True,True,1,1,False,False,[],FAILED
+length-055,"carmustine — Glioma, malignant",length-055-004,singleton,True,True,1,1,False,False,[],PASSED
+length-056,tolvaptan — Inappropriate ADH Syndrome,length-056-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-056,tolvaptan — Inappropriate ADH Syndrome,length-056-002,singleton,True,True,1,1,False,False,[],PASSED
+length-056,tolvaptan — Inappropriate ADH Syndrome,length-056-003,singleton,True,True,1,1,False,False,[],FAILED
+length-056,tolvaptan — Inappropriate ADH Syndrome,length-056-004,singleton,True,True,1,1,False,False,[],PASSED
+length-057,sulindac — Ankylosing spondylitis,length-057-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-057,sulindac — Ankylosing spondylitis,length-057-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-057,sulindac — Ankylosing spondylitis,length-057-003,singleton,True,True,1,1,False,False,[],FAILED
+length-057,sulindac — Ankylosing spondylitis,length-057-004,singleton,True,True,1,1,False,False,[],FAILED
+length-057,sulindac — Ankylosing spondylitis,length-057-005,singleton,True,True,1,1,False,False,[],PASSED
+length-057,sulindac — Ankylosing spondylitis,length-057-006,singleton,True,True,1,1,False,False,[],PASSED
+length-058,aciclovir — Herpes labialis,length-058-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-058,aciclovir — Herpes labialis,length-058-002,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-058,aciclovir — Herpes labialis,length-058-003,singleton,True,True,1,1,False,False,[],FAILED
+length-058,aciclovir — Herpes labialis,length-058-004,singleton,True,True,1,1,False,False,[],PASSED
+length-058,aciclovir — Herpes labialis,length-058-005,singleton,True,True,1,1,False,False,[],PASSED
+length-058,aciclovir — Herpes labialis,length-058-006,singleton,False,True,1,1,False,False,[],FAILED
+length-059,Polyethylene glycol — Constipation,length-059-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-059,Polyethylene glycol — Constipation,length-059-002,singleton,True,True,1,1,False,False,[],FAILED
+length-059,Polyethylene glycol — Constipation,length-059-003,singleton,True,True,1,1,False,False,[],FAILED
+length-059,Polyethylene glycol — Constipation,length-059-004,singleton,False,True,1,1,False,False,[],FAILED
+length-060,obiltoxaximab — Inhalation anthrax,length-060-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-060,obiltoxaximab — Inhalation anthrax,length-060-002,singleton,True,True,1,1,False,False,[],FAILED
+length-060,obiltoxaximab — Inhalation anthrax,length-060-003,singleton,True,True,1,1,False,False,[],FAILED
+length-060,obiltoxaximab — Inhalation anthrax,length-060-004,singleton,True,True,1,1,False,False,[],FAILED
+length-061,Cerivastatin — Mixed hyperlipidemia,length-061-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-061,Cerivastatin — Mixed hyperlipidemia,length-061-002,singleton,True,True,1,1,False,False,[],PASSED
+length-061,Cerivastatin — Mixed hyperlipidemia,length-061-003,singleton,True,True,1,1,False,False,[],FAILED
+length-061,Cerivastatin — Mixed hyperlipidemia,length-061-004,singleton,True,True,1,1,False,False,[],PASSED
+length-062,"fusidic acid — Pneumonia, Staphylococcal",length-062-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-062,"fusidic acid — Pneumonia, Staphylococcal",length-062-002,singleton,True,True,1,1,False,False,[],FAILED
+length-062,"fusidic acid — Pneumonia, Staphylococcal",length-062-003,singleton,True,True,1,1,False,False,[],FAILED
+length-062,"fusidic acid — Pneumonia, Staphylococcal",length-062-004,singleton,True,True,1,1,False,False,[],FAILED
+length-063,tetracycline — Q fever,length-063-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-063,tetracycline — Q fever,length-063-002,singleton,True,True,1,1,False,False,[],FAILED
+length-063,tetracycline — Q fever,length-063-003,singleton,True,True,1,1,False,False,[],FAILED
+length-063,tetracycline — Q fever,length-063-004,singleton,True,True,1,1,False,False,[],PASSED
+length-064,triprolidine — Allergic conjunctivitis,length-064-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-064,triprolidine — Allergic conjunctivitis,length-064-002,singleton,True,True,1,1,False,False,[],FAILED
+length-064,triprolidine — Allergic conjunctivitis,length-064-003,singleton,True,True,1,1,False,False,[],FAILED
+length-064,triprolidine — Allergic conjunctivitis,length-064-004,singleton,True,True,1,1,False,False,[],PASSED
+length-065,atenolol — Myocardial infarction,length-065-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-065,atenolol — Myocardial infarction,length-065-002,singleton,True,True,1,1,False,False,[],PASSED
+length-065,atenolol — Myocardial infarction,length-065-003,singleton,True,True,1,1,False,False,[],FAILED
+length-065,atenolol — Myocardial infarction,length-065-004,singleton,True,True,1,1,False,False,[],PASSED
+length-066,clemastine — Vasomotor rhinitis,length-066-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-066,clemastine — Vasomotor rhinitis,length-066-002,singleton,True,True,1,1,False,False,[],FAILED
+length-066,clemastine — Vasomotor rhinitis,length-066-003,singleton,True,True,1,1,False,False,[],FAILED
+length-066,clemastine — Vasomotor rhinitis,length-066-004,singleton,True,True,1,1,False,False,[],PASSED
+length-067,ofloxacin — Otitis externa,length-067-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-067,ofloxacin — Otitis externa,length-067-002,singleton,True,True,1,1,False,False,[],FAILED
+length-067,ofloxacin — Otitis externa,length-067-003,singleton,False,True,1,1,False,False,[],FAILED
+length-067,ofloxacin — Otitis externa,length-067-004,singleton,True,True,1,1,False,False,[],FAILED
+length-068,norfloxacin — Dysentery,length-068-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-068,norfloxacin — Dysentery,length-068-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-068,norfloxacin — Dysentery,length-068-003,singleton,True,True,1,1,False,False,[],FAILED
+length-068,norfloxacin — Dysentery,length-068-004,singleton,True,True,1,1,False,False,[],FAILED
+length-068,norfloxacin — Dysentery,length-068-005,singleton,True,True,1,1,False,False,[],FAILED
+length-068,norfloxacin — Dysentery,length-068-006,singleton,True,True,1,1,False,False,[],FAILED
+length-069,benznidazole — Infection by Trypanosoma cruzi,length-069-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-069,benznidazole — Infection by Trypanosoma cruzi,length-069-002,singleton,True,True,1,1,False,False,[],FAILED
+length-069,benznidazole — Infection by Trypanosoma cruzi,length-069-003,singleton,True,True,1,1,False,False,[],FAILED
+length-069,benznidazole — Infection by Trypanosoma cruzi,length-069-004,singleton,True,True,1,1,False,False,[],PASSED
+length-070,Trovafloxacin — Staphylococcal pneumonia,length-070-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-070,Trovafloxacin — Staphylococcal pneumonia,length-070-002,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-070,Trovafloxacin — Staphylococcal pneumonia,length-070-003,singleton,True,True,1,1,False,False,[],FAILED
+length-070,Trovafloxacin — Staphylococcal pneumonia,length-070-004,singleton,False,True,1,1,False,False,[],FAILED
+length-070,Trovafloxacin — Staphylococcal pneumonia,length-070-005,singleton,False,True,1,1,False,False,[],FAILED
+length-070,Trovafloxacin — Staphylococcal pneumonia,length-070-006,singleton,True,True,1,1,False,False,[],FAILED
+length-071,Mesoridazine — Schizophrenia,length-071-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-071,Mesoridazine — Schizophrenia,length-071-002,singleton,True,True,1,1,False,False,[],FAILED
+length-071,Mesoridazine — Schizophrenia,length-071-003,singleton,True,True,1,1,False,False,[],PASSED
+length-071,Mesoridazine — Schizophrenia,length-071-004,singleton,True,True,1,1,False,False,[],FAILED
+length-072,azatadine — Itching of skin,length-072-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-072,azatadine — Itching of skin,length-072-002,singleton,True,True,1,1,False,False,[],FAILED
+length-072,azatadine — Itching of skin,length-072-003,singleton,True,True,1,1,False,False,[],FAILED
+length-072,azatadine — Itching of skin,length-072-004,singleton,True,True,1,1,False,False,[],PASSED
+length-073,parathyroid hormone — Hypoparathyroidism,length-073-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-073,parathyroid hormone — Hypoparathyroidism,length-073-002,singleton,True,True,1,1,False,False,[],FAILED
+length-073,parathyroid hormone — Hypoparathyroidism,length-073-003,singleton,True,True,1,1,False,False,[],FAILED
+length-073,parathyroid hormone — Hypoparathyroidism,length-073-004,singleton,True,True,1,1,False,False,[],PASSED
+length-074,Thiabendazole — Enterobiasis,length-074-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-074,Thiabendazole — Enterobiasis,length-074-002,singleton,True,True,1,1,False,False,[],FAILED
+length-074,Thiabendazole — Enterobiasis,length-074-003,singleton,False,True,1,1,False,False,[],FAILED
+length-074,Thiabendazole — Enterobiasis,length-074-004,singleton,True,True,1,1,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-003,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-004,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-005,singleton,True,True,1,1,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-006,singleton,True,True,1,1,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-007,singleton,False,True,1,1,False,False,[],FAILED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-008,singleton,True,True,1,1,False,False,[],PASSED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-009,singleton,True,True,1,1,False,False,[],PASSED
+length-075,"lenvatinib — Carcinoma, Renal Cell",length-075-010,singleton,True,True,1,1,False,False,[],PASSED
+length-076,oritavancin — Staphylococcal Skin Infections,length-076-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-076,oritavancin — Staphylococcal Skin Infections,length-076-002,singleton,True,True,1,1,False,False,[],FAILED
+length-076,oritavancin — Staphylococcal Skin Infections,length-076-003,singleton,True,True,1,1,False,False,[],FAILED
+length-076,oritavancin — Staphylococcal Skin Infections,length-076-004,singleton,True,True,1,1,False,False,[],FAILED
+length-077,rupatadine — Urticaria,length-077-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-077,rupatadine — Urticaria,length-077-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-077,rupatadine — Urticaria,length-077-003,singleton,True,True,1,1,False,False,[],FAILED
+length-077,rupatadine — Urticaria,length-077-004,singleton,True,True,1,1,False,False,[],FAILED
+length-077,rupatadine — Urticaria,length-077-005,singleton,True,True,1,1,False,False,[],FAILED
+length-077,rupatadine — Urticaria,length-077-006,singleton,True,True,1,1,False,False,[],PASSED
+length-077,rupatadine — Urticaria,length-077-007,singleton,True,True,1,1,False,False,[],PASSED
+length-078,Vedolizumab — Ulcerative colitis,length-078-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-003,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-004,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-005,singleton,True,True,1,1,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-006,singleton,True,True,1,1,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-007,singleton,True,True,1,1,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-008,singleton,True,True,1,1,False,False,[],FAILED
+length-078,Vedolizumab — Ulcerative colitis,length-078-009,singleton,True,True,1,1,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-003,singleton,True,True,1,1,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-004,singleton,True,True,1,1,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-005,singleton,True,True,1,1,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-006,singleton,True,True,1,1,False,False,[],FAILED
+length-079,dactinomycin — Ewing's sarcoma,length-079-007,singleton,True,True,1,1,False,False,[],FAILED
+length-080,minocycline — Plague,length-080-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-080,minocycline — Plague,length-080-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-080,minocycline — Plague,length-080-003,singleton,True,True,1,1,False,False,[],FAILED
+length-080,minocycline — Plague,length-080-004,singleton,True,True,1,1,False,False,[],FAILED
+length-080,minocycline — Plague,length-080-005,singleton,True,True,1,1,False,False,[],FAILED
+length-080,minocycline — Plague,length-080-006,singleton,True,True,1,1,False,False,[],FAILED
+length-081,cefotetan — Endometritis,length-081-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-081,cefotetan — Endometritis,length-081-002,singleton,True,True,1,1,False,False,[],FAILED
+length-081,cefotetan — Endometritis,length-081-003,singleton,True,True,1,1,False,False,[],FAILED
+length-081,cefotetan — Endometritis,length-081-004,singleton,True,True,1,1,False,False,[],FAILED
+length-082,tiaprofenic acid — Rheumatoid arthritis,length-082-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-082,tiaprofenic acid — Rheumatoid arthritis,length-082-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-082,tiaprofenic acid — Rheumatoid arthritis,length-082-003,singleton,True,True,1,1,False,False,[],FAILED
+length-082,tiaprofenic acid — Rheumatoid arthritis,length-082-004,singleton,True,True,1,1,False,False,[],FAILED
+length-082,tiaprofenic acid — Rheumatoid arthritis,length-082-005,singleton,True,True,1,1,False,False,[],PASSED
+length-082,tiaprofenic acid — Rheumatoid arthritis,length-082-006,singleton,True,True,1,1,False,False,[],PASSED
+length-083,"diphenylpyraline — Rhinitis, Vasomotor",length-083-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-083,"diphenylpyraline — Rhinitis, Vasomotor",length-083-002,singleton,True,True,1,1,False,False,[],FAILED
+length-083,"diphenylpyraline — Rhinitis, Vasomotor",length-083-003,singleton,True,True,1,1,False,False,[],PASSED
+length-083,"diphenylpyraline — Rhinitis, Vasomotor",length-083-004,singleton,True,True,1,1,False,False,[],PASSED
+length-084,fusidic acid — Scrub Typhus,length-084-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-084,fusidic acid — Scrub Typhus,length-084-002,singleton,True,True,1,1,False,False,[],FAILED
+length-084,fusidic acid — Scrub Typhus,length-084-003,singleton,True,True,1,1,False,False,[],FAILED
+length-084,fusidic acid — Scrub Typhus,length-084-004,singleton,True,True,1,1,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-002,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-003,singleton,True,True,1,1,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-004,singleton,False,True,1,1,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-005,singleton,True,True,1,1,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-006,singleton,False,True,1,1,False,False,[],FAILED
+length-085,albendazole — Cerebral cysticercosis,length-085-007,singleton,True,True,1,1,False,False,[],PASSED
+length-086,Pitavastatin — Mixed hyperlipidemia,length-086-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-086,Pitavastatin — Mixed hyperlipidemia,length-086-002,singleton,True,True,1,1,False,False,[],PASSED
+length-086,Pitavastatin — Mixed hyperlipidemia,length-086-003,singleton,True,True,1,1,False,False,[],FAILED
+length-086,Pitavastatin — Mixed hyperlipidemia,length-086-004,singleton,True,True,1,1,False,False,[],PASSED
+length-087,probenecid — Hyperuricemia,length-087-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-087,probenecid — Hyperuricemia,length-087-002,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-087,probenecid — Hyperuricemia,length-087-003,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-087,probenecid — Hyperuricemia,length-087-004,singleton,False,True,1,1,False,False,[],FAILED
+length-087,probenecid — Hyperuricemia,length-087-005,singleton,True,True,1,1,False,False,[],PASSED
+length-087,probenecid — Hyperuricemia,length-087-006,singleton,True,True,1,1,False,False,[],PASSED
+length-087,probenecid — Hyperuricemia,length-087-007,singleton,True,True,1,1,False,False,[],PASSED
+length-087,probenecid — Hyperuricemia,length-087-008,singleton,True,True,1,1,False,False,[],PASSED
+length-088,salicylic acid — Pain,length-088-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-088,salicylic acid — Pain,length-088-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-088,salicylic acid — Pain,length-088-003,singleton,True,True,1,1,False,False,[],PASSED
+length-088,salicylic acid — Pain,length-088-004,singleton,True,True,1,1,False,False,[],FAILED
+length-088,salicylic acid — Pain,length-088-005,singleton,True,True,1,1,False,False,[],PASSED
+length-088,salicylic acid — Pain,length-088-006,singleton,True,True,1,1,False,False,[],PASSED
+length-089,cortisone acetate — Keratitis,length-089-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-003,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-004,singleton,True,True,1,1,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-005,singleton,True,True,1,1,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-006,singleton,True,True,1,1,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-007,singleton,True,True,1,1,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-008,singleton,True,True,1,1,False,False,[],FAILED
+length-089,cortisone acetate — Keratitis,length-089-009,singleton,True,True,1,1,False,False,[],PASSED
+length-090,canakinumab — Cryopyrin associated periodic syndrome,length-090-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-090,canakinumab — Cryopyrin associated periodic syndrome,length-090-002,singleton,True,True,1,1,False,False,[],FAILED
+length-090,canakinumab — Cryopyrin associated periodic syndrome,length-090-003,singleton,True,True,1,1,False,False,[],FAILED
+length-090,canakinumab — Cryopyrin associated periodic syndrome,length-090-004,singleton,True,True,1,1,False,False,[],PASSED
+length-091,Testosterone propionate — Undescended testicle,length-091-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-091,Testosterone propionate — Undescended testicle,length-091-002,singleton,True,True,1,1,False,False,[],FAILED
+length-091,Testosterone propionate — Undescended testicle,length-091-003,singleton,True,True,1,1,False,False,[],FAILED
+length-091,Testosterone propionate — Undescended testicle,length-091-004,singleton,True,True,1,1,False,False,[],PASSED
+length-092,Acetaminophen — Tension-Type Headache,length-092-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-092,Acetaminophen — Tension-Type Headache,length-092-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-092,Acetaminophen — Tension-Type Headache,length-092-003,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-092,Acetaminophen — Tension-Type Headache,length-092-004,singleton,True,True,1,1,False,False,[],PASSED
+length-092,Acetaminophen — Tension-Type Headache,length-092-005,singleton,True,True,1,1,False,False,[],FAILED
+length-092,Acetaminophen — Tension-Type Headache,length-092-006,singleton,True,True,1,1,False,False,[],PASSED
+length-092,Acetaminophen — Tension-Type Headache,length-092-007,singleton,True,True,1,1,False,False,[],PASSED
+length-092,Acetaminophen — Tension-Type Headache,length-092-008,singleton,True,True,1,1,False,False,[],FAILED
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",length-093-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",length-093-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",length-093-003,singleton,True,True,1,1,False,False,[],FAILED
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",length-093-004,singleton,True,True,1,1,False,False,[],FAILED
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",length-093-005,singleton,True,True,1,1,False,False,[],FAILED
+length-093,"moxifloxacin — Conjunctivitis, Bacterial",length-093-006,singleton,True,True,1,1,False,False,[],FAILED
+length-094,theophylline — Bronchospasm,length-094-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-094,theophylline — Bronchospasm,length-094-002,singleton,True,True,1,1,False,False,[],FAILED
+length-094,theophylline — Bronchospasm,length-094-003,singleton,False,True,1,1,False,False,[],FAILED
+length-094,theophylline — Bronchospasm,length-094-004,singleton,True,True,1,1,False,False,[],PASSED
+length-095,halcinonide — Granuloma annulare,length-095-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-095,halcinonide — Granuloma annulare,length-095-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-095,halcinonide — Granuloma annulare,length-095-003,singleton,True,True,1,1,False,False,[],FAILED
+length-095,halcinonide — Granuloma annulare,length-095-004,singleton,True,True,1,1,False,False,[],FAILED
+length-095,halcinonide — Granuloma annulare,length-095-005,singleton,True,True,1,1,False,False,[],FAILED
+length-095,halcinonide — Granuloma annulare,length-095-006,singleton,True,True,1,1,False,False,[],PASSED
+length-096,golimumab — Psoriasis with arthropathy,length-096-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-096,golimumab — Psoriasis with arthropathy,length-096-002,singleton,True,True,1,1,False,False,[],FAILED
+length-096,golimumab — Psoriasis with arthropathy,length-096-003,singleton,True,True,1,1,False,False,[],FAILED
+length-096,golimumab — Psoriasis with arthropathy,length-096-004,singleton,True,True,1,1,False,False,[],FAILED
+length-097,minocycline — Bronchitis,length-097-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-097,minocycline — Bronchitis,length-097-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-097,minocycline — Bronchitis,length-097-003,singleton,True,True,1,1,False,False,[],FAILED
+length-097,minocycline — Bronchitis,length-097-004,singleton,True,True,1,1,False,False,[],PASSED
+length-097,minocycline — Bronchitis,length-097-005,singleton,True,True,1,1,False,False,[],FAILED
+length-097,minocycline — Bronchitis,length-097-006,singleton,True,True,1,1,False,False,[],FAILED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-003,singleton,True,True,1,1,False,False,[],FAILED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-004,singleton,True,True,1,1,False,False,[],FAILED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-005,singleton,True,True,1,1,False,False,[],FAILED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-006,singleton,True,True,1,1,False,False,[],PASSED
+length-098,diethylcarbamazine — Eosinophilic asthma,length-098-007,singleton,True,True,1,1,False,False,[],PASSED
+length-099,ziprasidone — Schizophrenia,length-099-001,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-099,ziprasidone — Schizophrenia,length-099-002,all_intermediates,True,True,3,3,False,False,[],FAILED
+length-099,ziprasidone — Schizophrenia,length-099-003,singleton,True,True,1,1,False,False,[],FAILED
+length-099,ziprasidone — Schizophrenia,length-099-004,singleton,True,True,1,1,False,False,[],FAILED
+length-099,ziprasidone — Schizophrenia,length-099-005,singleton,True,True,1,1,False,False,[],PASSED
+length-099,ziprasidone — Schizophrenia,length-099-006,singleton,True,True,1,1,False,False,[],PASSED
+length-099,ziprasidone — Schizophrenia,length-099-007,singleton,True,True,1,1,False,False,[],FAILED
+length-099,ziprasidone — Schizophrenia,length-099-008,singleton,True,True,1,1,False,False,[],PASSED
+length-100,fusidic acid — Psittacosis,length-100-001,all_intermediates,False,True,3,3,False,False,[],FAILED
+length-100,fusidic acid — Psittacosis,length-100-002,singleton,True,True,1,1,False,False,[],FAILED
+length-100,fusidic acid — Psittacosis,length-100-003,singleton,True,True,1,1,False,False,[],FAILED
+length-100,fusidic acid — Psittacosis,length-100-004,singleton,False,True,1,1,False,False,[],FAILED

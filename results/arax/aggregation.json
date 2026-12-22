@@ -1,0 +1,624 @@
+{
+  "policy": "Disjoint official-harness case groups. Retry only failed normalization requests or non-200 query transport, up to two times. Null normalization IDs and biological misses are retained without replacement.",
+  "retries": [],
+  "case_sources": {
+    "length-001": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -157171504227913615,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/001.json",
+      "transport_ok": true
+    },
+    "length-002": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 4953189597637531458,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/001.json",
+      "transport_ok": true
+    },
+    "length-003": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 6718525005892636090,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/001.json",
+      "transport_ok": true
+    },
+    "length-004": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -9074000226546366138,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/001.json",
+      "transport_ok": true
+    },
+    "length-005": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -7961863042735494221,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/002.json",
+      "transport_ok": true
+    },
+    "length-006": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 6892467266604674490,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/002.json",
+      "transport_ok": true
+    },
+    "length-007": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 4035726558456273038,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/002.json",
+      "transport_ok": true
+    },
+    "length-008": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -7991659811068273384,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/002.json",
+      "transport_ok": true
+    },
+    "length-009": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 4106306570586062881,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/003.json",
+      "transport_ok": true
+    },
+    "length-010": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -9072720147672112158,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/003.json",
+      "transport_ok": true
+    },
+    "length-011": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 4005995191782590195,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/003.json",
+      "transport_ok": true
+    },
+    "length-012": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 2985765125986557476,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/003.json",
+      "transport_ok": true
+    },
+    "length-013": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 6466618345951358098,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/004.json",
+      "transport_ok": true
+    },
+    "length-014": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 6729095724817304077,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/004.json",
+      "transport_ok": true
+    },
+    "length-015": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 5464513851893380067,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/004.json",
+      "transport_ok": true
+    },
+    "length-016": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -6472774098214418818,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/004.json",
+      "transport_ok": true
+    },
+    "length-017": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -6244788588947926950,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/005.json",
+      "transport_ok": true
+    },
+    "length-018": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -4653859723752329726,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/005.json",
+      "transport_ok": true
+    },
+    "length-019": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 7667708885580876695,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/005.json",
+      "transport_ok": true
+    },
+    "length-020": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 5770014357758841177,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/005.json",
+      "transport_ok": true
+    },
+    "length-021": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -5128948959333830930,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/006.json",
+      "transport_ok": true
+    },
+    "length-022": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -5303204182703806650,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/006.json",
+      "transport_ok": true
+    },
+    "length-023": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -4054838400845271646,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/006.json",
+      "transport_ok": true
+    },
+    "length-024": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -4093693033246058395,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/006.json",
+      "transport_ok": true
+    },
+    "length-025": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -4926152158979003959,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/007.json",
+      "transport_ok": true
+    },
+    "length-026": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -8426731639036063557,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/007.json",
+      "transport_ok": true
+    },
+    "length-027": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -6197399672178825285,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/007.json",
+      "transport_ok": true
+    },
+    "length-028": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 5018939531939617051,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/007.json",
+      "transport_ok": true
+    },
+    "length-029": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 1112648865960424408,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/008.json",
+      "transport_ok": true
+    },
+    "length-030": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 4432317373861975896,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/008.json",
+      "transport_ok": true
+    },
+    "length-031": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 6155317247895397847,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/008.json",
+      "transport_ok": true
+    },
+    "length-032": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -8558243399701661427,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/008.json",
+      "transport_ok": true
+    },
+    "length-033": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 4300412415200058985,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/009.json",
+      "transport_ok": true
+    },
+    "length-034": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 8301494804447645711,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/009.json",
+      "transport_ok": true
+    },
+    "length-035": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 943742792300294722,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/009.json",
+      "transport_ok": true
+    },
+    "length-036": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 6561272622123200676,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/009.json",
+      "transport_ok": true
+    },
+    "length-037": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -2888195485478413105,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/010.json",
+      "transport_ok": true
+    },
+    "length-038": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -3441807257708460887,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/010.json",
+      "transport_ok": true
+    },
+    "length-039": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -1652413377041705460,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/010.json",
+      "transport_ok": true
+    },
+    "length-040": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -7378839139886418973,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/010.json",
+      "transport_ok": true
+    },
+    "length-041": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -3934080932822361646,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/011.json",
+      "transport_ok": true
+    },
+    "length-042": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 7077121424861458028,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/011.json",
+      "transport_ok": true
+    },
+    "length-043": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -6985140428136413023,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/011.json",
+      "transport_ok": true
+    },
+    "length-044": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -8503434420139547885,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/011.json",
+      "transport_ok": true
+    },
+    "length-045": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 6930188462277289107,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/012.json",
+      "transport_ok": true
+    },
+    "length-046": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -2152449335800114051,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/012.json",
+      "transport_ok": true
+    },
+    "length-047": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -1494135681799348009,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/012.json",
+      "transport_ok": true
+    },
+    "length-048": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 2943732680372673822,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/012.json",
+      "transport_ok": true
+    },
+    "length-049": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -2275715559873713071,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/013.json",
+      "transport_ok": true
+    },
+    "length-050": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -249934143992443213,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/013.json",
+      "transport_ok": true
+    },
+    "length-051": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -4707582246612402874,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/013.json",
+      "transport_ok": true
+    },
+    "length-052": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -8928025723390150333,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/013.json",
+      "transport_ok": true
+    },
+    "length-053": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 6517742621376116886,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/014.json",
+      "transport_ok": true
+    },
+    "length-054": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -4731809205548172057,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/014.json",
+      "transport_ok": true
+    },
+    "length-055": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 8510357343702427529,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/014.json",
+      "transport_ok": true
+    },
+    "length-056": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 7592117244270880703,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/014.json",
+      "transport_ok": true
+    },
+    "length-057": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 7419227000053381904,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/015.json",
+      "transport_ok": true
+    },
+    "length-058": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 3130824990115630543,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/015.json",
+      "transport_ok": true
+    },
+    "length-059": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -1719267934433596924,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/015.json",
+      "transport_ok": true
+    },
+    "length-060": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 1255157749417267112,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/015.json",
+      "transport_ok": true
+    },
+    "length-061": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 5853423198804401115,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/016.json",
+      "transport_ok": true
+    },
+    "length-062": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -4502426229471768567,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/016.json",
+      "transport_ok": true
+    },
+    "length-063": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -4007491170338356717,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/016.json",
+      "transport_ok": true
+    },
+    "length-064": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 2730911519394075474,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/016.json",
+      "transport_ok": true
+    },
+    "length-065": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 3592564579683808542,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/017.json",
+      "transport_ok": true
+    },
+    "length-066": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -804532201824290341,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/017.json",
+      "transport_ok": true
+    },
+    "length-067": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -4274617116482723697,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/017.json",
+      "transport_ok": true
+    },
+    "length-068": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -8052782744677153891,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/017.json",
+      "transport_ok": true
+    },
+    "length-069": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -4301010946408629764,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/018.json",
+      "transport_ok": true
+    },
+    "length-070": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -7737621527175440536,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/018.json",
+      "transport_ok": true
+    },
+    "length-071": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -7961923521258923603,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/018.json",
+      "transport_ok": true
+    },
+    "length-072": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 5672009649206727126,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/018.json",
+      "transport_ok": true
+    },
+    "length-073": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -2057457879703727542,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/019.json",
+      "transport_ok": true
+    },
+    "length-074": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -1782047514340387502,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/019.json",
+      "transport_ok": true
+    },
+    "length-075": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 2119739983426482783,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/019.json",
+      "transport_ok": true
+    },
+    "length-076": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 2508374566030068878,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/019.json",
+      "transport_ok": true
+    },
+    "length-077": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -796477228930463176,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/020.json",
+      "transport_ok": true
+    },
+    "length-078": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 2228160011596010811,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/020.json",
+      "transport_ok": true
+    },
+    "length-079": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -3834025799831288650,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/020.json",
+      "transport_ok": true
+    },
+    "length-080": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": -2291723822487077668,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/020.json",
+      "transport_ok": true
+    },
+    "length-081": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -6434159110158710193,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/021.json",
+      "transport_ok": true
+    },
+    "length-082": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": 374397993139273158,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/021.json",
+      "transport_ok": true
+    },
+    "length-083": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 3574443318359079087,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/021.json",
+      "transport_ok": true
+    },
+    "length-084": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 1003887267621036058,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/021.json",
+      "transport_ok": true
+    },
+    "length-085": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -1062751513036813410,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/022.json",
+      "transport_ok": true
+    },
+    "length-086": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -5417861393185429570,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/022.json",
+      "transport_ok": true
+    },
+    "length-087": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -5689463184875730326,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/022.json",
+      "transport_ok": true
+    },
+    "length-088": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 4200612117122851102,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/022.json",
+      "transport_ok": true
+    },
+    "length-089": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": 260700159200208421,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/023.json",
+      "transport_ok": true
+    },
+    "length-090": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -3767386967176078614,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/023.json",
+      "transport_ok": true
+    },
+    "length-091": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -5156901040802527664,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/023.json",
+      "transport_ok": true
+    },
+    "length-092": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 7836159659958710048,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/023.json",
+      "transport_ok": true
+    },
+    "length-093": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -1543194202326100919,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/024.json",
+      "transport_ok": true
+    },
+    "length-094": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -8830779726111777272,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/024.json",
+      "transport_ok": true
+    },
+    "length-095": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": 898604377093963943,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/024.json",
+      "transport_ok": true
+    },
+    "length-096": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 1826791095659470883,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/024.json",
+      "transport_ok": true
+    },
+    "length-097": {
+      "run": "attempts/shard-1/ci/20261221T203424Z",
+      "original_query_hash": -693309830688159000,
+      "normalization": "attempts/shard-1/ci/20261221T203424Z/normalization/025.json",
+      "transport_ok": true
+    },
+    "length-098": {
+      "run": "attempts/shard-2/ci/20261221T203424Z",
+      "original_query_hash": -788840991251039903,
+      "normalization": "attempts/shard-2/ci/20261221T203424Z/normalization/025.json",
+      "transport_ok": true
+    },
+    "length-099": {
+      "run": "attempts/shard-3/ci/20261221T203424Z",
+      "original_query_hash": -2920680649579133091,
+      "normalization": "attempts/shard-3/ci/20261221T203424Z/normalization/025.json",
+      "transport_ok": true
+    },
+    "length-100": {
+      "run": "attempts/shard-4/ci/20261221T203424Z",
+      "original_query_hash": 3915925596138534051,
+      "normalization": "attempts/shard-4/ci/20261221T203424Z/normalization/025.json",
+      "transport_ok": true
+    }
+  },
+  "source_reports": [
+    {
+      "path": "attempts/shard-1/ci/20261221T203424Z/shepherd-arax_radiator_783a2549-d61f-46ad-8cdc-28750f07b684.json",
+      "sha256": "ce13e0fd2e7704c8d2aa3510769be431550959b45496a07753e3276605ba1ad8"
+    },
+    {
+      "path": "attempts/shard-2/ci/20261221T203424Z/shepherd-arax_radiator_eb0779c8-f701-4d92-94fa-3de40f224999.json",
+      "sha256": "01a18ae5db5818ca9da6fe246299e82c5c512a1bf6e11ea39f4613b69274dcbb"
+    },
+    {
+      "path": "attempts/shard-3/ci/20261221T203424Z/shepherd-arax_radiator_c5bb6e3e-e9d0-4eb8-80e8-93f66612a5b0.json",
+      "sha256": "e96828c6e135edc2720c6ac0b8a03883f2756bfa1ba89c885bff44172296fe06"
+    },
+    {
+      "path": "attempts/shard-4/ci/20261221T203424Z/shepherd-arax_radiator_766d10fb-53f2-4546-b43f-98669720f431.json",
+      "sha256": "8ae1e63a20c67c7c8b27adbe6f2aff676403bea6a698791db995a83b4bf17de1"
+    }
+  ]
+}

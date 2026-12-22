@@ -1,0 +1,9 @@
+{
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/data/source/indication_paths.json": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/official-suite/cohorts/exactly-three-intermediates-100/coverage/verified-build/node-coverage.json": "9055d74681a3a5150201bb5fecf68d08cf8f917306099f28f580b08a3fbccd5b",
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/official-suite/cohorts/exactly-three-intermediates-100/runs-arax/ci/20261221T203424Z/asset-provenance.json": "314df029b5691d4f5b1850a95c2eb981e00adfed24debba5777fd2ef94151634",
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/official-suite/cohorts/exactly-three-intermediates-100/runs-arax/ci/20261221T203424Z/suite.json": "bbbad918cf936397d1736e03ad48041af7eb464cea43a3fe274e4970d2a31ba2",
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/official-suite/cohorts/exactly-three-intermediates-100/runs-arax/ci/20261221T203424Z/asset_summary.csv": "64d315db7dcd2430216337d2c74d735c17451ba1ce2887b2da39a03c35687ef7",
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/official-suite/cohorts/exactly-three-intermediates-100/runs-arax/ci/20261221T203424Z/asset_normalization_statistics.csv": "91d0bf06fe2555a9584acf4cff467b26e47b4a7e50a2dd52e85717a4654d2bae",
+  "/Users/carolinagonzalez/shepherd/experiments/pathfinder-drugmechdb/official-suite/recovery_by_node_type.py": "86d544c242f3b199960669985bf76284d5488cd0933e0e8945ee165bd4d2fd2e"
+}
